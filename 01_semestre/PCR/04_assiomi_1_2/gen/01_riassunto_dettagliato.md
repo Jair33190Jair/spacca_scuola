@@ -20,7 +20,7 @@ Gli **assiomi della comunicazione** vengono da <span class="c-dato">*Pragmatica 
 - Valgono con la stessa struttura ovunque: colloquio con un utente, coppia, famiglia, lavoro, rapporti tra Stati.
 - La teoria serve ad **agire**: prima vedo la comunicazione, poi posso **governarla**.
 
-**Pragmatica**: Marc & Picard distinguono **sintassi** (come si trasmette l'informazione), **semantica** (il significato) e **pragmatica** (gli **effetti della comunicazione sul comportamento**). La pragmatica guarda anche gesti, posture, silenzi.
+**Pragmatica**: Marc & Picard distinguono **sintassi** (come si trasmette l'informazione), **semantica** (il significato) e **pragmatica** (gli **effetti della comunicazione sul comportamento**). La pragmatica guarda anche gesti, posizioni, mimiche. La mente diventa una **scatola nera**: contano i comportamenti e i loro effetti "qui ed ora", più che il perché.
 
 ## Primo assioma: non si può non comunicare
 
@@ -32,18 +32,18 @@ La comunicazione avviene quando almeno due persone sono nello stesso **contesto 
 - <span class="c-es">L'uomo che fissa il vuoto in una tavola calda, il passeggero d'aereo a occhi chiusi</span> (Watzlawick): dicono "lasciatemi in pace", e gli altri capiscono.
 - <span class="c-es">Due persone girate di spalle</span> (immagine in aula): non si parlano, ma la classe ci legge subito rabbia, chiusura, "non parlarmi".
 
+Da giardiniere lo sai: anche un'aiuola lasciata a sé dice qualcosa a chi passa.
+
 ### Il significato lo dà chi riceve
 
 Diamo per forza un significato a ciò che l'altro dice, fa, al non verbale, a ciò che **non** fa, al silenzio, perfino all'**assenza**. <span class="c-tesi">Il significato è attribuito dal destinatario</span>, secondo contesto, aspettative, **sistema di premesse** e qualità della relazione.
 
-- <span class="c-es">Spunte blu su WhatsApp e nessuna risposta</span>: chi aspetta traduce con le sue premesse ("la solita distratta" o "ce l'ha con me").
-- <span class="c-es">L'ascensore</span>: la presenza dell'altro ci impegna a comunicare; guardarsi negli occhi è imbarazzante, così fissiamo le scarpe. Anche quello è comunicare.
-- <span class="c-es">Il sentiero di montagna</span>: incroci qualcuno in alta quota e lo saluti. Per il docente è ancestrale: nessuno sopravvive da solo, l'altro non si può ignorare.
-- Un docente cita la Striscia di Gaza: molti hanno sentito che **non fare niente** avrebbe comunicato "non mi interessa".
+- <span class="c-es">Spunte blu su WhatsApp e nessuna risposta</span>: chi aspetta traduce con le sue premesse ("la solita distratta" o "adesso mi fa aspettare").
+- <span class="c-es">L'ascensore</span>: la presenza dell'altro ci impegna a comunicare; guardarsi negli occhi imbarazza, così fissiamo le scarpe.
 
 <span class="c-impl">Per il governo della comunicazione: siamo **sempre** in un contesto comunicativo. Dove mi siedo, la mail a cui non rispondo: tutto viene letto.</span>
 
-Watzlawick cita l'**esperimento di Luft**: due estranei seduti di fronte con l'ordine di non comunicare in alcun modo. Risultato: forte ansia, perché ogni sguardo veniva letto comunque.
+Watzlawick cita l'**esperimento di Luft**: due estranei seduti di fronte con l'ordine di non comunicare in alcun modo. Risultato: forte ansia, perché ogni sguardo veniva letto comunque. Per Watzlawick è parte del **dilemma schizofrenico**: tentare di non comunicare comunica comunque.
 
 ### Quattro risposte a una richiesta di comunicazione
 
@@ -57,10 +57,10 @@ Watzlawick cita l'**esperimento di Luft**: due estranei seduti di fronte con l'o
 <span class="c-es">L'interrogazione di storia</span> (un ex alunno di liceo di un docente):
 - **Rifiuto**: "Non sono preparato." Chiaro.
 - **Accettazione**: viene alla cattedra, va come va.
-- **Squalificazione**: parte su Giulio Cesare, mescola tutto, svicola; al compagno dice "ci ho provato", al padre "ce l'ha con me". <span class="c-tesi">Con la squalificazione non si capisce più cosa sia successo.</span> Spesso accade quando sei obbligato a rispondere e non puoi né accettare né rifiutare.
+- **Squalificazione**: parte su Giulio Cesare, mescola tutto, svicola; al compagno dice "ci ho provato", al padre "ce l'ha con me". <span class="c-tesi">Con la squalificazione non si capisce più cosa sia successo.</span> Chi squalifica sembra comportarsi "da matto", ma a volte è solo obbligato a rispondere e non può né accettare né rifiutare.
 - **Esibizione del sintomo**: "Ho vomitato tutta la notte"… e a ricreazione tira fuori una pizza alle cipolle.
 
-<span class="c-warn">Rifiuto e sintomo sono potenti per svicolare, ma ti impegnano: vanno confermati dai fatti</span> (mal di testa, poi ti vedono in discoteca).
+<span class="c-warn">L'esibizione del sintomo è potentissima per svicolare, ma ti impegna: va confermata dai fatti</span> (mal di testa, poi ti vedono ballare in un locale).
 
 <span class="c-impl">Lezione professionale: avremo potere, come l'insegnante. Se un utente squalifica, invece di pensare "mi prende in giro", chiediti **da cosa si sta difendendo**.</span>
 
@@ -75,13 +75,10 @@ Il <span class="c-def">**contesto**</span> è l'insieme degli elementi della sit
 Lo stesso contenuto cambia significato secondo la **marca di contesto**:
 - <span class="c-es">"Tu sei pazzo!"</span> detto ridendo da un amico, da uno psichiatra al paziente, da una moglie che urla.
 - <span class="c-es">Due persone che si prendono a pugni</span> per strada, su un ring, a teatro.
-- <span class="c-es">L'aula</span>: frontale al mattino, in cerchio al pomeriggio; trent'anni fa cattedra rialzata e banchi fissi.
 
 ### Il contesto è regolativo
 
-Ogni contesto porta un **codice di regole** sui comportamenti attesi o da evitare (a una festa canto, in un cimitero no). <span class="c-def">Una **regola** si riconosce dalla **ridondanza**: sequenze di comportamenti che si ripetono.</span> Le regole esistono anche se nessuno le dichiara. Marc & Picard: chi osserva una partita a scacchi senza conoscere il gioco scopre, dalle ripetizioni, che si muove a turno.
-
-<span class="c-es">I posti in aula</span>: nessuno l'ha scritto, ma quasi tutti tornano al posto del primo giorno. <span class="c-es">Le scarpe fuori dalla porta di casa</span>: gli amici si adeguano senza cartelli.
+Ogni contesto porta un **codice di regole** sui comportamenti attesi o da evitare. <span class="c-def">Una **regola** si riconosce dalla **ridondanza**: sequenze di comportamenti che si ripetono.</span> Le regole esistono anche se nessuno le dichiara. Marc & Picard: chi osserva una partita a scacchi senza conoscere il gioco scopre, dalle ripetizioni, che si muove a turno.
 
 | Tipo di regola | Definizione | Esempio |
 |---|---|---|
@@ -103,19 +100,19 @@ I **disturbi** portano a interpretazioni diverse dalle intenzioni e avviano feed
 
 Quattro famiglie:
 1. **Da differenti sistemi di premesse**: esperienze, educazione, valori, cultura, genere, età, status (c'è chi in famiglia parla sempre ad alta voce). <span class="c-impl">Bisogna **legittimare** che ognuno legga la realtà con le sue lenti, se no si scivola nel giudizio.</span>
-2. **Del contesto fisico**: caldo, rumore, luce, spazio, arredi, troppe persone, troppo o poco **tempo**. <span class="c-es">Guardare il telefono durante un colloquio.</span>
+2. **Del contesto fisico**: caldo, rumore, luce, spazio, arredi, troppe persone, troppo o poco **tempo**. <span class="c-es">Guardare il telefono durante un colloquio.</span> Va curato: sedie frontali, tavolo in mezzo o poltroncine accolgono in modo diverso. Stessa famiglia: il **contesto relazionale** (sotto).
 3. **Del contenuto** e 4. **Della relazione** (sotto).
 
 ## Secondo assioma: contenuto e relazione
 
 <span class="c-def">**Ogni comunicazione ha un aspetto di contenuto e un aspetto di relazione, tali che il secondo classifica il primo ed è quindi metacomunicazione.**</span>
 
-- **Contenuto** = il **cosa**: per Watzlawick (da Bateson) l'aspetto di **notizia**.
+- **Contenuto** = il **cosa**: per Watzlawick (da Bateson) l'aspetto di **notizia**, trasmesso soprattutto dal verbale.
 - **Relazione** = il **come**: l'aspetto di **comando**, che dice come prendere il messaggio.
 
 <span class="c-tesi">Il COME prevale sempre sul COSA.</span> <span class="c-es">Il padre urla "Spegni quella radio!"</span>: contenuto = la richiesta; relazione = l'urlo, che dice "è un ordine".
 
-<span class="c-es">Le lontre di Bateson</span>: allo zoo due lontre si inseguivano e si azzuffavano, ma giocavano. Quindi deve esserci un **secondo messaggio che spiega come capire il primo**: "questo è un gioco". Il docente finge di sfidare un collega a pugni: la classe capisce dal tono (e dal contesto) che è uno scherzo.
+<span class="c-es">Le lontre di Bateson [?]</span>: allo zoo due lontre si inseguivano e si azzuffavano, ma giocavano. Quindi deve esserci un **secondo messaggio che spiega come capire il primo**: "questo è un gioco". Il docente finge di sfidare un collega a pugni: la classe capisce dal tono (e dal contesto) che è uno scherzo. Lo sai dallo sparring: colpi da ring, ma il modo di portarli dice "ci alleniamo".
 
 ### Perché "metacomunicazione"
 
@@ -123,10 +120,11 @@ Quattro famiglie:
 
 - Passa **soprattutto dal non verbale**: tono (para-verbale), sguardo, distanza, postura. Ma può essere verbale ("sto scherzando") o dato dal contesto: <span class="c-es">"Mi vuole fare questo favore?" detto dal capo in ufficio è un ordine</span> (Marc & Picard).
 - <span class="c-es">L'uomo in una sala da tè che chiede l'ora a una sconosciuta</span>: il contenuto è secondario, lo scopo è entrare in relazione.
-- <span class="c-es">Il professore di greco</span> che spiegava le declinazioni guardando sempre oltre il muro: ricordi il verbo, ma soprattutto quella relazione.
-- **Per iscritto** le emoticon sono metacomunicazione ("sei pazzo 😊" vs "😠"). <span class="c-warn">Manca il feedback immediato, quindi i fraintendimenti esplodono.</span> <span class="c-es">Il punto a fine messaggio, messo per abitudine, letto come aggressivo.</span>
+- **Per iscritto** le emoticon sono metacomunicazione ("sei pazzo 😊" vs "😠"). <span class="c-warn">Manca il feedback immediato, quindi i fraintendimenti esplodono.</span>
 
 <span class="c-impl">Watzlawick: più una relazione è sana, più l'aspetto relazionale resta sullo sfondo; nelle relazioni "malate" si lotta di continuo per definirla e il contenuto conta sempre meno.</span>
+
+Per Watzlawick saper metacomunicare è la *conditio sine qua non* della comunicazione efficace; per Marc & Picard **regola** lo scambio: permette di rettificare i fraintendimenti.
 
 ### La proposta relazionale
 
@@ -134,7 +132,7 @@ Quattro famiglie:
 - <span class="c-def">"Ecco come mi vedo nei tuoi confronti"</span> → **definizione del sé**;
 - <span class="c-def">"Ecco che posizione vorrei che tu prendessi verso di me"</span> → **definizione della relazione**.
 
-<span class="c-es">"Avrei bisogno di aiuto per questo progetto", "Come al solito sei in ritardo!", "Per favore spegni quella radio" urlato o gentile.</span> Attenzione: "per favore" con tono duro resta un ordine. <span class="c-es">Chiedi la strada: "è in questo palazzo" ti aiuta; "è quella, non vede?" ti fa sentire un'idiota.</span>
+<span class="c-es">"Come al solito sei in ritardo!", "Per favore spegni quella radio" urlato o gentile.</span> "Per favore" con tono duro resta un ordine.
 
 ### Tre risposte alla proposta relazionale
 
@@ -144,9 +142,10 @@ Quattro famiglie:
 | <span class="c-def">**Rifiuto**</span> | Non accetto la tua definizione, ma ti considero | Giudicante: "Sei il solito prepotente". Non giudicante: "Non mi va che tu mi dica cosa fare" |
 | <span class="c-def">**Disconferma**</span> | Nego l'altro, come se non esistesse | Non rispondere, ignorare, mail a tutti tranne a uno |
 
-- **Rifiuto**: il docente dice che la Pragmatica non insiste su questa distinzione, ma loro ci tengono molto. <span class="c-tesi">Il rifiuto va fatto sul **comportamento**, non sull'**identità**: non "SEI…", ma "FAI…".</span> Il "sei" appiccica un'etichetta difficile da staccare. <span class="c-impl">In ottica sistemica gli attributi sono comportamenti nel sistema, non identità.</span>
-- **Disconferma**: <span class="c-warn">la più sottile e dolorosa</span>. Il rifiuto almeno ti vede; la disconferma dice "per me non esisti". La conferma minima è **essere nello sguardo dell'altro**: per questo i bambini al parco gridano "guardami!".
-- Eccezione: la disconferma come **difesa**, per esempio contro lo **stalking** (qualsiasi risposta tiene viva la relazione). Ignorare un bambino che chiede attenzione può farlo smettere, ma a un costo alto.
+- <span class="c-warn">Non confonderlo con il rifiuto del 1° assioma</span>: lì respingo la richiesta di comunicare, qui la definizione di sé e della relazione. Ma i piani si toccano: il primo può pesare anche sulla relazione.
+- **Rifiuto giudicante / non giudicante**: la Pragmatica non insiste su questa distinzione, ma i docenti del corso ci tengono molto. <span class="c-tesi">Il rifiuto va fatto sul **comportamento**, non sull'**identità**: non "SEI…", ma "FAI…".</span> Il "sei" appiccica un'etichetta difficile da staccare. <span class="c-impl">In ottica sistemica gli attributi sono comportamenti nel sistema, non identità.</span>
+- **Disconferma**: <span class="c-warn">la più sottile e dolorosa</span>. Il rifiuto almeno ti vede; la disconferma dice "per me non esisti". Ne facciamo tante senza accorgercene (in riunione dici una cosa e nessuno la riprende). La conferma minima è **essere nello sguardo dell'altro**: per questo i bambini al parco gridano "guardami!".
+- Eccezione: la disconferma come **difesa**, per esempio contro lo **stalking** (qualsiasi risposta tiene viva la relazione).
 
 > «La conferma del giudizio che P ha dato di sé da parte di O è probabilmente il più grande fattore singolo che garantisca lo sviluppo e la stabilità mentali.» (Watzlawick)
 
@@ -164,20 +163,20 @@ Quattro famiglie:
 
 <span class="c-tesi">Mentre comunichiamo definiamo sempre chi siamo l'uno per l'altro.</span> La definizione è **reciproca** e inevitabile: se coincide, la relazione è **confermata**; se non coincide, è **rifiutata o disconfermata** e va rinegoziata.
 
-Così si co-costruisce il **clima relazionale**: la "casetta con il cuore" sorridente o quella arrabbiata, dove "si taglia l'atmosfera col coltello". <span class="c-tesi">Comunicare è fare **architettura**: costruire con le parole uno spazio abitabile, per l'altro e per te.</span> Se l'altro non ci sta bene, tocca a me cambiare modo.
+Così si co-costruisce il **clima relazionale**: la "casetta con il cuore" sorridente o quella arrabbiata, dove "si taglia l'atmosfera col coltello". <span class="c-tesi">Comunicare è fare **architettura** (metafora di un docente): costruire con le parole uno spazio abitabile, per l'altro e per te.</span> Se l'altro non ci sta bene, tocca a me cambiare modo: l'obiettivo è un clima **sufficientemente buono**.
 
-<span class="c-impl">Per il governo: attenzione al **feedback** per ricalibrare, al **nostro** non verbale e, se serve, **metacomunicare**.</span> Marc & Picard: i **rituali** (saluti, auguri, regali) confermano che la relazione non è cambiata; se un amico non risponde al saluto posso chiedere: "C'è qualcosa che non va tra noi?"
+<span class="c-impl">Per il governo: attenzione al **feedback** per ricalibrare, al **nostro** non verbale e, se serve, **metacomunicare**.</span> Marc & Picard: i **rituali** (saluti, congratulazioni, regali) confermano che la relazione non è cambiata; se un amico non risponde al saluto posso chiedere: "C'è qualcosa che non va tra noi?"
 
 Ancora un pezzo, e poi la parte più "da operatore".
 
 ## Disturbi del contesto relazionale
 
-Le <span class="c-def">**marcature di contesto**</span> metacomunicano che relazione c'è, come **cartelli** ("questo è un gioco", "una relazione professionale", "un'amicizia"). Possono essere **verbali** (cortesia, appellativi come "Signora" o "Tesoro"), **para-verbali** (tono), **non verbali** (distanza, contatto) o del **contesto fisico** (ufficio, bar, sedie in cerchio).
+Le <span class="c-def">**marcature di contesto**</span> metacomunicano che relazione c'è, come **cartelli** ("questo è un gioco"). Possono essere **verbali** (cortesia, appellativi come "Signora" o "Tesoro"), **para-verbali** (tono), **non verbali** (distanza, contatto) o del **contesto fisico** (ufficio, bar, sedie in cerchio).
 
-- <span class="c-def">**Differenti marcature**</span>: le persone leggono i cartelli in modo diverso. <span class="c-es">"Ehi capo, esci con me stasera?"</span>; "ma come ti permetti?".
-- <span class="c-def">**Slittamento di contesto**</span>: nello stesso contesto si cambia di colpo definizione di relazione. <span class="c-es">A metà colloquio un'utente racconta all'assistente sociale delle sue gite per funghi.</span>
+- <span class="c-def">**Differenti marcature**</span>: le persone leggono i cartelli in modo diverso. <span class="c-es">"Ehi capo, esci con me stasera?"</span>
+- <span class="c-def">**Slittamento di contesto**</span>: nello stesso contesto si cambia di colpo definizione di relazione. <span class="c-es">A metà di un colloquio professionale un'utente racconta all'assistente sociale delle sue gite per funghi.</span>
 
-Casi pratici: il **tu o il lei** (nessuna regola fissa, ma il "lei" tiene chiara la cornice professionale; <span class="c-tesi">l'importante è scegliere con consapevolezza</span>); il **bar con l'utente** (per me lavoro, per lui "si va con gli amici"); il **numero privato** e l'**amicizia sui social**; presentarsi a un colloquio in tuta da ginnastica.
+Casi pratici: il **tu o il lei** (nessuna regola fissa, ma il "lei" tiene chiara la cornice professionale; <span class="c-tesi">l'importante è scegliere con consapevolezza</span>); il **bar con l'utente** (per me lavoro, per lui "si va con gli amici"); il **numero privato** e l'**amicizia sui social**.
 
 ## Disturbi del livello di contenuto
 
@@ -199,18 +198,19 @@ Si può squalificare senza disconfermare (magari l'altro è distratto). Ma la sq
 
 ### Paradossi e doppio legame (dalle slide)
 
-- <span class="c-def">**Messaggio paradossale**</span>: due contenuti incompatibili. <span class="c-es">"Questa frase è falsa"; il cartello "Ignorate questa indicazione".</span>
+- <span class="c-def">**Messaggio paradossale**</span>: due contenuti incompatibili. <span class="c-es">"Questa frase è falsa".</span>
 - <span class="c-def">**Metacomunicazione incongruente**</span>: contenuto e relazione si contraddicono. <span class="c-es">"Ti voglio bene" detto con freddezza; "Non sono arrabbiato" con tono rabbioso.</span> A quale livello credere?
-- <span class="c-def">**Ingiunzioni paradossali**</span>: <span class="c-es">"Sii spontaneo!", "Abbracciami" detto scostandosi.</span> Non si sa come obbedire: si resta bloccati.
+- <span class="c-def">**Ingiunzioni paradossali**</span>: <span class="c-es">"Sii spontaneo!" (sul contenuto), "Abbracciami" detto scostandosi (metacomunicazione incongruente).</span> Non si sa come obbedire: si resta bloccati.
 - <span class="c-def">**Doppio legame**</span> (<span class="c-dato">Gregory Bateson, anni '50</span>): in una relazione vitale (famiglia, educazione, lavoro) arriva un messaggio con verbale e non verbale **contraddittori**, senza possibilità di fuga. <span class="c-es">Il genitore, visibilmente arrabbiato, urla al bambino "non sono arrabbiato, bugiardo!"</span>: il bambino deve scegliere tra i suoi sensi e la relazione. Bateson pensava che questa struttura, ripetuta in famiglia, causasse la schizofrenia.
 - <span class="c-tesi">Unica uscita: **metacomunicare verbalmente**.</span> Nel doppio legame è impossibile (paura, vergogna, tabù); se si ripete, nascono circoli viziosi e sofferenza psichica.
 
 ## Il pomeriggio: due video con gli "occhiali"
 
 **Video 1, un film di Ken Loach**: un disoccupato, Daniel, davanti a una funzionaria che applica le regole come una macchina e lo costringe a firmare.
-- Lei non vede la situazione paradossale in cui il sistema lo ha messo: **disconferma**. "Ma allora non capisce": **rifiuto giudicante**. Lui firma per forza, ma il gesto con la penna dice "non ci sto".
+- Lei non vede la situazione paradossale in cui il sistema lo ha messo: **disconferma**. "Ma allora non capisce": **rifiuto giudicante**. Lui firma per forza, ma il gesto con la penna dice "non ci sto". Un docente avverte: il confine tra rifiuto e disconferma non è netto, conta l'**effetto pragmatico**.
 - **Premesse**: lui arriva da esperienze negative con altri professionisti, lei da utenti che si adeguano. <span class="c-impl">I sistemi apprendono: due attese negative non facilitano l'aiuto.</span>
 - <span class="c-tesi">Oltre una certa soglia la domanda passa da "come risolviamo il problema?" a "chi vince?": a quel punto si è fuori dalla relazione d'aiuto.</span>
+- <span class="c-impl">Firmare sotto minaccia non è ancora retroazione positiva: forse fa il minimo e torna allo status quo.</span>
 
 **Video 2, un'accoglienza in struttura**: l'educatrice arriva in forte ritardo, chiama il ragazzo "tesoro", lo tocca subito, gli toglie la giacca, parla alla madre come se lui non ci fosse.
 - Proposta relazionale "materna" non accettata. <span class="c-warn">Il problema più grave: non tiene conto del feedback e non rimodula → escalation, il ruolo passa alla madre.</span>
@@ -224,14 +224,11 @@ Si può squalificare senza disconfermare (magari l'altro è distratto). Ma la sq
 |---|---|
 | **Pragmatica** | Studio degli effetti della comunicazione sul comportamento |
 | **1° assioma** | Non si può non comunicare: ogni comportamento è comunicazione |
-| **4 risposte (1° assioma)** | Rifiuto, accettazione, squalificazione, esibizione del sintomo |
 | **Contesto** | Luogo, persone, relazioni, ruoli, regole, premesse: dà significato e regola |
-| **Ridondanza** | Ripetizione di sequenze che rivela una regola |
 | **Meta-regola** | Regola su come si cambiano le regole e su chi decide |
 | **2° assioma** | Contenuto + relazione; la relazione classifica il contenuto |
 | **Metacomunicazione** | Comunicazione sulla comunicazione |
 | **Proposta relazionale** | Definizione di sé + definizione della relazione |
-| **3 risposte (2° assioma)** | Conferma, rifiuto (giudicante / non giudicante), disconferma |
 | **Marcatura di contesto** | Segnale che dice che relazione c'è |
 | **Slittamento di contesto** | Cambio improvviso di relazione senza cambio di contesto |
 | **Doppio legame** | Messaggio contraddittorio in relazione vitale, senza uscita (Bateson) |
@@ -260,6 +257,6 @@ Perché si discute sul contenuto per stabilire chi ha ragione mentre il disaccor
 
 ## Collegamenti
 
-- **Lezioni 01/03, sistema di premesse**: il destinatario dà significato con le sue premesse. Al mattino il docente ha ricordato che i significati (es. "genocidio") non sono oggettivi ma socialmente condivisi e cambiano nella storia (rinvio al testo di Gergen in bibliografia).
+- **Lezioni 01/03, sistema di premesse**: il destinatario dà significato con le sue premesse. I significati (es. "genocidio") non sono oggettivi ma socialmente condivisi e cambiano nella storia (vedi Gergen in bibliografia).
 - **Lezione 02, approccio sistemico**: ridondanze, regole, equilibrio dinamico, retroazione, paradosso del cambiamento.
 - **Lezione 05, assiomi 3-5** (fuori dall'esame intermedio, ma nel finale): punteggiatura, digitale/analogico, simmetria e complementarità, già anticipati nel capitolo di Marc & Picard; annunciata anche l'escalation.

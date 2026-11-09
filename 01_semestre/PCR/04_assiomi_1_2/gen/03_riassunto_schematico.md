@@ -57,7 +57,7 @@ Processi Comunicativi e Relazionali · Sessione 04
   - differenti marcature
   - slittamento di contesto
 - **Relazione**
-  - squalificazione letta come disconferma
+  - squalificazione (1°) ≠ disconferma (2°) → ma può essere letta come tale
   - confusione contenuto / relazione → lotta su chi decide
   - paradossi → doppio legame
 
@@ -81,6 +81,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 | Rifiuto non giudicante | sul comportamento → "fai…" |
 | <span class="c-warn">Disconferma</span> | non esisti → la più dolorosa |
 
+- <span class="c-warn">**Rifiuto (2°) ≠ rifiuto della comunicazione (1°)**</span> → qui respingo la definizione di sé/relazione
 - <span class="c-tesi">**Regola**</span> → molte conferme, rifiuti sul comportamento, zero disconferme
 - **Coincidente** → relazione confermata
 - **Non coincidente** → rifiutata / disconfermata → rinegoziare
@@ -107,8 +108,8 @@ Processi Comunicativi e Relazionali · Sessione 04
 
 | Chi | Cosa | Quando |
 |---|---|---|
-| <span class="c-dato">Watzlawick, Beavin, Jackson</span> | *Pragmatica della comunicazione umana*, assiomi | — |
-| <span class="c-dato">Gregory Bateson</span> | notizia/comando, lontre, doppio legame | anni '50 |
+| <span class="c-dato">Watzlawick e colleghi</span> | *Pragmatica della comunicazione umana*, assiomi | — |
+| <span class="c-dato">Gregory Bateson</span> | notizia/comando, lontre [?], doppio legame | doppio legame: anni '50 |
 | Luft | esperimento "non comunicare" | — |
 | Marc & Picard | *La scuola di Palo Alto*, cap. 2 | — |
 

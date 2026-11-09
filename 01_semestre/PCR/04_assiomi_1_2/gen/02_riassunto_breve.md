@@ -29,7 +29,7 @@ Processi Comunicativi e Relazionali · Sessione 04
   - **Accettazione** (risposta coerente)
   - **Squalificazione** (vaga, incongruente, sarcastica: non si capisce più cosa sia successo)
   - **Esibizione del sintomo** (mal di testa)
-- <span class="c-warn">Rifiuto e sintomo ti impegnano: vanno confermati dai fatti.</span>
+- <span class="c-warn">Il sintomo ti impegna: va confermato dai fatti.</span>
 - <span class="c-impl">Davanti a una squalificazione l'operatore si chiede: da cosa si difende?</span>
 
 ## Contesto e regole
@@ -51,7 +51,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 
 - <span class="c-def">Ogni comunicazione ha un contenuto e una relazione; la relazione classifica il contenuto ed è metacomunicazione.</span>
 - Contenuto = **cosa** (notizia); relazione = **come** (comando). <span class="c-tesi">Il come prevale sul cosa.</span>
-- <span class="c-es">Padre che urla "Spegni quella radio!"; lontre di Bateson che giocano.</span>
+- <span class="c-es">Padre che urla "Spegni quella radio!"; lontre di Bateson [?] che giocano.</span>
 - **Metacomunicazione** = comunicazione sulla comunicazione (dati vs istruzione al computer). Passa soprattutto dal **non verbale**; nello scritto le emoticon, ma manca il feedback.
 - Relazioni sane: la relazione sta sullo sfondo; relazioni "malate": lotta continua per definirla.
 
@@ -62,7 +62,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 | Risposta | In breve |
 |---|---|
 | **Conferma** | Accetto la tua definizione |
-| **Rifiuto** | Non la accetto, ma ti vedo. Giudicante ("sei…") vs non giudicante ("fai…") |
+| **Rifiuto** (≠ rifiuto della comunicazione, 1° assioma) | Non la accetto, ma ti vedo. Giudicante ("sei…") vs non giudicante ("fai…") |
 | **Disconferma** | Non esisti per me: la più dolorosa |
 
 - Watzlawick: la conferma è forse il più grande fattore di sviluppo e stabilità mentale.
@@ -77,7 +77,7 @@ Processi Comunicativi e Relazionali · Sessione 04
   - **Slittamento di contesto** (cambio improvviso di relazione nello stesso contesto)
   - Tu/lei, bar, numero privato: scegliere con consapevolezza.
 - **Contenuto**: gergo, confusione, vaghezza → incomprensione ma anche disconferma. Dissenso ≠ rifiuto.
-- <span class="c-warn">**Squalificazione (1° assioma) ≠ disconferma (2°)**</span>, ma la prima può essere letta come la seconda, soprattutto da chi ha potere (sanità, mobbing).
+- <span class="c-warn">**Squalificazione (1° assioma) ≠ disconferma (2°)**</span>, ma la prima può essere letta come la seconda, soprattutto se viene da chi ha potere (sanità, mobbing).
 - **Confusione contenuto/relazione**: si litiga sul contenuto, il problema è chi decide (<span class="c-es">l'amico Luigi a cena</span>).
 - **Paradossi**: messaggio paradossale, metacomunicazione incongruente, ingiunzioni paradossali, **doppio legame** (Bateson). Uscita: **metacomunicare verbalmente**.
 
