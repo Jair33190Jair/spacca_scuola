@@ -308,7 +308,7 @@ Il diritto dei genitori a fare famiglia (art. 14 Cost.) e la protezione particol
 
 ## Collegamenti
 
-- **Lezione 07 (Costituzione e diritti fondamentali):** Stato di diritto e separazione dei poteri, ripresi qui all'inizio.
+- **Lezione 07 (Fondamenti dello Stato):** Stato di diritto e separazione dei poteri, ripresi qui all'inizio.
 - **Lezione 06 (Il potere):** il potere in chiave sociologica; qui il lato giuridico.
 - **Lezione 12 (Convenzioni internazionali e diritti umani):** riprende CEDU, Corte europea e trattati ONU.
 - **Temi aperti:** caso di violenza domestica e istituzioni competenti sono solo sulle slide.

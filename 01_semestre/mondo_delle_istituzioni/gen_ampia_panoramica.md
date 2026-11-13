@@ -28,7 +28,7 @@ Semestre 01 · 14 lezioni
 | 04 | La socializzazione: la famiglia e la scuola | Ciclo di B&L, Mead, tipi e agenzie |
 | 05 | Disuguaglianze e differenze | Habitus, campo, capitale |
 | 06 | Il potere | Lukes, Bourdieu, Foucault |
-| 07 | Costituzione e diritti fondamentali | Legittimità, contratto sociale, federalismo, democrazia diretta |
+| 07 | Fondamenti dello Stato | Legittimità, contratto sociale, federalismo, democrazia diretta |
 | 08 | Basi legali e lavoro sociale | Albero del diritto, artt. 35-36, minori |
 | 09 | Nascita ed evoluzione del Welfare | Scopi, fasi, Beveridge, ricalibratura |
 | 10 | I nuovi Welfare: modelli europei, Svizzera e Ticino | Cinque modelli, welfare mix |

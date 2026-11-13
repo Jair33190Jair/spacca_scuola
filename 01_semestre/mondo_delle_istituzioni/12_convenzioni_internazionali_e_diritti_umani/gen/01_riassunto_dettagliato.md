@@ -200,6 +200,6 @@ Allo Stato spetta adattare le norme e accettare il lavoro degli organi di contro
 
 ## Collegamenti
 
-- **Lezione 07 (Costituzione e diritti fondamentali):** contratto sociale, Costituzione e democrazia diretta.
+- **Lezione 07 (Fondamenti dello Stato):** contratto sociale, Costituzione e democrazia diretta.
 - **Lezione 08 (Il potere):** già incontrate convenzioni internazionali e valori professionali legati ai diritti umani.
 - **Temi aperti:** le sigle CIG e GREVIO, l'"Osservatorio generale delle Nazioni Unite" e l'"iniziativa sull'inclusione" non sono spiegati nelle slide [?]. Per l'approfondimento sui 17 obiettivi le slide rimandano al sito federale sull'Agenda 2030 (eda.admin.ch).

@@ -222,5 +222,5 @@ Perché il criterio è cambiato con il potere: attivo/passivo a Roma, peccato co
 
 ## Collegamenti
 
-- **Lezione 04** (socializzazione), **05** (disuguaglianze, capitali), **06** (livelli di potere, violenza simbolica), **08** (il potere), **12** (diritti umani).
+- **Lezione 04** (socializzazione), **05** (disuguaglianze, capitali), **06** (il potere, violenza simbolica), **08** (basi legali e lavoro sociale), **12** (diritti umani).
 - Da approfondire: capitolo su terrorismo di Stato e devianza (*Progetto Sociologia*); rapporti della fondazione Antigone sulle carceri italiane.
