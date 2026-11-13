@@ -31,10 +31,11 @@ Il mondo delle istituzioni · Sessione 06
 | **2. Controllo dell'agenda** | Decide cosa si discute; potere nell'**assenza di conflitto** | Silenzio sul suicidio, povertà nascosta, stranieri senza voto |
 | **3. Manipolazione delle percezioni** | Il dominato interiorizza la visione del dominante e la ritiene naturale | Meritocrazia, ruoli di genere, segregazione orizzontale |
 
-- Risorse del potere visibile ↔ **capitali**: denaro (economico), status (simbolico), accesso alle istituzioni (sociale), cultura (culturale).
-- Controllo dell'agenda: agisce tramite procedure, regole, istituzioni, media. <span class="c-warn">Non è complottismo</span>: è un potere pervasivo che portiamo anche dentro di noi.
+- Risorse del potere visibile ↔ **capitali**: denaro (economico), status (simbolico), accesso alle istituzioni (sociale), forza anche come cultura/conoscenza (culturale).
+- Controllo dell'agenda: agisce tramite procedure, regole, istituzioni, media; definisce ciò che conta e ciò che può essere ignorato. <span class="c-warn">Non è complottismo</span>: è un potere pervasivo che portiamo anche dentro di noi.
 - Nel lavoro sociale: decidere al posto dell'utente nella **co-progettazione**; regolamenti decisi lontano da chi lavora in prima linea → rischio per l'**empowerment**.
 - Terza dimensione: senza conflitto né coercizione; porta ad **auto-limitarsi, auto-escludersi, auto-colpevolizzarsi**. <span class="c-tesi">È la più efficace e subdola.</span>
+- <span class="c-warn">Secondo il docente, "istinto" e "naturale" sono costruzioni sociali.</span>
 - <span class="c-impl">Quando la dominazione viene riconosciuta, nasce il conflitto</span> (es. movimenti femministi).
 
 ## Bourdieu: dominazione e violenza simbolica

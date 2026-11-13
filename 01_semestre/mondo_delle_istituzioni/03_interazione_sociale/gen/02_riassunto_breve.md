@@ -33,8 +33,8 @@ Il mondo delle istituzioni · Sessione 03
 - L'individuo non esiste mai fuori da un gruppo.
 - <span class="c-def">**Gruppo sociale** = persone che interagiscono in modo ordinato sulla base di aspettative condivise.</span>
 - **Primari** (faccia a faccia, affettivi) vs **secondari** (impersonali, strumentali).
-- Funzioni: condivisione, norme coerenti, **identità**; il **gruppo di riferimento** pesa di più.
-- **Gruppo vs istituzione**: l'istituzione è una risposta stabile e preordinata a un problema del vivere insieme; il gruppo è più flessibile. Un'istituzione può essere un gruppo, non viceversa.
+- Funzioni: condivisione, norme coerenti, **identità**; non tutti i gruppi pesano uguale (**gruppo di riferimento**).
+- **Gruppo vs istituzione**: l'istituzione è una risposta stabile e preordinata a un problema del vivere insieme; il gruppo è più flessibile. Un'istituzione può essere un gruppo; un gruppo non è per forza un'istituzione.
 - Ogni regola è un'**aspettativa condivisa**, spesso implicita e appresa per imitazione.
 
 ## Norme e istituzioni
@@ -72,12 +72,13 @@ Il mondo delle istituzioni · Sessione 03
 - <span class="c-def">**Istituzione totale** = luogo chiuso e formalmente amministrato dove si vive e lavora, separati dalla società.</span>
 - Cinque tipi: per incapaci innocui, per pericolosi involontari, prigioni/campi, istituzioni strumentali (caserme, navi), monasteri.
 - <span class="c-tesi">Rompe le barriere tra dormire, lavorare e divertirsi</span>: un luogo, un'autorità, tutti insieme, orari imposti, un piano unico.
-- Frattura **staff/internati**; "esperimento naturale su ciò che si può fare del sé".
+- Frattura **staff/internati**; "esperimento naturale su ciò che può essere fatto del sé". Incompatibile con **lavoro retribuito** e **famiglia**.
 - **Mortificazione del sé**: spoliazione dei ruoli, procedure di ammissione, perdita del nome e del corredo per l'identità, umiliazioni, esposizione contaminante, **circuito**, irreggimentazione.
 - <span class="c-warn">Le giustificazioni ufficiali sono spesso razionalizzazioni.</span>
 - **Sistema dei privilegi**: regole di casa, privilegi (= assenza di privazioni), punizioni.
 - **Adattamenti secondari**, fraternizzazione.
 - Linee di adattamento: ritiro, intransigenza, colonizzazione, conversione, "prendersela calma".
+- Cultura dell'internato: triste biografia, **tempo morto**, attività di rimozione.
 - Uscita: **disculturazione** e **stigmatizzazione**.
 
 ---

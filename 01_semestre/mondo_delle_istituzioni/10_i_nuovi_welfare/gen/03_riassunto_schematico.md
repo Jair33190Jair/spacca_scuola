@@ -25,7 +25,7 @@ Il mondo delle istituzioni · Sessione 10
 - **Welfare mix** → combinazione di pubblico e privato
 - **Diamante** (Ferrera) → Stato · mercato · terzo settore · famiglie e individui
 - **Stato** → finanzia, regola
-- **Terzo settore** → eroga servizi + **voice**
+- **Terzo settore** → eroga servizi + **voice** + **capitale sociale**
   - <span class="c-warn">≠ settore terziario</span>
 - **Monopolio pubblico** → finito, ma ≠ privatizzazione
 - **Famiglia** → risorsa + fattore di crisi
@@ -92,4 +92,4 @@ Il mondo delle istituzioni · Sessione 10
 
 ### Parole chiave
 
-`means-tested` · `universalismo` · `familista` · `outsider` · `settore informale` · `welfare mix` · `diamante del welfare` · `terzo settore` · `voice` · `sicurezza sociale` · `tre pilastri` · `sussidiarietà` · `inverno demografico`
+`means-tested` · `universalismo` · `familista` · `outsider` · `settore informale` · `welfare mix` · `diamante del welfare` · `terzo settore` · `voice` · `capitale sociale` · `sicurezza sociale` · `tre pilastri` · `sussidiarietà` · `inverno demografico`

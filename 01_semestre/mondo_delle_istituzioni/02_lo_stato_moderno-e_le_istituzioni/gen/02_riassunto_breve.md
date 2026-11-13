@@ -16,6 +16,7 @@ Il mondo delle istituzioni · Sessione 02
 
 - **Istituzione** (sociologia) → <span class="c-def">insieme stabile e sistematico di regole di comportamento di una comunità</span>, non solo un apparato (es. matrimonio, calendario delle feste, linguaggio per Berger e Luckmann).
 - Funziona con sanzioni (Durkheim), ma soprattutto con norme **interiorizzate** tramite la socializzazione.
+- **Continuum**: dal massimo controllo (carceri, istituzioni totali) alle regole informali (buone maniere). Processo nei due sensi: consolidamento o **de-istituzionalizzazione**.
 - <span class="c-tesi">Le istituzioni sono costruzioni sociali e storiche</span>: ogni gruppo umano ne crea, ma cambiano nel tempo.
 
 ## Stato moderno
@@ -27,7 +28,7 @@ Il mondo delle istituzioni · Sessione 02
 
 - **1ª** (metà Settecento, Inghilterra): meccanizzazione e **sistema di fabbrica**. **2ª** (fine Ottocento): elettricità, motore a combustione.
 - Conseguenze: **urbanizzazione** e <span class="c-def">**istituzionalizzazione della società**</span> (scuole, eserciti, ospedali, manicomi, prigioni).
-- Manuale: più densità sociale → più divisione del lavoro → istituzioni specializzate (Spencer, Durkheim).
+- Perché nascono (manuale): **bisogni sociali** (funzionalismo), **divisione del lavoro** (Spencer, Durkheim; Weber: conflitti tra istituzioni), **routine** (Berger e Luckmann). Cambiamento: riforma voluta o **path-dependent**.
 
 ## La scuola
 
@@ -36,7 +37,7 @@ Il mondo delle istituzioni · Sessione 02
 - Poi scuola pubblica in Europa (<span class="c-dato">Italia 1859, Svizzera 1874</span>), obbligo fino a 16 anni, **scolarizzazione di massa** dopo gli anni '60.
 - Industria e scuola sono legate: le fabbriche chiedono lavoratori istruiti.
 - <span class="c-dato">Gellner, *Nazioni e nazionalismo* (1983)</span>: società agricola = metodo **uno-a-uno** in famiglia; società moderna = istruzione **centralizzata**, **eso-istruzione**.
-- <span class="c-tesi">«Non il boia, ma il professore»</span>: il **monopolio dell'istruzione** conta più di quello della violenza. Risposta implicita a Foucault (per lui il modello è la prigione).
+- <span class="c-tesi">«non sta il boia, ma il professore»</span>: il **monopolio dell'istruzione** conta più di quello della violenza. Risposta implicita a Foucault (per lui il modello è la prigione).
 - Monopolio = centralizzazione (diplomi, concorsi, riconoscimento statale); i contenuti restano liberi, tranne nelle dittature.
 
 ## L'ospedale e il manicomio
@@ -60,7 +61,7 @@ Il mondo delle istituzioni · Sessione 02
 - **Howard**: denuncia degrado e "febbre carceraria"; celle individuali, silenzio e solitudine per ravvedersi (→ Walnut Street, Filadelfia).
 - **Bentham**, **Panopticon** (1791): un sorvegliante vede tutti senza essere visto → massimo controllo, minimo personale. Mai realizzato davvero, ma <span class="c-impl">il principio di sorveglianza sì</span>.
 - **Foucault** (*Sorvegliare e punire*): dal supplizio di Damiens (1757) al regolamento carcerario. Scompare lo spettacolo, si allenta la presa sul corpo.
-- <span class="c-tesi">La punizione si sposta dal corpo all'anima</span>: interiorizzare le regole, normalizzare. Il giudice giudica l'individuo; potere e sapere vanno insieme.
+- <span class="c-tesi">La punizione si sposta dal corpo all'anima</span>: interiorizzare le regole, normalizzare. Il giudice giudica l'individuo; potere e sapere vanno insieme. «L'anima, prigione del corpo»: prodotta dal potere che sorveglia.
 - **Ignatieff**: nel 1877 carcere moderno fatto (gestione centralizzata, esecuzioni dentro le mura, detenzione per quasi tutti i delitti, archivi criminali, giovani separati dagli adulti).
 - Oggi, per la docente: «rigurgito» punitivo e carceri lontane dalle città; bisogna sapere cosa succede dentro.
 

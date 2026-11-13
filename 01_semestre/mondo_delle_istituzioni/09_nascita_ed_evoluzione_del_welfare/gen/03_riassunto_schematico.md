@@ -27,10 +27,11 @@ Il mondo delle istituzioni · Sessione 09
 - **Collaborazione** → rete; gerarchie professionali
 - **Adattamento** → politiche in cambiamento
 
-| Concetto | Significato | Opposti |
-|----------|-------------|---------|
-| **Integrazione** | farne parte | esclusione / segregazione |
-| **Inclusione** | <span class="c-warn">partecipazione piena</span> | |
+| Concetto | Significato |
+|----------|-------------|
+| **Integrazione** | farne parte |
+| **Inclusione** | <span class="c-warn">partecipazione piena</span> |
+| **Loro opposti** | esclusione, segregazione |
 
 - **Advocacy** → difendere i diritti di chi non riesce da solo
 - **Uguaglianza** → non basta senza **equità**
@@ -64,7 +65,7 @@ Il mondo delle istituzioni · Sessione 09
 
 - **3 pilastri** → prestazioni monetarie; servizi sociali e sanitari; agevolazioni fiscali
 - **Elementi** → universalismo, contributo collettivo, copertura completa, prevenzione della povertà
-- **5 mali** → miseria, malattia, ignoranza, squallore, inattività
+- **5 mali** → miseria, malattia, ignoranza, squallore [?], inattività
 
 ## Crisi
 
@@ -85,8 +86,8 @@ Il mondo delle istituzioni · Sessione 09
 | Chi | Cosa | Quando |
 |-----|------|--------|
 | **Leggi per i poveri** | Inghilterra | <span class="c-dato">XVII-XVIII sec.</span> |
-| **Bismarck** | prime leggi sociali | <span class="c-dato">anni '80 Ottocento</span> |
-| **Beveridge** | rapporto, 3 pilastri, 5 mali | <span class="c-dato">anni '40</span> |
+| **Bismarck** [?] | prime leggi sociali | <span class="c-dato">anni '80 Ottocento</span> |
+| **Beveridge** [?] | rapporto, 3 pilastri, 5 mali | <span class="c-dato">anni '40</span> |
 | **Ferrera** | ricalibratura; *Le politiche sociali*; *The Boundaries of Welfare* | 2006; 2005 |
 | **Saraceno** | *Il welfare. Tra vecchie e nuove disuguaglianze* | 2021 |
 

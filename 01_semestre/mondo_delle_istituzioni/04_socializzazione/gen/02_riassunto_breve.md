@@ -36,8 +36,9 @@ Il mondo delle istituzioni · Sessione 04
 ## Normale non è naturale
 
 - <span class="c-tesi">Ciò che sembra normale è una costruzione sociale, quindi può cambiare.</span>
-- Esempi: lei/tu all'insegnante, alzarsi in piedi, cedere il posto agli anziani, punizioni corporali, baliatico, fidanzamento e matrimonio.
-- In un secolo la crescita dei bambini è passata dalla comunità alla famiglia nucleare (intervento di un docente).
+- Esempi: lei/tu all'insegnante, alzarsi in piedi, cedere il posto agli anziani, punizioni corporali, allattamento da parte di un'altra donna, fidanzamento e matrimonio.
+- Anche il cambiamento segue il ciclo: un comportamento nuovo viene riconosciuto e si diffonde, lentamente.
+- In un secolo la crescita dei bambini è passata dalla comunità alla famiglia nucleare (intervento in aula, forse di un secondo docente [?]).
 - Ognuno interpreta i concetti (il "tavolo") secondo la propria socializzazione.
 - <span class="c-def">**Reificazione** (lettura): vedere i prodotti umani come cose naturali o immutabili</span>. È il grado estremo dell'oggettivazione e tocca istituzioni, ruoli («non ho scelta») e identità.
 
@@ -48,7 +49,7 @@ Il mondo delle istituzioni · Sessione 04
 - Tappe: **imitazione** → **gioco libero** (*play*: assumo ruoli adulti) → **gioco organizzato** (*game*: conosco i ruoli di tutti).
 - <span class="c-es">Guardie e ladri</span>: il bimbo di 4 anni imita e viene incanalato dai grandi.
 - <span class="c-es">Il portiere</span>: per far bene il suo ruolo deve conoscere quelli di tutti.
-- <span class="c-def">**Altro generalizzato**: l'atteggiamento della società interiorizzato</span>. In biblioteca taci senza che nessuno te lo dica; al ballo di gala in jeans ti manca.
+- <span class="c-def">**Altro generalizzato**: l'atteggiamento della società interiorizzato</span>. In biblioteca taci senza che nessuno te lo dica; a un ballo a Vienna [?] in jeans ti manca.
 
 ## Ruoli e legittimazione (lettura)
 

@@ -24,7 +24,7 @@ Il mondo delle istituzioni · Sessione 08
 |---|---|---|
 | **Legislativo** | Assemblea federale | [?] |
 | **Esecutivo** | Consiglio federale | Consiglio di Stato |
-| **Giudiziario** | Tribunale federale, Tribunale penale federale | tribunali cantonali; <span class="c-warn">nessuno comunale</span> |
+| **Giudiziario** | Tribunale federale, Tribunale penale federale [?] | tribunali cantonali; <span class="c-warn">nessuno comunale</span> |
 
 - **Ricorso** → autorità → tribunale cantonale → Tribunale federale
 - **Polizia comunale** → esegue, in certi casi decide

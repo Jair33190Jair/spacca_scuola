@@ -7,7 +7,7 @@
   🔴 c-warn → Attenzione / eccezione
 -->
 
-# Costituzione e diritti fondamentali — Schema
+# L'istituzione statale: fondamenti e caratteristiche svizzere — Schema
 Il mondo delle istituzioni · Sessione 07
 
 ## Istituzione e Stato
@@ -57,7 +57,7 @@ Il mondo delle istituzioni · Sessione 07
 - <span class="c-warn">Costituzioni cantonali sottoposte a quella federale</span>
 - Scopo → diversità linguistica + unità + potere vicino ai cittadini
 
-| | Confederazione | Cantoni (26) | Comuni |
+| | Confederazione | Cantoni (26) | Comuni (2136 CH / 106 TI) |
 |---|---|---|---|
 | Legislativo | Consiglio degli Stati (46) + Consiglio nazionale (200) | Gran Consiglio (90 TI) | Consiglio comunale |
 | Esecutivo | Consiglio federale (7) | Consiglio di Stato (5 TI) | Municipio |
@@ -69,11 +69,13 @@ Il mondo delle istituzioni · Sessione 07
 |---|---|---|
 | Oggetto | Costituzione federale | Leggi del Parlamento |
 | Firme | <span class="c-dato">100'000 in 18 mesi</span> | <span class="c-dato">50'000 in 100 giorni</span> |
-| Iter | Consiglio federale (12 mesi, controprogetto) → Assemblea federale → voto | Voto se firme valide |
+| Iter | Consiglio federale (12 mesi, controprogetto) → Assemblea federale → voto in ogni caso | Voto se firme valide |
 | Maggioranza | <span class="c-warn">Popolo + Cantoni</span> | Solo popolo |
 
 - **Elezioni** → ogni 4 anni, 3 livelli
-- Democrazia diretta → <span class="c-impl">Rousseau (volontà generale) + Locke (consenso)</span>
+- **Democrazia diretta** (per il docente semidiretta) → <span class="c-impl">Rousseau (volontà generale) + Locke (consenso)</span>
+- **Strumenti di controllo democratico** → legislativo vincolato alla volontà popolare
+- **Rousseau** → volontà generale sempre retta, <span class="c-warn">decisioni del popolo non per forza</span>
 
 ---
 
@@ -86,7 +88,6 @@ Il mondo delle istituzioni · Sessione 07
 | John Locke | Liberalismo, consenso, diritti naturali | 1632–1704 |
 | Jean-Jacques Rousseau | Volontà generale | 1712–1778 |
 | Montesquieu | Separazione dei poteri | — |
-| Comuni | 2136 in CH, 106 in TI | — |
 
 ### Parole chiave
 

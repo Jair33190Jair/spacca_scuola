@@ -37,14 +37,15 @@ Il mondo delle istituzioni · Sessione 05
 - Funziona come **pilota automatico**: evita di dover scegliere tutto consapevolmente.
 - Esempi: gusti alimentari, accento, modo di vestire, rapporto con lo studio, fiducia o sfiducia nelle istituzioni.
 - <span class="c-def">**Riproduzione**</span>: l'habitus passa da una generazione all'altra in modo naturale → <span class="c-tesi">la società resiste al cambiamento</span>.
-- <span class="c-warn">Chi cresce povero ha molte più probabilità di restarlo, anche in Svizzera</span> (*La forza del destino*, 2025; comunicato dell'Ufficio federale di statistica).
+- <span class="c-warn">Chi cresce povero ha molte più probabilità di restarlo, anche in Svizzera</span> (*La forza del destino*, 2025; comunicato dell'Ufficio federale di statistica [?]).
 
 ## Campo
 
 - Lo spazio sociale è diviso in **campi** (religioso, politico, giuridico, scolastico...).
 - <span class="c-def">Campo = microcosmo con **fine specifico**, **regole e autorità proprie**, **autonomia relativa**</span>.
-- Metafora del **calcio**: fine (vincere), ruoli, regole, arbitri e federazione, autonomia rispetto al tennis.
+- Metafora del **calcio**: fine (vincere), ruoli, regole, allenatori e istituzioni del campionato, autonomia rispetto al tennis.
 - È **campo di forze** e **campo di battaglia**: si compete per il capitale. Non è stabile né immutabile.
+- I campi sono **gerarchizzati**: non hanno tutti lo stesso peso.
 
 ## Capitale
 

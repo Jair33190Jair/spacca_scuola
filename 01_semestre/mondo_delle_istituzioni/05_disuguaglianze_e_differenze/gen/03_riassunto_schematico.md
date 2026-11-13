@@ -43,6 +43,7 @@ Il mondo delle istituzioni · Sessione 05
   - metafora: campo da calcio
 - **Campo di forze + campo di battaglia** → competizione per il capitale
 - <span class="c-warn">Non stabile né immutabile</span>
+- **Campi gerarchizzati** → non tutti con lo stesso peso
 
 ## Capitale
 
@@ -90,7 +91,9 @@ Il mondo delle istituzioni · Sessione 05
 | Durkheim | «trattare i fatti come cose» | — |
 | Berger & Luckmann | istituzionalizzazione | — |
 | Paolucci | attore sociale come relazione dialettica | 2002 |
-| Lucchini, Negrelli & Pisati | *La forza del destino* | 2025 |
+| Lucchini, Negrelli & Pisati (a cura di) | *La forza del destino* | 2025 |
+| Santoro | *Effetto Bourdieu* (bibliografia) | 2014 |
+| Wacquant | potere simbolico e gruppi (bibliografia) | 2012 |
 
 ### Parole chiave
 

@@ -7,10 +7,10 @@
   🔴 c-warn → Attenzione / eccezione
 -->
 
-# Costituzione e diritti fondamentali — Sintesi
+# L'istituzione statale: fondamenti e caratteristiche svizzere — Sintesi
 Il mondo delle istituzioni · Sessione 07
 
-> Dallo "perché obbediamo allo Stato?" alla busta delle votazioni: teoria e Svizzera in un colpo solo. Ripassala bene, la tabella dei poteri torna sempre.
+> Dal "perché obbediamo allo Stato?" alla busta delle votazioni: teoria e Svizzera in un colpo solo. Ripassala bene, la tabella dei poteri torna sempre.
 
 ## Istituzione e Stato
 
@@ -24,7 +24,7 @@ Il mondo delle istituzioni · Sessione 07
 - <span class="c-def">**Legittimità**</span>: base morale e sociale che fa accettare il potere come giusto. Senza legittimità: resistenze, instabilità, guerre civili.
 - **Weber, tre tipi**: **tradizionale** (consuetudini), **carismatica** (leader), **razionale-legale** (leggi e procedure, fondamento delle società moderne).
 - In Svizzera prevale la **razionale-legale** (Stato di diritto); un po' di tradizione (federalismo come identità), carisma quasi assente (7 consiglieri federali).
-- <span class="c-def">**Autorità**</span>: diritto di governare e far rispettare le leggi. Non solo **monopolio della violenza legittima** (Weber: polizia, esercito), ma capacità di orientare i comportamenti in modo accettato (es. patto formativo SUPSI).
+- <span class="c-def">**Autorità**</span>: diritto di governare e far rispettare le leggi. Non solo **monopolio della violenza legittima** (Weber: polizia, esercito), ma capacità di orientare i comportamenti in modo accettato (es. patto formativo a scuola).
 - <span class="c-tesi">Più l'autorità è accettata, meno serve la forza.</span> Gli Stati più violenti sono i più instabili.
 - Legittimità e autorità sono **interconnesse**: servono entrambe.
 

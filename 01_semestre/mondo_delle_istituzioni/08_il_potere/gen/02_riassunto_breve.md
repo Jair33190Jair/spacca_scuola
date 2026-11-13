@@ -21,7 +21,7 @@ Il mondo delle istituzioni · Sessione 08
 ## Stato di diritto
 
 - <span class="c-def">**Stato di diritto**</span>: anche lo Stato sottostà alla legge. Le leggi precedono l'operato dello Stato e lo determinano.
-- **Divisione dei poteri**: legislativo (Assemblea federale), esecutivo (Consiglio federale; Consiglio di Stato), giudiziario (Tribunale federale, Tribunale penale federale, tribunali cantonali).
+- **Divisione dei poteri**: legislativo (Assemblea federale), esecutivo (Consiglio federale; Consiglio di Stato), giudiziario (Tribunale federale, Tribunale penale federale [?], tribunali cantonali).
 - Contro le decisioni delle autorità si ricorre al tribunale cantonale e poi al Tribunale federale.
 - Nessun tribunale a livello comunale; la **polizia comunale** esegue e in certi casi decide. In Ticino l'**ARP** è rimasta comunale.
 - Un potere non può fare il lavoro di un altro.
@@ -36,7 +36,7 @@ Il mondo delle istituzioni · Sessione 08
 
 - Il diritto dice sempre: **chi fa cosa** (competenza), **come** (diritto applicabile), **fin dove**, **quali diritti e doveri** hanno gli utenti.
 - Lavoro **interdisciplinare e interistituzionale**: rischio di <span class="c-warn">**conflitto di competenze**</span> (due sulla stessa sedia).
-- Domanda guida: "Cosa devo fare io? E quello che non faccio io, chi lo fa?"
+- Domanda guida: cosa spetta a me? E quello che non faccio io, chi lo fa?
 
 ## L'albero del diritto
 

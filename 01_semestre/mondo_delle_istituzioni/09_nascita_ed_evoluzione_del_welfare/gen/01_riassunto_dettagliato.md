@@ -21,24 +21,24 @@ Tradotto alla lettera, **welfare state** vuol dire "Stato del benessere": lo Sta
 Tre pezzi da tenere a mente:
 
 - **Politiche pubbliche:** è lo Stato che agisce, non il buon cuore di qualcuno.
-- **Economia di mercato:** il welfare nasce dentro il capitalismo, non contro di esso.
+- **Economia di mercato:** il welfare interviene dentro il mondo capitalista, per correggerne gli effetti.
 - **Redistribuzione deliberata e regolamentata:** il mercato distribuisce i redditi a modo suo, lo Stato corregge il risultato, con decisioni e regole.
 
 L'espressione entra nell'uso in <span class="c-dato">Gran Bretagna negli anni della Seconda guerra mondiale</span>. In italiano si traduce con **Stato sociale** oppure **Stato assistenziale**. <span class="c-warn">"Stato assistenziale" ha una sfumatura negativa: occhio a come lo usi.</span>
 
 ### Buono per definizione? No
 
-Il docente apre con una frase sua, da tenere a mente:
+Il docente (<span class="c-dato">Andrea Banfi</span>) apre con una frase sua, scritta in slide, da tenere a mente:
 
-> Il welfare state è un'istituzione complessa; è progettato per essere equo e solidale, e in molti casi lo è veramente. Tuttavia non è intrinsecamente buono e tanto meno perfetto. La sua efficacia dipende da come è strutturato, finanziato e gestito e dal contesto politico, economico e culturale in cui opera.
+> Il welfare state è un'istituzione complessa; è progettato per essere equo e solidale, e in molti casi lo è veramente. Tuttavia non è intrinsecamente buono e tanto meno perfetto. La sua efficacia dipende da come è strutturato finanziato e gestito e dal contesto politico, economico e culturale in cui opera.
 
 A voce aggiunge una provocazione: dopo "lo è veramente" potrebbe mettere anche un punto interrogativo. <span class="c-tesi">Il welfare non è una cosa buona in sé: vale quanto il modo in cui è costruito.</span> Secondo il docente è anche un tema caldo del dibattito pubblico, dove c'è chi ne approfitta [?], ma resta una base essenziale perché una società possa rispondere ai bisogni dei suoi cittadini.
 
 ### Un'istituzione: quindi cura e controllo insieme
 
-Da un intervento in aula nasce un nodo centrale: la **tensione tra controllo e cura**. Il welfare vuole migliorare la vita delle persone, ma lo Stato controlla, decide, taglia. Il docente conferma: il welfare è la versione "solidale" dello Stato, ma resta un'istituzione. Quindi sta "sopra" le situazioni concrete e funziona con regolamentazioni e deliberazioni prese a monte.
+Da un intervento in aula nasce un nodo centrale: la **tensione tra controllo e cura**. Il welfare vuole migliorare la vita delle persone, ma lo Stato controlla, decide, taglia. Il docente conferma: il welfare dovrebbe essere la versione "solidale", ma resta un'istituzione. Quindi sta "sopra" le situazioni concrete e funziona con regolamentazioni e deliberazioni prese a monte.
 
-Altra domanda d'aula: **chi è "cittadino"?** Il docente lo intende in senso ampio: il sistema si rivolge a chi è presente sul territorio, ma le regole distinguono tra residente, persona di passaggio, straniero con un certo permesso. <span class="c-impl">Il welfare ha quindi anche un lato di inclusività/esclusività: decidere chi rientra è già una scelta politica.</span>
+Altra domanda d'aula: **chi è "cittadino"?** Il docente lo intende in senso ampio: il sistema si rivolge a chi è presente sul territorio, ma le regole distinguono tra tipi di presenza diversi, come il residente e la persona di passaggio. In aula si aggiunge il caso di chi ha solo un permesso. <span class="c-impl">Il welfare ha quindi anche un lato di inclusività/esclusività: chi rientra lo stabiliscono le regole.</span>
 
 <span class="c-es">Esempio dall'aula: in Svizzera una persona straniera con un certo permesso, se chiede aiuti sociali, rischia di perdere il permesso e di essere allontanata; in un caso la persona ha vinto solo davanti al Tribunale federale.</span> Il docente commenta che bisogna capire quale momento politico sta dietro a una modifica di legge, e che una norma si può applicare in modo più o meno restrittivo: è anche una scelta politica, con differenze nella prassi ticinese [?]. Verrà ripreso nel corso di sicurezza sociale, al secondo semestre.
 
@@ -54,10 +54,10 @@ Il docente è netto: voi lavorerete **dentro** questo sistema. Le slide danno se
 | **Accesso ai servizi** | Devi conoscere sussidi, assistenza sociosanitaria, educazione… per orientare le persone. È un dovere professionale. |
 | **Inclusione sociale** | Conoscere il sistema permette di intervenire meglio per le persone vulnerabili. |
 | **Giustizia sociale** | Permette di fare advocacy per persone e gruppi marginalizzati. |
-| **Collaborazione** | Il sistema è una rete di professionisti: da soli non si va lontano. |
+| **Collaborazione** | Il sistema è una rete di professionisti: servono interventi integrati e multidisciplinari, da soli non si va lontano. |
 | **Adattamento** | Le politiche cambiano: devi restare aggiornato. |
 
-Il modello ecologico di <span class="c-dato">Bronfenbrenner</span> spunta da una domanda d'aula: dove sta il welfare? Il docente lo colloca nella dimensione più **macro**, da cui si scende fino alla situazione concreta della singola persona. Conoscere il sistema serve proprio a trovare i "passaggi" per arrivare a lei. È come la mappa di Fallout: senza, giri a vuoto anche se il tesoro è a due passi.
+Il modello ecologico di <span class="c-dato">Bronfenbrenner</span> [?] (in trascrizione "bran Bre") spunta da una domanda d'aula: dove sta il welfare? Il docente lo colloca nella dimensione più **macro**, da cui si scende fino alla situazione concreta della singola persona. Conoscere il sistema serve proprio a trovare i "passaggi" per arrivare a lei. È come la mappa di Fallout: senza, giri a vuoto anche se il tesoro è a due passi.
 
 ### Integrazione non è inclusione
 
@@ -77,7 +77,7 @@ Un intervento d'aula aggiunge: <span class="c-tesi">l'uguaglianza da sola non st
 Sulla **collaborazione** il docente è appassionato: la definisce il cuore pulsante del lavoro sociale. Nelle reti però esistono **gerarchie professionali**.
 
 - <span class="c-es">Il medico ha culturalmente una certa autorità e la sua voce tende a prevalere.</span>
-- <span class="c-es">I funzionari pubblici sanno poco di lavoro sociale, ma molto di regole, procedure e formulari.</span> E lì si aprono zone grigie in cui anche noi andiamo in affanno.
+- <span class="c-es">I funzionari pubblici probabilmente sanno poco di lavoro sociale in sé, ma molto di regole, procedure e formulari.</span> E lì si aprono zone grigie in cui anche noi andiamo in affanno.
 
 Collaborare significa riconoscere il pensiero dell'altro anche quando non coincide con il tuo.
 
@@ -93,13 +93,14 @@ Lo scopo del welfare state è garantire **benessere, libertà e sicurezza**, pro
 |-------|------|---------|
 | **Benessere** | Servizi pubblici essenziali con accesso universale (sanità, istruzione, assistenza sociale) | <span class="c-es">Sistema sanitario svizzero: accesso alle cure per tutti</span> |
 | | Sostegno economico con redistribuzione del reddito (sussidi, pensioni, aiuti alle famiglie) | <span class="c-es">Contrasto alla povertà</span> |
-| **Libertà** | <span class="c-def">Libertà positiva</span>: opportunità reali, togliendo le barriere economiche e sociali | <span class="c-es">Istruzione gratuita per tutti, a prescindere dal reddito</span> |
+| **Libertà** | <span class="c-def">Libertà positiva</span>: opportunità reali, togliendo le barriere economiche e sociali | <span class="c-es">Istruzione gratuita per tutti, a prescindere dal reddito (in Ticino quella obbligatoria è gratuita)</span> |
 | | Protezione da precarietà e incertezza, che limitano la scelta | <span class="c-es">Disoccupazione: cerchi lavoro senza l'indigenza immediata</span> |
 | **Sicurezza** | Protezione sociale da malattia, disoccupazione, vecchiaia, disabilità | <span class="c-es">Pensione: reddito agli anziani</span> |
 | | Stabilità economica: meno disparità, più coesione, meno tensioni politiche e sociali | |
 
-Tre osservazioni del docente:
+Quattro osservazioni del docente:
 
+- La **qualità della vita** è un tema trasversale a tutti gli ambiti del lavoro sociale.
 - La **sicurezza** non la garantiscono solo esercito e polizia: <span class="c-impl">anche il welfare è un'istituzione di sicurezza.</span>
 - La **povertà** cresce anche nelle società ricche, Svizzera compresa.
 - Il **sistema pensionistico** si sta fragilizzando. <span class="c-es">Lo mostrano le recenti votazioni sull'età di pensionamento delle donne e sulla 13ª AVS, che per alcuni anziani è l'unica entrata.</span> Anche i costi della sanità mettono alla prova il principio di uguaglianza [?].
@@ -116,7 +117,7 @@ Il welfare vero e proprio nasce tra <span class="c-dato">fine Ottocento e inizio
 
 ### I germogli: Bismarck
 
-La parola "germogli" è proprio del docente. Negli <span class="c-dato">anni '80 dell'Ottocento</span> il cancelliere tedesco <span class="c-dato">Otto von Bismarck</span> introduce le prime leggi sociali: assicurazioni contro gli infortuni sul lavoro, assicurazioni sanitarie, pensioni di vecchiaia e invalidità. Ci sono ancora oggi.
+La parola "germogli" è proprio del docente. Negli <span class="c-dato">anni '80 dell'Ottocento</span> il cancelliere tedesco <span class="c-dato">Otto von Bismarck</span> [?] (in trascrizione il nome è storpiato: "Ottoma") introduce le prime leggi sociali: assicurazioni contro gli infortuni sul lavoro, assicurazioni sanitarie, pensioni di vecchiaia e invalidità. Ci sono ancora oggi.
 
 <span class="c-tesi">Ecco di nuovo cura e controllo: le leggi tutelano gli operai, ma servono anche a calmare il conflitto sociale</span> e i movimenti che agitavano le fabbriche.
 
@@ -128,7 +129,7 @@ La parola "germogli" è proprio del docente. Negli <span class="c-dato">anni '80
 | **Consolidamento** | <span class="c-dato">Dopo la Prima guerra mondiale</span> | Da assicurazione dei lavoratori ad assicurazione sociale | Tronco |
 | **Espansione** | <span class="c-dato">Dopo la Seconda guerra mondiale</span> ("trentennio glorioso") | Modello universalistico in tutta Europa | Chioma |
 
-**Sperimentazione.** Le misure sono **non discrezionali** (non dipendono dalla volontà di qualcuno che decide "a te sì, a te no") e **semi-automatiche**: legate a condizioni oggettive, previa verifica. <span class="c-es">Esempio: raggiungi l'età e la pensione ti spetta, una volta verificata la condizione.</span>
+**Sperimentazione.** Le misure sono **non discrezionali** (non dipendono dalla volontà di qualcuno che decide a chi sì e a chi no) e **semi-automatiche**: legate a condizioni oggettive, previa verifica. <span class="c-es">Esempio: raggiungi l'età e la pensione ti spetta, una volta verificata la condizione.</span>
 
 **Consolidamento.** Il sistema allarga lo sguardo: dietro al lavoratore c'è una famiglia con i suoi bisogni. <span class="c-es">Nascono gli assegni familiari, che esistono ancora oggi.</span> Compare anche l'idea di una **protezione minima in base ai bisogni**, oltre la sola categoria dei lavoratori.
 
@@ -138,7 +139,7 @@ Copre i **quattro rischi principali**, ancora oggi alla base del sistema: **mala
 
 ### Il rapporto Beveridge
 
-La cornice dell'espansione è il **rapporto Beveridge**, firmato dall'alto funzionario inglese <span class="c-dato">Sir William Beveridge</span>. Progetta un sistema di **social service e social security** su tre pilastri:
+La cornice dell'espansione è il **rapporto Beveridge**, firmato dall'alto funzionario inglese <span class="c-dato">Sir William Beveridge</span> [?] (in trascrizione "Behge" e "Si William Berli"). Progetta un sistema di **social service e social security** su tre pilastri:
 
 1. **Prestazioni monetarie**
 2. **Servizi sociali e sanitari** accessibili in modo universalistico
@@ -155,7 +156,7 @@ Il rapporto ha cinque grandi mali da sconfiggere. Sono i cinque boss finali di B
 | **Miseria** | Povertà economica |
 | **Malattia** | Mancanza di cure |
 | **Ignoranza** | Scarsa istruzione, analfabetismo |
-| **Squallore** (*squalor*) | Condizioni abitative inadeguate |
+| **Squallore** (*squalor*) [?] | Condizioni abitative inadeguate |
 | **Inattività** | Disoccupazione |
 
 Tag: **"MaMI, SI!"** (Miseria, Malattia, Ignoranza, Squallore, Inattività). Secondo il docente sono ancora la cornice del sistema attuale.
@@ -174,7 +175,7 @@ Bel pezzo di storia portato a casa. Ora arriva la siccità.
 
 La risposta è la <span class="c-def">ricalibratura</span>: un processo di cambiamento istituzionale segnato da **vincoli endogeni** (interni al paese) ed **esogeni** (esterni), in cui **programmi migliorativi e scelte restrittive** dipendono gli uni dalle altre. Pensala come una **potatura**: tagli da una parte per far crescere altrove. Non muore l'albero, cambia forma.
 
-Il concetto è di <span class="c-dato">Ferrera</span>, che il docente presenta come uno dei massimi studiosi del tema. Ha due facce:
+Il docente lo lega a <span class="c-dato">Ferrera</span>, citandolo parlando della parte distributiva e presentandolo come uno dei massimi studiosi, in Italia e non solo. Ha due facce:
 
 **Ricalibratura funzionale:** risponde ai nuovi bisogni. Riguarda soprattutto la **prima infanzia** e la **vecchiaia**: gli anziani sono sempre più numerosi con bisogni in crescita, i bambini sempre meno ma con bisogni nuovi. Ci sono anche **nuovi rischi e nuove forme di povertà**.
 

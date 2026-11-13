@@ -16,6 +16,7 @@ Il mondo delle istituzioni · Sessione 02
   - non solo apparati: matrimonio, feste, linguaggio
 - **Costruzione sociale e storica** → varia tra società e nel tempo
 - **Controllo** → sanzioni + norme interiorizzate (socializzazione)
+- **Continuum** → massimo controllo (carceri, istituzioni totali) ↔ regole informali (buone maniere)
 
 ## Stato moderno
 
@@ -28,6 +29,11 @@ Il mondo delle istituzioni · Sessione 02
 - **1ª rivoluzione** → meccanizzazione + sistema di fabbrica
 - **2ª rivoluzione** → elettricità + motore a combustione
 - → **urbanizzazione** → **istituzionalizzazione** (scuole, eserciti, ospedali, manicomi, prigioni)
+- **Perché nascono**
+  - bisogni sociali → funzionalismo, multifunzionalità
+  - divisione del lavoro → Spencer, Durkheim; Weber: conflitti
+  - routine → Berger e Luckmann
+- **Cambiamento** → riforma voluta oppure path-dependent
 
 ## Le tre istituzioni
 
@@ -73,20 +79,22 @@ Il mondo delle istituzioni · Sessione 02
 
 | Chi | Cosa | Quando |
 |-----|------|--------|
+| Pinel | fondatore psichiatria moderna | 1745-1826 |
+| Damiens | supplizio (Foucault) | 1757 |
 | Beccaria | *Dei delitti e delle pene* | <span class="c-dato">1764</span> |
 | Howard | *Lo stato delle prigioni* | 1774 |
 | Narrenturm | primo manicomio, Vienna | <span class="c-dato">1784</span> |
 | Granducato di Toscana | abolisce la pena di morte | <span class="c-dato">1786</span> |
 | Condorcet | scritti sull'istruzione pubblica | 1791-1792 |
 | Bentham | Panopticon | 1791 |
-| Pinel | fondatore psichiatria moderna | 1745-1826 |
-| Damiens | supplizio (Foucault) | 1757 |
 | Italia / Svizzera | istruzione obbligatoria | 1859 / 1874 |
 | Ignatieff | sistema carcerario moderno | 1877 |
+| Goffman | istituzioni totali | 1961 |
+| Antipsichiatria | Basaglia | anni '70 |
 | Foucault | *Sorvegliare e punire* | 1975 |
-| Gellner | *Nazioni e nazionalismo* | 1983 |
 | Svizzera | fine internamenti amministrativi | <span class="c-dato">1981</span> |
+| Gellner | *Nazioni e nazionalismo* | 1983 |
 
 ### Parole chiave
 
-`Stato moderno` · `monopolio` · `urbanizzazione` · `istituzionalizzazione` · `eso-istruzione` · `scolarizzazione di massa` · `assistenza/cura` · `diritto alla salute` · `antipsichiatria` · `de-istituzionalizzazione` · `supplizio` · `Panopticon` · `normalizzazione` · `istituzione totale` · `ambivalenza` · `costruzione sociale`
+`Stato moderno` · `monopolio` · `urbanizzazione` · `istituzionalizzazione` · `continuum` · `controllo sociale` · `path-dependent` · `eso-istruzione` · `scolarizzazione di massa` · `assistenza/cura` · `diritto alla salute` · `antipsichiatria` · `de-istituzionalizzazione` · `supplizio` · `Panopticon` · `normalizzazione` · `istituzione totale` · `ambivalenza` · `costruzione sociale`

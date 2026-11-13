@@ -34,13 +34,13 @@ E pensa a cinque modi di curare lo stesso giardino.
 | **Socialdemocratico** | Svezia, Norvegia, Danimarca, Finlandia | Universalismo, servizi pubblici di qualità, tasse progressive | Coesione alta, disuguaglianza bassa, fisco pesante | Irrigazione automatica per tutti, bolletta salata |
 | **Conservatore-corporativo** | Germania, Austria, Francia, Belgio, Paesi Bassi | Prestazioni legate ai contributi, sistemi per categorie professionali, famiglia sostenuta | Buona protezione, meno tutele per gli outsider, disuguaglianze di genere e tra professioni | Ogni aiuola ha il suo impianto, chi sta fuori resta all'asciutto |
 | **Mediterraneo** | Italia, Spagna, Grecia, Portogallo | Famiglia come rete principale, interventi pubblici frammentati | Disuguaglianze generazionali, dipendenza dalla famiglia | Ci pensa la nonna con l'annaffiatoio |
-| **Europa dell'Est** | Polonia, Ungheria, Rep. Ceca, Slovacchia, Estonia ecc. | Transizione dopo il <span class="c-dato">1991</span>, forte eterogeneità | Protezione più bassa, povertà in alcuni Paesi | Terreno ripiantato con specie diverse |
+| **Europa dell'Est** | Polonia, Ungheria, Rep. Ceca, Slovacchia, Estonia ecc. | Transizione verso modelli misti dopo il <span class="c-dato">1991</span>, forte eterogeneità | Protezione più bassa, povertà in alcuni Paesi | Terreno ripiantato con specie diverse |
 
 Ora i dettagli che fanno la differenza.
 
 **Liberale.** Il welfare è <span class="c-def">means-tested</span>, cioè basato sulla prova del bisogno: <span class="c-tesi">se hai bisogno, lo devi dimostrare.</span> Lo Stato ha un ruolo residuale e molti servizi arrivano da privati o assicurazioni private. Il docente indica il Regno Unito come centro di diffusione dell'individualismo negli scorsi decenni. E sì, tre Paesi su quattro non sono europei: è il mondo anglosassone.
 
-**Socialdemocratico.** È il rovescio del liberale: l'<span class="c-def">universalismo</span> garantisce l'accesso ai servizi a tutta la popolazione. Il docente ricorda che i Paesi scandinavi hanno politiche sociali valide ma una tassazione più alta della nostra. Anche loro fanno fatica oggi, però cercano di mantenere il modello.
+**Socialdemocratico.** È il rovescio del liberale: l'<span class="c-def">universalismo</span> garantisce l'accesso ai servizi a tutta la popolazione, e lo Stato ha il ruolo forte di garantire l'uguaglianza e ridurre le disparità. Il docente ricorda che i Paesi scandinavi hanno politiche sociali valide ma una tassazione più alta della nostra. Anche loro fanno fatica oggi, però cercano di mantenere il modello.
 
 **Conservatore-corporativo.** "Corporativo" perché legato alle corporazioni professionali. Delegare molto alle categorie lascia scoperto chi non ne fa parte: disoccupati e <span class="c-def">outsider</span> del mondo del lavoro. La famiglia è un attore da sostenere, in origine pensata in senso tradizionale; col tempo si integrano anche le evoluzioni delle famiglie di oggi.
 
@@ -71,7 +71,7 @@ La risposta è il <span class="c-def">welfare mix</span>: combinare pubblico e p
 
 1. **Fine del monopolio pubblico:** l'autorità delega gran parte delle competenze a organizzazioni non pubbliche (<span class="c-dato">De Leonardis 2006</span>).
 2. **Alternativa alla semplice privatizzazione:** è diverso dal modello anglosassone, che punta sul privato.
-3. **Centralità complementare del terzo settore:** per l'efficienza dei servizi, per il potenziale di solidarietà della società civile e per restituirle capacità e responsabilità di auto-organizzazione (<span class="c-dato">De Leonardis 2010</span>).
+3. **Centralità complementare del terzo settore:** per l'efficienza dei servizi, per il potenziale di solidarietà della società civile e per restituirle capacità e responsabilità di auto-organizzazione (<span class="c-dato">De Leonardis 2010</span>). Il docente parla di mobilitare il **capitale sociale**: la società civile stessa diventa una risorsa.
 4. **Divisione dei ruoli:** i livelli centrali finanziano e regolano (leggi, regolamenti, politiche); il terzo settore eroga i servizi su mandato e fa da <span class="c-def">voice</span>, cioè dà voce a istanze di gratuità e solidarietà diverse da quelle di Stato e mercato.
 5. **La famiglia tradizionale resta un problema:** soprattutto nel welfare mediterraneo è uno dei fattori di «crisi di sostenibilità e di legittimità delle politiche sociali» (<span class="c-dato">De Leonardis 2006</span>).
 
@@ -98,20 +98,20 @@ Si parla spesso dello "stesso" sistema con quattro nomi, ma <span class="c-tesi"
 | **Stato assistenziale** | Dal <span class="c-dato">1970</span> | Usato dai critici (area conservatrice e liberale): lo Stato interviene troppo |
 | **Sicurezza sociale** | Il termine più definito, in ambito scientifico | Più ampio: include anche la copertura garantita da privati |
 
-**Assicurazioni sociali.** Nel <span class="c-dato">1890</span> la Costituzione (<span class="c-dato">art. 34bis</span>) affida alla Confederazione il compito di organizzare i singoli rami assicurativi, soprattutto malattie e infortuni, sul modello tedesco che abbiamo visto con Bismarck. Dopo il voto del <span class="c-dato">1912</span> nascono l'**Ufficio federale delle assicurazioni sociali** (<span class="c-dato">1913</span>) e il **Tribunale federale delle assicurazioni sociali** (<span class="c-dato">1917</span>).
+**Assicurazioni sociali.** Nel <span class="c-dato">1890</span> la Costituzione (<span class="c-dato">art. 34bis</span>) affida alla Confederazione il compito di organizzare i singoli rami assicurativi, soprattutto malattie e infortuni, sul modello tedesco che abbiamo visto con Bismarck. Dopo il voto del <span class="c-dato">1912</span> sull'assicurazione contro malattie e infortuni nascono l'**Ufficio federale delle assicurazioni sociali** (UFAS, <span class="c-dato">1913</span>) e il **Tribunale federale delle assicurazioni sociali** (<span class="c-dato">1917</span>).
 
 **Stato sociale e assistenziale.** Il dibattito tra chi vuole più Stato e chi meno è ancora vivo. A livello internazionale il rapporto Beveridge aveva dato una connotazione positiva a "welfare state"; in Svizzera questa arriva solo gradualmente.
 
 **Sicurezza sociale.** Nasce negli Stati Uniti con il <span class="c-dato">Social Security Act del 1935</span>, nel quadro del New Deal. Poi si diffonde:
 
 - <span class="c-dato">1945</span>: Sécurité sociale francese
-- <span class="c-dato">1948</span>: Dichiarazione universale dei diritti dell'uomo, art. 22 (diritto alla sicurezza sociale)
-- <span class="c-dato">1952</span>: Convenzione OIL sulle norme minime, che fissa i rischi da coprire
+- <span class="c-dato">1948</span>: Dichiarazione universale dei diritti dell'uomo dell'ONU, art. 22 (diritto alla sicurezza sociale)
+- <span class="c-dato">1952</span>: Convenzione dell'OIL (Organizzazione internazionale del lavoro) sulle norme minime, che fissa i rischi da coprire
 - <span class="c-dato">1977</span>: la Svizzera la ratifica, perché prima non soddisfaceva i criteri minimi
 
 <span class="c-warn">Attenzione: la slide parla di «nove tipi di rischio» ma ne elenca otto</span> (malattia, perdita di guadagno per malattia, vecchiaia, infortuni e malattie professionali, maternità, invalidità, morte, oneri familiari).
 
-Il docente sottolinea il filo conduttore: 25 anni per ratificare, e tempi lunghi anche per altre convenzioni, come quella sui diritti del fanciullo. La Svizzera si prende sempre il suo tempo.
+Il docente sottolinea il filo conduttore: oltre una ventina d'anni per ratificare (dal 1952 al 1977), e tempi lunghi anche per altre convenzioni, come quella sui diritti del fanciullo. La Svizzera si prende sempre il suo tempo.
 
 La definizione da sapere è quella dell'**UFAS**:
 
@@ -123,7 +123,7 @@ Il docente accenna al tema ciclico della **cassa malati pubblica**. A suo parere
 
 ## 5. Le quattro tappe del welfare svizzero
 
-Rispetto al resto dell'Europa occidentale la Svizzera accumula ritardi. La sua storia è segnata da conflitti sociali e politici. Riprendendo l'albero della lezione 09, eccola in quattro fasi:
+Rispetto al resto dell'Europa occidentale la Svizzera accumula ritardi: per molto tempo le prestazioni sono meno estese e si ampliano davvero solo dalla seconda metà del Novecento. La sua storia è segnata da conflitti sociali e politici. Riprendendo l'albero della lezione 09, eccola in quattro fasi:
 
 | Tappa | Periodo | Fatti chiave | Immagine |
 |---|---|---|---|
@@ -146,7 +146,7 @@ Il regime obbligatorio del <span class="c-dato">1985</span> sancisce il **princi
 
 ## 6. Chi fa cosa: attori e livelli
 
-Le prime organizzazioni nascono dalla **società civile** (associazioni caritatevoli). Nel Novecento vengono sostituite progressivamente da autorità e istituzioni pubbliche: UFAS e **INSAI** (oggi Suva), poi gli apparati di AVS, AI e degli altri rami.
+Le prime organizzazioni nascono dalla **società civile** (associazioni caritatevoli). Nel Novecento vengono sostituite progressivamente da autorità e istituzioni pubbliche: UFAS e **INSAI** (Istituto nazionale di assicurazione infortuni, oggi Suva), poi gli apparati di AVS, AI e degli altri rami.
 
 Ma i privati non spariscono:
 
@@ -165,7 +165,7 @@ La chiave è la <span class="c-def">sussidiarietà</span>: affidare un compito a
 
 <span class="c-tesi">La Svizzera ha un welfare misto, che riflette l'approccio federalista, decentrato e sussidiario.</span> Tre caratteri principali:
 
-- **Sussidiarietà:** responsabilità divise tra Confederazione, Cantoni e Comuni.
+- **Sussidiarietà:** responsabilità divise tra Confederazione, Cantoni e Comuni, con gran parte di gestione e finanziamento a livello cantonale e comunale.
 - **Orientamento liberale:** iniziativa privata e autoresponsabilità, con sostegno pubblico quando serve.
 - **Solidarietà sociale:** meccanismi redistributivi per chi ne ha bisogno.
 
@@ -202,10 +202,10 @@ Il Ticino si inserisce nel quadro svizzero: <span class="c-def">sistema corporat
 Dove il docente si sofferma:
 
 - **Politiche familiari:** secondo lui mettono il Ticino in luce a livello svizzero per proattività e innovazione. Ulteriori sussidi sono stati possibili grazie a un voto popolare legato al <span class="c-dato">2017</span> [?].
-- **Sussidi ai premi (RIPAM):** <span class="c-warn">sono cantonali, quindi non sono garantiti allo stesso modo in ogni Cantone.</span>
+- **Sussidi ai premi (RIPAM [?], nella trascrizione «attivi PAM»):** <span class="c-warn">sono cantonali, quindi non sono garantiti allo stesso modo in ogni Cantone.</span>
 - **Spitex:** realtà ben radicata e organizzata in Ticino.
 
-**L'assistenza sociale** mostra bene il federalismo. In Ticino la gestisce il **Cantone**, che raccoglie le domande tramite sportelli sul territorio (la registrazione sembra dire "AVS" [?]). In altri Cantoni sono i **Comuni** a rilevare, valutare, decidere ed erogare.
+**L'assistenza sociale** mostra bene il federalismo. In Ticino la gestisce il **Cantone**, che raccoglie le domande tramite sportelli sul territorio (la trascrizione dice «sportelli laVS» [?], nome incerto). In altri Cantoni sono i **Comuni** a rilevare, valutare, decidere ed erogare.
 
 <span class="c-impl">Anche in Ticino i Comuni però contribuiscono:</span> il Cantone paga l'assistenza e poi chiede a ciascun Comune una quota di rimborso in base ai suoi cittadini beneficiari.
 

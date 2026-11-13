@@ -32,18 +32,18 @@ Il mondo delle istituzioni · Sessione 01
 - <span class="c-tesi">Le istituzioni appaiono naturali, ma sono costruzioni sociali</span>: la realtà che sentiamo indipendente da noi è costruita socialmente.
 - Ce ne accorgiamo confrontando contesti: <span class="c-es">il matrimonio esiste altrove con regole diverse</span>.
 - Non sono immutabili: cambiano nel tempo.
-- **Inerzia istituzionale** (burocrazia): resistenza alle novità + negazione della responsabilità individuale.
-- <span class="c-warn">Rischio per il lavoro sociale: persone trattate come pratiche anonime.</span>
+- **Inerzia istituzionale** (esempio: burocrazia): resistenza alle novità + negazione della responsabilità individuale.
+- <span class="c-warn">Rischio per il lavoro sociale: persone anonime, non più considerate come individui.</span>
 
 ## Come nascono le istituzioni (Berger & Luckmann)
 
 - **Apertura di fronte al mondo**: l'uomo ha istinti poco specializzati, nessun ambiente fisso → <span class="c-tesi">l'uomo produce se stesso</span>, sempre socialmente.
 - **Ordine sociale** = produzione umana ininterrotta, non legge di natura.
 - **Abitualizzazione**: azioni ripetute → schemi fissi → meno scelte, energia libera per innovare.
-- **Tipizzazione reciproca** di azioni abitualizzate da tipi di attori = <span class="c-def">istituzione</span> ("azioni X da attori X").
-  - <span class="c-es">A e B: "ecco che ricomincia" → "ecco che ricominciamo"</span>.
+- **Tipizzazione reciproca** di azioni abitualizzate da tipi di attori = <span class="c-def">istituzione</span> (azioni di tipo X da attori di tipo X).
+  - <span class="c-es">A e B: "ecco che ricomincia" → "ecco che ricominciamo"</span> (con due soli attori è ancora il nucleo).
   - Ogni istituzione ha una **storia** e **controlla** per il solo fatto di esistere; le sanzioni sono secondarie.
-- **Trasmissione ai figli**: "così si fanno queste cose" → l'istituzione diventa **oggettiva**, esterna e coercitiva, opaca come la natura.
+- **Trasmissione ai figli**: "così vengono fatte queste cose" → l'istituzione diventa **oggettiva**, esterna e coercitiva, opaca come la natura.
 - **Tre momenti dialettici**:
   - esteriorizzazione → la società è un prodotto umano;
   - oggettivazione → la società è una realtà oggettiva;
@@ -58,8 +58,8 @@ Il mondo delle istituzioni · Sessione 01
 - <span class="c-def">Capacità di vedere problemi personali come questioni sociali condivise</span>; collega **biografia e storia** (<span class="c-dato">C. Wright Mills, 1959</span>).
 - Mette in dubbio il "naturale", gli **stereotipi** (→ discriminazione) e il **senso comune** (ogni proverbio ha il suo opposto: <span class="c-tesi">dipende dal contesto</span>).
 - Pone domande non scontate.
-- <span class="c-es">COVID-19: virus "a pari opportunità", mortalità diseguale.</span>
-- <span class="c-es">Maria e Robert: esiti diversi spiegati dai contesti universitari, non solo dalla motivazione.</span>
+- <span class="c-es">COVID-19: virus con "pari opportunità", mortalità diseguale.</span>
+- <span class="c-es">Maria e Robert: esiti diversi, motivazione o contesti universitari?</span>
 
 ## Contesti sociali
 

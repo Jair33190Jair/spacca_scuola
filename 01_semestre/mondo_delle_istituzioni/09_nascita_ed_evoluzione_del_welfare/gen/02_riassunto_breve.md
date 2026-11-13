@@ -18,7 +18,7 @@ Il mondo delle istituzioni · Sessione 09
 - Espressione nata in <span class="c-dato">Gran Bretagna durante la Seconda guerra mondiale</span>. In italiano: **Stato sociale** o **Stato assistenziale** (sfumatura negativa).
 - <span class="c-tesi">Non è intrinsecamente buono né perfetto: dipende da come è strutturato, finanziato e gestito e dal contesto.</span>
 - **Tensione controllo/cura:** aiuta, ma da istituzione regola, decide, taglia.
-- **Chi è "cittadino"?** Le regole distinguono tra residenti, persone di passaggio, stranieri con permesso: inclusività ed esclusività sono scelte politiche.
+- **Chi è "cittadino"?** Le regole distinguono tra residenti e persone di passaggio; in aula il caso di chi ha un permesso. Il sistema ha un lato di inclusività/esclusività.
 - Esempio dall'aula: lo straniero che chiede aiuti sociali e rischia il permesso.
 
 ## Perché serve all'operatore sociale
@@ -43,7 +43,7 @@ Il mondo delle istituzioni · Sessione 09
 
 - **Prima:** solidarietà gestita soprattutto dalla Chiesa; **leggi per i poveri** in Inghilterra.
 - **Nascita:** <span class="c-dato">fine Ottocento – inizio Novecento</span>, risposta alla rivoluzione industriale.
-- <span class="c-dato">Bismarck, anni '80 dell'Ottocento</span>: assicurazioni infortuni, malattia, vecchiaia e invalidità. Tutela e insieme controllo del conflitto sociale.
+- <span class="c-dato">Bismarck [?], anni '80 dell'Ottocento</span>: assicurazioni infortuni, malattia, vecchiaia e invalidità. Tutela e insieme controllo del conflitto sociale.
 
 | Fase | Periodo | Tratti |
 |------|---------|--------|
@@ -52,8 +52,8 @@ Il mondo delle istituzioni · Sessione 09
 | **Espansione** | Dopo la Seconda guerra mondiale, "trentennio glorioso" | Universalismo, principi egualitari, fiscalità generale; spesa in forte crescita; tutta Europa |
 
 - **Quattro rischi:** malattia, vecchiaia, disoccupazione, infortunio.
-- <span class="c-dato">Rapporto Beveridge</span>: tre pilastri (prestazioni monetarie, servizi sociali e sanitari universalistici, agevolazioni fiscali); universalismo, contributo collettivo, copertura completa, prevenzione della povertà.
-- **Cinque mali:** miseria, malattia, ignoranza, squallore, inattività.
+- <span class="c-dato">Rapporto Beveridge</span> [?]: tre pilastri (prestazioni monetarie, servizi sociali e sanitari universalistici, agevolazioni fiscali); universalismo, contributo collettivo, copertura completa, prevenzione della povertà.
+- **Cinque mali:** miseria, malattia, ignoranza, squallore [?], inattività.
 
 ## Crisi e ricalibratura
 

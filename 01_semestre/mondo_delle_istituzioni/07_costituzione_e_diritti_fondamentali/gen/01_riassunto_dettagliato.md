@@ -7,14 +7,14 @@
   🔴 c-warn → Attenzione / eccezione
 -->
 
-# Costituzione e diritti fondamentali
+# L'istituzione statale: fondamenti e caratteristiche svizzere
 Il mondo delle istituzioni · Sessione 07 · 6 novembre 2025
 
-> Perché obbediamo allo Stato? Chi gli ha dato il diritto di farci pagare le tasse o di mandarci la polizia? Oggi si parte da questa domanda, si passa da tre filosofi e si arriva dritti alla Svizzera: Costituzione, federalismo e la busta delle votazioni. Roba che userai sul lavoro, non solo all'esame.
+> Perché obbediamo allo Stato? Chi gli ha dato il diritto di farci pagare le tasse o di mandarci la polizia? Oggi si parte da questa domanda, si passa da tre filosofi e si arriva dritti alla Svizzera: Costituzione, federalismo e la busta delle votazioni.
 
-Quattro tappe: **istituzioni** (ripasso), **che cos'è lo Stato**, **il contratto sociale**, **lo Stato di diritto in Svizzera**. Prima la teoria, poi come funziona da noi.
+Quattro tappe: **istituzioni** (ripasso), **che cos'è lo Stato**, **il contratto sociale**, **lo Stato di diritto in Svizzera**.
 
-Il docente consiglia il **modulo di civica autogestito su iCorsi** (storia svizzera, federalismo, istituzioni): video, esercizi e test ripetibili, senza voto. Utile soprattutto a chi non ha fatto le scuole in Svizzera.
+Il docente consiglia il **modulo di civica autogestito su iCorsi** [?: in trascrizione "sui corsi"] (storia svizzera, federalismo, istituzioni): video, esercizi e test ripetibili, senza voto.
 
 ---
 
@@ -29,7 +29,7 @@ In sociologia un'<span class="c-def">**istituzione** è un insieme di norme, reg
 | **Riconoscimento sociale** | La società le ritiene legittime e necessarie |
 | **Funzione sociale** | Ognuna ha un ruolo: educazione (scuola), socializzazione (famiglia), governo (Stato), giustizia (sistema legale) |
 
-<span class="c-es">Esempio: la scuola. Tutti sanno cos'è e i suoi titoli sono riconosciuti come legittimi.</span>
+Esempi: famiglia, scuola, governo, sistema giuridico, economia, religione. <span class="c-es">La scuola: tutti sanno cos'è e i suoi titoli sono riconosciuti come legittimi.</span>
 
 ---
 
@@ -43,7 +43,7 @@ Cosa fa lo Stato:
 - garantisce **sicurezza**, **ordine** e **servizi**;
 - si basa su **legittimità** e **autorità** riconosciute.
 
-Per il docente la **sicurezza** è il tema centrale: molte teorie fanno nascere lo Stato proprio da lì.
+Per il docente la **sicurezza** è il tema centrale: chi ha teorizzato la nascita dello Stato l'ha messa in primo piano.
 
 Lo Stato è plasmato da tre fattori:
 - **Cultura**: norme e valori condivisi, anche religiosi, che diventano regole.
@@ -75,7 +75,7 @@ Secondo il sociologo <span class="c-dato">**Max Weber**</span> esistono **tre ti
 
 | Tipo | Su cosa si basa |
 |---|---|
-| **Tradizionale** | Consuetudini e pratiche storiche: "c'è da sempre, quindi è giusto" (idea conservatrice) |
+| **Tradizionale** | Consuetudini e pratiche storiche: esiste da tanto tempo, quindi la si riconosce (idea conservatrice) |
 | **Carismatica** | La capacità di un leader di ispirare e ottenere sostegno |
 | **Razionale-legale** | Il rispetto di leggi e procedure che regolano il potere: **fondamento delle società moderne** |
 
@@ -91,13 +91,13 @@ Secondo il sociologo <span class="c-dato">**Max Weber**</span> esistono **tre ti
 
 Weber parla di <span class="c-def">**monopolio della violenza legittima**</span>: solo lo Stato può usare la forza (la **polizia** all'interno, l'**esercito** verso l'esterno). Ma l'autorità non è solo coercizione: è soprattutto la **capacità di orientare il comportamento della popolazione in modo accettato e condiviso**. Le persone riconoscono allo Stato il diritto di imporre regole e, idealmente, le seguono spontaneamente.
 
-<span class="c-es">Esempio del docente: se vuoi contestare una nota alla SUPSI, guardi il regolamento. Iscrivendoti hai accettato il **patto formativo**. Con lo Stato è uguale: lo riconosciamo perché ci garantisce diritti, e nei problemi ci appelliamo alle leggi.</span>
+<span class="c-es">Esempio del docente: se vuoi contestare una nota in questa scuola, guardi il regolamento. Iscrivendoti hai accettato il **patto formativo**. Con lo Stato è uguale: lo riconosciamo perché ci garantisce diritti, e nei problemi ci appelliamo alle leggi.</span>
 
-<span class="c-tesi">Più l'autorità è accettata, meno serve la forza.</span> <span class="c-impl">Gli Stati che usano più forza sono di solito i più instabili: più violenza, meno legittimità, ancora più violenza. Un circolo vizioso.</span>
+<span class="c-tesi">Più l'autorità è accettata, meno serve la forza.</span> <span class="c-impl">Gli Stati che usano più forza sono di solito i più instabili: più violenza, meno legittimità, ancora più violenza. Un circolo vizioso.</span> L'autorità legittima è invece il fondamento della **cooperazione tra Stato e cittadini**.
 
 🥋 *Dal tatami:* un buon maestro di arti marziali non deve picchiare per farsi seguire. Se deve imporsi con la forza, ha già perso autorità.
 
-> **Legittimità e autorità sono interconnesse.** Senza legittimità lo Stato non è percepito come giusto; senza autorità non può far rispettare le leggi.
+> "Senza legittimità, lo Stato non è percepito come giusto; senza autorità, non può imporre il rispetto delle leggi." _(slide)_
 
 Ma **da dove vengono**? Chi le ha date allo Stato? Qui entra il contratto sociale.
 
@@ -109,9 +109,9 @@ Fin qui ci siamo? Ora la parte con più "trama": tre filosofi, tre visioni dell'
 
 <span class="c-def">Il **contratto sociale** è una teoria filosofica e politica che spiega la legittimità del potere dello Stato e la nascita della società civile.</span>
 
-Le persone, per uscire dallo <span class="c-def">**stato di natura**</span> (una condizione immaginaria, tipo preistoria, **senza regole, leggi né autorità**), stipulano un accordo: **cedo una parte della mia libertà in cambio di garanzie**. Nasce una comunità politica con un governo che assicura **sicurezza, ordine e rispetto dei diritti**.
+Le persone, per uscire dallo <span class="c-def">**stato di natura**</span> (per il docente, un momento della storia, "se volete nella preistoria", **senza regole, leggi né autorità**), stipulano un accordo: **cedo una parte della mia libertà in cambio di garanzie**. Nasce una comunità politica con un governo che assicura **sicurezza, ordine e rispetto dei diritti**.
 
-Contesto: prima dell'**Illuminismo** il potere assoluto del re era giustificato da Dio, e chi si opponeva veniva punito duramente. Gli illuministi usano la **ragione** e spiegano lo Stato come **costrutto sociale**. Ogni filosofo immagina uno stato di natura diverso, e ne ricava uno Stato diverso.
+Contesto: prima dell'**Illuminismo** il **potere assoluto** (tutto in mano a una persona o a un gruppo) del re era giustificato da Dio, e chi si opponeva veniva punito duramente. Gli illuministi usano la **ragione** e spiegano lo Stato come **costrutto sociale**. Ogni filosofo immagina uno stato di natura diverso, e ne ricava uno Stato diverso.
 
 ### Thomas Hobbes — l'assolutismo
 <span class="c-dato">Thomas Hobbes, 1588–1679</span>
@@ -123,7 +123,7 @@ Contesto: prima dell'**Illuminismo** il potere assoluto del re era giustificato 
 <span class="c-es">Come si sceglie il sovrano? Come col bullo della scuola: se gli vai contro le prendi, se stai dalla sua parte ti protegge. Vince il più forte, come ancora nelle dittature.</span>
 
 ### John Locke — il liberalismo
-<span class="c-dato">John Locke, 1632–1704</span>, padre del **liberalismo politico** (diverso dal liberalismo economico di Adam Smith).
+<span class="c-dato">John Locke, 1632–1704</span>, uno dei padri del **liberalismo politico** (diverso dal liberalismo economico di Adam Smith).
 
 - **Stato di natura**: l'opposto di Hobbes. La natura umana tende alla pace; le persone hanno **diritti naturali inalienabili**: <span class="c-def">**vita, libertà, proprietà privata**</span>. Ma senza regole nessuno li garantisce. <span class="c-es">Vivo tranquillo con casa e giardino, ma se qualcuno me li prende posso solo difendermi con la forza.</span>
 - **Contratto**: i cittadini creano un governo basato sul **consenso**: cedo parte della libertà, lo Stato **garantisce i miei diritti**.
@@ -132,7 +132,7 @@ Contesto: prima dell'**Illuminismo** il potere assoluto del re era giustificato 
 <span class="c-impl">Per il docente è la base di come viviamo oggi: i primi articoli della nostra **Costituzione** elencano **diritti fondamentali** che lo Stato garantisce in cambio del nostro consenso.</span> <span class="c-es">Oggi un primo ministro può essere sfiduciato (Inghilterra, Francia); e circa ottant'anni dopo Locke, i rivoluzionari francesi useranno le sue idee per giustificare la ribellione al monarca.</span>
 
 ### Jean-Jacques Rousseau — il repubblicanesimo democratico
-<span class="c-dato">Jean-Jacques Rousseau, 1712–1778</span>, ginevrino (anche se Ginevra allora non era ancora svizzera).
+<span class="c-dato">Jean-Jacques Rousseau, 1712–1778</span>, ginevrino.
 
 Il **repubblicanesimo** vede la libertà come **non dominazione**: non subire l'arbitrio di un potere esterno, perché lo Stato lo costruiscono i cittadini.
 
@@ -140,7 +140,7 @@ Il **repubblicanesimo** vede la libertà come **non dominazione**: non subire l'
 - **Contratto**: basato sulla <span class="c-def">**volontà generale**</span>, cioè il **bene comune**, non gli interessi individuali.
 - **Legittimità**: solo se il potere rispetta la volontà generale. **Ogni cittadino partecipa alla formazione delle leggi.**
 
-<span class="c-warn">Da non confondere: **Locke** mette al centro la **libertà individuale**, **Rousseau** il **bene collettivo**.</span> Per il docente le democrazie occidentali sono un **mix** dei due. <span class="c-es">Per Rousseau la libertà è partecipare alle regole comuni; il docente cita Giorgio Gaber: "libertà è partecipazione".</span>
+<span class="c-warn">Da non confondere: **Locke** mette al centro la **libertà individuale**, **Rousseau** il **bene collettivo**.</span> Per il docente le democrazie occidentali sono un **mix** dei due. <span class="c-es">Per Rousseau la libertà è partecipare alle regole comuni; il docente cita una canzone di Giorgio Gaber [?: in trascrizione "Giorgio Gaga"]: "libertà è partecipazione".</span>
 
 ### Il confronto
 
@@ -179,13 +179,13 @@ Per motivi culturali, storici e politici propri, la Svizzera ha scelto il <span 
 
 <span class="c-warn">Ogni Cantone ha una **propria Costituzione** (c'è quella del Canton Ticino), ma sempre **sottoposta a quella federale**: i 26 Cantoni non possono contraddirla.</span>
 
-**Perché il federalismo?** Per **valorizzare la diversità culturale e linguistica** garantendo l'unità. Centralizzando tutto, già la scelta della lingua sarebbe un problema enorme (<span class="c-es">il docente cita il film "Bonjour Ticino"</span>). Anche la **Germania** è federale (Länder, simili ai Cantoni); in Italia le regioni hanno molta meno autonomia e molte decisioni passano dal centro, con tempi lunghi.
+**Perché il federalismo?** Per **valorizzare la diversità culturale e linguistica** garantendo l'unità. Centralizzando tutto, già la scelta della lingua sarebbe un problema enorme. Anche la **Germania** è federale (Länder [?: in trascrizione "il Boom"], simili ai Cantoni); in Italia le regioni hanno molta meno autonomia e molte decisioni passano dal centro, con tempi lunghi.
 
 <span class="c-impl">Il federalismo tiene il potere **vicino ai cittadini**: per domicilio o tasse vai al tuo Comune, non a Berna.</span>
 
 ### Tre livelli e sussidiarietà
 
-I livelli seguono il <span class="c-def">**principio di sussidiarietà**</span>; il potere è distribuito, non concentrato.
+I livelli seguono il <span class="c-def">**principio di sussidiarietà**</span>; il potere è distribuito, non concentrato, e vincolato dalle leggi (Stato di diritto). Il docente nomina la sussidiarietà senza definirla: qui, ogni livello ha competenze proprie.
 
 | Livello | Si occupa di |
 |---|---|
@@ -201,19 +201,19 @@ I livelli seguono il <span class="c-def">**principio di sussidiarietà**</span>;
 |---|---|---|---|
 | **Legislativo** | Assemblea federale: Consiglio degli Stati (<span class="c-dato">46</span>, rappresenta i Cantoni) + Consiglio nazionale (<span class="c-dato">200</span>, rappresenta il popolo) | Gran Consiglio (<span class="c-dato">90</span> in TI) | Consiglio comunale (n° variabile) |
 | **Esecutivo** | Consiglio federale (<span class="c-dato">7</span> ministri) | Consiglio di Stato (<span class="c-dato">5</span> in TI) | Municipio (n° variabile) |
-| **Giudiziario** | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP | <span class="c-warn">Non esiste</span> |
+| **Giudiziario** | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP [?: sigla non spiegata] | <span class="c-warn">Non esiste</span> |
 
 Il docente insiste: lavorando nel pubblico e parapubblico sentirete parlare di continuo di Consiglio di Stato e Gran Consiglio.
 
 ---
 
-Ultimo sforzo: ora le teorie si incastrano con quello che fai quando voti.
+Ultimo sforzo: ora le teorie incontrano la busta delle votazioni.
 
 ## 7. Svizzera e contratto sociale: elezioni e democrazia diretta
 
-In Svizzera il contratto sociale si realizza con una **sovranità condivisa** tra i tre livelli. <span class="c-impl">Il consenso di **Locke** si ritrova nei Cantoni che fanno leggi e rappresentano i cittadini; la volontà generale di **Rousseau** è sancita nella Costituzione federale.</span>
+In Svizzera il contratto sociale si realizza con una **sovranità condivisa** tra i tre livelli. <span class="c-impl">Il consenso di **Locke** si ritrova nei Cantoni che fanno leggi e rappresentano i cittadini; la volontà generale di **Rousseau** è sancita nella Costituzione federale.</span> Per le slide la Svizzera è un esempio concreto di contratto sociale applicato: il governo esiste per perseguire il **bene comune**.
 
-Ogni **quattro anni** si eleggono i rappresentanti a livello comunale, cantonale e federale. Le elezioni esistono in quasi tutte le democrazie; la Svizzera in più ha la <span class="c-def">**democrazia diretta**</span> (per il docente sarebbe più corretto dire **semidiretta**).
+Ogni **quattro anni** si eleggono i rappresentanti a livello comunale, cantonale e federale (di solito non tutti insieme). Le elezioni esistono in quasi tutte le democrazie; la Svizzera in più ha la <span class="c-def">**democrazia diretta**</span> (per il docente sarebbe più corretto dire **semidiretta**).
 
 <span class="c-tesi">Con le elezioni scelgo qualcuno che spero mi rappresenti; con la democrazia diretta decido io, senza intermediari. È la linea di Rousseau.</span>
 
@@ -221,19 +221,19 @@ Ogni **quattro anni** si eleggono i rappresentanti a livello comunale, cantonale
 
 <span class="c-def">Permette ai cittadini di **proporre modifiche alla Costituzione federale**.</span> Parte dal basso.
 
-1. Raccogliere <span class="c-dato">**100'000 firme**</span> di aventi diritto di voto entro <span class="c-dato">**18 mesi**</span>; la Cancelleria federale le verifica.
+1. Raccogliere <span class="c-dato">**100'000 firme**</span> di aventi diritto di voto (cittadini svizzeri) entro <span class="c-dato">**18 mesi**</span>; la Cancelleria federale le verifica.
 2. Entro <span class="c-dato">**12 mesi**</span> il **Consiglio federale** redige un messaggio per il Parlamento e raccomanda di accettare o respingere.
 3. Può proporre un <span class="c-def">**controprogetto**</span> (entro 18 mesi): un'alternativa, di solito più moderata, per lo stesso obiettivo. Si vota su entrambi.
 4. L'**Assemblea federale** esamina e dà la sua raccomandazione.
 5. **In ogni caso** si va al **voto popolare**. Se passa, la Costituzione cambia.
 
-<span class="c-es">Particolarità svizzera: il governo consiglia cosa votare (lo trovate nel libretto). Altrove in Europa sarebbe impensabile; per il docente riflette fiducia nelle istituzioni.</span> <span class="c-es">La Costituzione americana è difficilissima da modificare, la nostra cambia "ogni volta che arriva il librettino". Esempio del docente: il **matrimonio per tutti**, che secondo lui è stato iscritto nella Costituzione federale [?: da verificare se fu modifica costituzionale o di legge].</span> Le iniziative esistono anche a livello **cantonale** e **comunale**.
+<span class="c-es">Particolarità svizzera: il governo consiglia cosa votare (lo trovate nel libretto). Altrove in Europa sarebbe impensabile; per il docente riflette fiducia nelle istituzioni.</span> <span class="c-es">La Costituzione americana è difficilissima da modificare, la nostra la modifichiamo "ogni volta che ci arriva a casa il librettino delle votazioni". Esempio del docente: il **matrimonio per tutti**, che secondo lui è stato iscritto nella Costituzione federale [?: da verificare se fu modifica costituzionale o di legge].</span> Le iniziative esistono anche a livello **cantonale** e **comunale**.
 
 <span class="c-warn">**Doppia maggioranza**: per modificare la Costituzione federale serve la maggioranza del **popolo** *e* dei **Cantoni**. Basta che manchi una delle due e non passa: per questo le iniziative passano di rado.</span>
 
 ### Referendum facoltativo
 
-<span class="c-def">Permette di esprimersi su **leggi nuove o modificate dal Parlamento**, prima che entrino in vigore.</span> Non si propone: si reagisce a una decisione del Parlamento. Servono <span class="c-dato">**50'000 firme**</span> entro <span class="c-dato">**100 giorni**</span> dalla pubblicazione della legge. La legge entra in vigore solo se approvata dalla **maggioranza dei votanti**: non serve quella dei Cantoni.
+<span class="c-def">Permette di esprimersi su **leggi nuove o modificate dal Parlamento**, prima che entrino in vigore.</span> Non si propone: si reagisce a una decisione del Parlamento. Servono <span class="c-dato">**50'000 firme**</span> entro <span class="c-dato">**100 giorni**</span> dalla pubblicazione della legge. La legge entra in vigore solo se approvata dalla **maggioranza dei votanti**: non serve quella dei Cantoni. Il referendum esiste anche a livello cantonale.
 
 | | **Iniziativa popolare** | **Referendum facoltativo** |
 |---|---|---|
@@ -242,7 +242,7 @@ Ogni **quattro anni** si eleggono i rappresentanti a livello comunale, cantonale
 | Firme | 100'000 in 18 mesi | 50'000 in 100 giorni |
 | Maggioranza | Popolo + Cantoni | Solo popolo |
 
-<span class="c-tesi">Sono **strumenti di controllo democratico**: permettono di creare, modificare o opporsi alle leggi e assicurano che il legislativo rispetti la volontà popolare.</span> <span class="c-impl">Il docente insiste: non vale dire "tanto non si può fare niente".</span>
+<span class="c-tesi">Sono **strumenti di controllo democratico**: permettono di creare, modificare o opporsi alle leggi e assicurano che il legislativo rispetti la volontà popolare.</span> <span class="c-impl">Il docente insiste: non venite a dire "non si può far niente".</span>
 
 ### La provocazione finale di Rousseau
 
@@ -260,7 +260,7 @@ Il bene comune è sempre giusto, ma **le decisioni del popolo non lo sono per fo
 | **Legittimità** | Base morale e sociale che fa accettare il potere come giusto |
 | **Autorità** | Diritto dello Stato di governare e far rispettare le leggi |
 | **Monopolio della violenza legittima** | Solo lo Stato può usare la forza (Weber) |
-| **Stato di natura** | Condizione ipotetica senza regole né autorità |
+| **Stato di natura** | Condizione senza regole né autorità, prima dello Stato |
 | **Contratto sociale** | Patto: cedo libertà in cambio di sicurezza, ordine e diritti |
 | **Volontà generale** | Il bene comune di Rousseau |
 | **Stato di diritto** | Le istituzioni agiscono secondo leggi, non per arbitrio |
@@ -273,13 +273,13 @@ Il bene comune è sempre giusto, ma **le decisioni del popolo non lo sono per fo
 ## Domande di orientamento allo studio
 
 **Che cosa distingue legittimità e autorità e perché servono entrambe?**
-La legittimità è la base morale e sociale che fa percepire il potere come giusto; l'autorità è il diritto concreto di governare e far rispettare le leggi. Senza legittimità lo Stato non è riconosciuto come giusto, senza autorità non può imporre le leggi. Più l'autorità è accettata, meno serve la forza.
+La legittimità è la base morale e sociale che fa percepire il potere come giusto; l'autorità è il diritto concreto di governare e far rispettare le leggi. Senza legittimità lo Stato non è riconosciuto come giusto, senza autorità non può imporre le leggi.
 
 **Quali sono i tre tipi di legittimità secondo Weber? Quale prevale in Svizzera?**
-Tradizionale, carismatica e razionale-legale. In Svizzera prevale quella razionale-legale, base dello Stato di diritto; c'è una componente tradizionale (il federalismo come identità), mentre quella carismatica è quasi assente perché l'esecutivo è un collegio di sette membri.
+Tradizionale, carismatica e razionale-legale. In Svizzera prevale quella razionale-legale, base dello Stato di diritto; c'è una componente tradizionale (il federalismo come identità), mentre quella carismatica è quasi assente perché non c'è un presidente unico ma sette consiglieri federali.
 
 **Confronta Hobbes, Locke e Rousseau.**
-Hobbes: stato di natura come guerra di tutti contro tutti, la libertà va ceduta al Leviatano in cambio di sicurezza (assolutismo). Locke: stato di relativa pace con diritti naturali (vita, libertà, proprietà); lo Stato nasce dal consenso per proteggerli e, se fallisce, il popolo può revocargli l'autorità (liberalismo). Rousseau: stato di natura puro, corrotto da proprietà e competizione; il contratto si basa sulla volontà generale e ogni cittadino partecipa alle leggi (repubblicanesimo democratico).
+Hobbes: stato di natura come guerra perenne, la libertà va ceduta al Leviatano in cambio di sicurezza (assolutismo). Locke: stato di relativa pace con diritti naturali (vita, libertà, proprietà); lo Stato nasce dal consenso per proteggerli e, se fallisce, il popolo può revocargli l'autorità (liberalismo). Rousseau: stato di natura puro, corrotto da proprietà e competizione; il contratto si basa sulla volontà generale e ogni cittadino partecipa alle leggi (repubblicanesimo democratico).
 
 **Perché la Costituzione è l'evoluzione moderna del contratto sociale?**
 Perché fissa i termini del patto tra cittadini e Stato: diritti e doveri, struttura e funzioni dello Stato. È la base dello Stato di diritto, a cui sono sottoposti anche i governanti; prevede la separazione dei poteri (Locke, Montesquieu) e deve riflettere il bene comune (Rousseau).
@@ -296,5 +296,4 @@ L'iniziativa parte dal basso e propone una modifica della Costituzione: 100'000 
 
 - **Lezione 02 (Lo Stato moderno e le istituzioni)**: istituzione e Stato come costruzione sociale.
 - **Liberalismo economico (Adam Smith)**: da distinguere dal liberalismo politico di Locke.
-- **Modulo di civica su iCorsi**: per approfondire federalismo e sistema elettorale.
 - **Tema aperto**: i **diritti fondamentali** della Costituzione sono solo accennati (via Locke); dipartimenti cantonali e sistema elettorale nelle prossime lezioni.

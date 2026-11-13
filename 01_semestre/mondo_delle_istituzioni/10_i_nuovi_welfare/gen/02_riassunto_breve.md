@@ -29,7 +29,7 @@ Sono riferimenti, non fotocopie: ogni Stato sviluppa un proprio regime.
 - **Teorie neoliberiste** mettono in crisi il welfare → si combinano pubblico e privato.
 - <span class="c-def">Diamante del welfare</span> (<span class="c-dato">Ferrera 2006</span>): Stato (predominante), mercato, terzo settore, famiglie e individui.
 - Fine del **monopolio pubblico** (De Leonardis), ma <span class="c-tesi">è un'alternativa alla semplice privatizzazione.</span>
-- Lo Stato finanzia e regola; il terzo settore eroga i servizi e fa da **voice** (gratuità e solidarietà).
+- Lo Stato finanzia e regola; il terzo settore eroga i servizi, fa da **voice** (gratuità e solidarietà) e mobilita il **capitale sociale**.
 - La famiglia tradizionale resta fattore di crisi, soprattutto nel Mediterraneo: secondo il docente è una risorsa ma va anche sostenuta.
 - <span class="c-warn">Terzo settore ≠ settore terziario:</span> enti solidali senza scopo di lucro.
 - **Welfare aziendale:** in crescita nel mercato, non generalizzato.

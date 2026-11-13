@@ -28,8 +28,8 @@ Il mondo delle istituzioni · Sessione 01
 
 - **Tesi** → <span class="c-tesi">istituzioni sembrano naturali, sono costruite</span>
 - **Prova** → confronto tra contesti (<span class="c-es">matrimonio</span>)
-- **Inerzia istituzionale** → resistenza alle novità + deresponsabilizzazione
-  - ⚠️ rischio → utenti anonimi
+- **Inerzia istituzionale** (es. burocrazia) → resistenza alle novità + negazione responsabilità individuale
+  - ⚠️ rischio → persone anonime
 
 ## Berger & Luckmann: genesi delle istituzioni
 
@@ -38,10 +38,12 @@ Il mondo delle istituzioni · Sessione 01
 - **Abitualizzazione** → azione ripetuta → schema fisso → meno scelte
 - **Tipizzazione reciproca** → <span class="c-def">azioni X da attori X = istituzione</span>
   - condizioni → storia + controllo intrinseco
-  - <span class="c-es">A e B: "ecco che ricominciamo"</span>
-- **Trasmissione** → "così si fanno queste cose" → **oggettività**
+  - <span class="c-es">A e B: "ecco che ricominciamo"</span> → solo nucleo
+- **Trasmissione** → "così vengono fatte queste cose" → **oggettività**
 - **Legittimazione** → giustifica l'ordine ai nuovi
 - **Controllo sociale** → sanzioni, secondarie
+- **Logica** → non nelle istituzioni, ma nella riflessione e nel linguaggio
+- **Conoscenza prescrittiva** → "ciò che tutti sanno" → deviazione etichettata
 - **Sedimentazione** → esperienza → linguaggio → tradizione
 
 | Momento | Formula |
@@ -90,6 +92,7 @@ Il mondo delle istituzioni · Sessione 01
 | <span class="c-dato">C. Wright Mills</span> | "immaginazione sociologica" | 1959 |
 | <span class="c-dato">Manza, Haney, Arum</span> | *Progetto Sociologia*, cap. 1 | 2023 |
 | <span class="c-dato">A. Cavalli</span> | definizione di istituzione (Treccani) | — |
+| <span class="c-dato">P. Sharkey</span> | omicidi nel quartiere e test di lettura (Chicago) | 2010 |
 
 ### Parole chiave
 

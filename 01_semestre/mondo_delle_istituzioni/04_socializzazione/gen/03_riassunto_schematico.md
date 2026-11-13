@@ -30,6 +30,7 @@ Il mondo delle istituzioni · Sessione 04
 
 - **Socializzazione** → agisce soprattutto nell'interiorizzazione → **identità sociale**
 - **Normale ≠ naturale** → costruzione sociale, quindi modificabile
+  - cambiamento → stesso ciclo: comportamento nuovo → riconosciuto → diffuso, lentamente
 - **Reificazione** → <span class="c-def">prodotti umani visti come cose naturali</span>
   - grado estremo dell'oggettivazione
   - di istituzioni, ruoli («non ho scelta»), identità
@@ -82,7 +83,7 @@ Il mondo delle istituzioni · Sessione 04
 
 | Chi | Cosa | Quando |
 |---|---|---|
-| <span class="c-dato">Berger e Luckmann</span> | esteriorizzazione, oggettivazione, interiorizzazione; ruoli, reificazione, legittimazione | *La realtà come costruzione sociale* |
+| <span class="c-dato">Berger e Luckmann</span> | *La realtà come costruzione sociale*: esteriorizzazione, oggettivazione, interiorizzazione; ruoli, reificazione, legittimazione | ed. citata nelle slide: 2024 |
 | <span class="c-dato">George Herbert Mead</span> | io, me, sé; play/game; altro generalizzato | — |
 | <span class="c-dato">Maria Pia Baroncelli</span> | *Tutta la vita all'ultimo banco* | 2023 |
 | Lezione | La socializzazione | 9 ottobre 2025 |

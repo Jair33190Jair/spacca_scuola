@@ -26,12 +26,13 @@ Il mondo delle istituzioni · Sessione 06
 | 2 | **Controllo dell'agenda** | decide cosa si discute → <span class="c-def">assenza di conflitto</span> | <span class="c-es">suicidio, stranieri senza voto</span> |
 | 3 | **Manipolazione delle percezioni** | dominati interiorizzano la visione dominante | <span class="c-es">ruoli di genere, meritocrazia</span> |
 
-- Visibilità: 1 → 2 → 3 decrescente; efficacia crescente
+- Visibilità: 1 → 2 → 3 decrescente; **3ª** = la più efficace
+- **2ª dimensione** → definisce ciò che conta e ciò che può essere ignorato
 - **Risorse ↔ capitali**
   - denaro → economico
   - status → simbolico
   - accesso istituzioni → sociale
-  - cultura → culturale
+  - forza (anche cultura/conoscenza) → culturale
 - **3ª dimensione** → auto-limitazione · auto-esclusione · auto-colpevolizzazione
 - <span class="c-warn">⚠️ Non complottismo</span> → potere pervasivo, anche dentro di noi
 
@@ -80,9 +81,13 @@ Il mondo delle istituzioni · Sessione 06
 | Chi | Cosa | Quando |
 |-----|------|--------|
 | <span class="c-dato">Steven Lukes</span> | *Power: A Radical View* — tre dimensioni | 1974 |
-| <span class="c-dato">Lukes & Manza</span> | definizione di potere («Potere e Politica») | 2023 |
+| <span class="c-dato">Lukes & Manza</span> | definizione di potere («Potere e Politica», in Manza et al., *Progetto sociologia*) | 2023 |
 | <span class="c-dato">Pierre Bourdieu</span> | dominazione, violenza simbolica, habitus | — |
+| Pierre Bourdieu | *Il dominio maschile* · *Il senso pratico* | 1998 · 2005 |
 | <span class="c-dato">Michel Foucault</span> | *Sorvegliare e punire* — società disciplinare | 1975 |
+| Michel Foucault | *Microfisica del potere* | 1978 |
+| T. Rivière | *La Distinction* (ispirato a Bourdieu) | 2023 |
+| D. Scarscelli | *Controllo e autodeterminazione nel lavoro sociale* | 2022 |
 
 ### Parole chiave
 
