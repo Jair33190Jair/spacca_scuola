@@ -80,6 +80,7 @@ Processi Comunicativi e Relazionali · Sessione 05
 |-----|------|--------|
 | <span class="c-dato">Watzlawick et al.</span> | *Pragmatica della comunicazione umana*, assiomi | — |
 | <span class="c-dato">Schulz von Thun</span> | 4 orecchie / quadrato della comunicazione | — |
+| <span class="c-dato">Bateson e Jackson</span> | "Punteggiatura della sequenza di eventi" | — |
 | <span class="c-dato">Merton</span> | Profezia che si autoavvera | 1948 |
 | <span class="c-dato">Rosenthal</span> | Effetto Pigmalione | 1968 |
 | <span class="c-dato">Bateson</span> | Scismogenesi (Iatmul) | 1935 |

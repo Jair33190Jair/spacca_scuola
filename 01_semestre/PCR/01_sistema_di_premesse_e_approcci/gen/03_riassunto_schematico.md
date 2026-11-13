@@ -55,15 +55,12 @@ Processi Comunicativi e Relazionali · Sessione 01
   - nella pratica i due ordini sono sempre impastati
 - **Costruttivismo vs costruzionismo** → costruzione individuale vs costruzione sociale e relazionale
 
-## 4. Gergen (lettura)
+## 4. Gergen (lettura, non ripresa a lezione)
 
-- **Costruzione sociale** → reale = accordo sociale, non "nulla esiste"
-- **Linguaggio** → azione nelle relazioni, non fotografia
-- **Giochi linguistici / forme di vita** → Wittgenstein
-- **Fatti = valori** → nessuna descrizione neutra
-- **v minuscola vs V maiuscola** → verità locali vs assolute → pluralismo radicale
+- **Costruzione sociale** → si descrive sempre da una tradizione, non "nulla esiste"
+- **Linguaggio** → azione nelle relazioni (giochi linguistici, Wittgenstein)
 - **Azione supplementare** → il significato nasce nella relazione
-- **Sé relazionale** → "sé mediante l'altro"
+- **Sé relazionale** → persone come risultato delle relazioni
 
 ## 5. Sistemica
 
@@ -118,4 +115,4 @@ Processi Comunicativi e Relazionali · Sessione 01
 
 ### Parole chiave
 
-`filtri` · `significato` · `micro-teorie` · `lenti` · `sistema di premesse` · `mappa cognitiva ed emotiva` · `la mappa non è il territorio` · `legittimare` · `black box` · `stimolo-risposta` · `causalità lineare` · `condizionamento classico` · `condizionamento operante` · `rinforzo` · `H.I.P.` · `assimilazione` · `accomodamento` · `zona di sviluppo prossimale` · `costrutti personali` · `realtà di primo ordine` · `realtà di secondo ordine` · `costruzionismo sociale` · `sé relazionale` · `pluralismo radicale` · `sistemica` · `causalità circolare` · `retroazione` · `osservatore non neutrale` · `stereotipo` · `pregiudizio` · `auto-osservazione`
+`filtri` · `significato` · `micro-teorie` · `lenti` · `sistema di premesse` · `mappa cognitiva ed emotiva` · `la mappa non è il territorio` · `legittimare` · `black box` · `stimolo-risposta` · `causalità lineare` · `condizionamento classico` · `condizionamento operante` · `rinforzo` · `H.I.P.` · `assimilazione` · `accomodamento` · `zona di sviluppo prossimale` · `costrutti personali` · `realtà di primo ordine` · `realtà di secondo ordine` · `costruzionismo sociale` · `sé relazionale` · `sistemica` · `causalità circolare` · `retroazione` · `osservatore non neutrale` · `stereotipo` · `pregiudizio` · `auto-osservazione`

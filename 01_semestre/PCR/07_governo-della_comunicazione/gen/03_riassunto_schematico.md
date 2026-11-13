@@ -60,6 +60,7 @@ Processi Comunicativi e Relazionali · Sessione 07
 - **Rifiuto non giudicante** → comportamenti osservabili
   - <span class="c-warn">"ti comporti da arrogante" = "sei arrogante"</span>
   - no "sempre", "mai"
+- **Correggere/minimizzare emozioni** → rifiuto giudicante ("sei sbagliato")
 - **Legittimare le proprie emozioni** → auto-osservazione, intervisione, supervisione
 
 ## Metacomunicazione verbale
@@ -96,6 +97,8 @@ Processi Comunicativi e Relazionali · Sessione 07
 - **4° assioma** → analogico/digitale
 - **5° assioma** → escalation simmetrica → flessibilità
 - **Lezione 06** → disconferma, etichette, indagine → contrari del governo
+- **Video sugli errori** → mouse (linguaggio non adeguato) · isolamento (minaccia, sarcasmo) · visita domiciliare (indagare, pregiudizio)
+  - <span class="c-warn">up ≠ errore; eccessivamente up = errore</span>
 
 ---
 
@@ -103,7 +106,7 @@ Processi Comunicativi e Relazionali · Sessione 07
 
 | Chi | Cosa | Quando |
 |-----|------|--------|
-| <span class="c-dato">Thomas Gordon</span> | Messaggi-io, *Genitori efficaci* | 1970 |
+| <span class="c-dato">Thomas Gordon</span> | Messaggi-io, *Genitori efficaci* | 1970 (slide) |
 | <span class="c-dato">Istituto CHANGE (Torino)</span> | Elaborazione sull'empatia | — |
 | <span class="c-dato">Marianella Sclavi</span> | Exotopia, *Arte di ascoltare e mondi possibili* | — |
 

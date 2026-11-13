@@ -19,6 +19,7 @@ Processi Comunicativi e Relazionali · Sessione 03
   - la mia relazione col sistema
   - altri sistemi dell'utente
   - cosa mi serve ancora sapere
+  - "cosa non ho ancora visto?" → contro la spontaneità
 - **Omeostasi** → spingere il cambiamento provoca retroazione negativa
   - <span class="c-es">nonna che vieta le gite</span> → interlocutore giusto + rete
   - <span class="c-es">moglie che rifiuta la casa di cura</span> → cambiamento graduale
@@ -52,7 +53,8 @@ Processi Comunicativi e Relazionali · Sessione 03
 - **Metacomunicazione** → comunicare sulla comunicazione
 - **Co-costruzione** → significati sociali e relazionali, variabili nel tempo
 - **Comunicazione = comportamento = interazione = relazione** (in sistemica)
-- **Metafora architettonica** → comunicando costruiamo spazi da abitare
+- **Processo comunicativo** → emittente, codifica, messaggio, decodifica, ricevente, feedback, disturbi, contesto
+- **Metafora postale → architettonica** → comunicando costruiamo spazi da abitare
 
 ## Spontanea vs professionale
 

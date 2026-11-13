@@ -16,7 +16,7 @@ Processi Comunicativi e Relazionali · Sessione 03
 
 - Cosa è **sistema** e cosa è **contesto** lo decide l'osservatore. Quindi quello che vedo non è la realtà oggettiva e serve uno **sguardo meta** (guardare come guardo).
 - <span class="c-tesi">Prima capire il problema, poi cercare soluzioni</span> ("niente *solving* senza *problem*"). L'errore più frequente è saltare subito alle risposte.
-- **Domande sistemiche**: elementi, regole, relazioni, ruoli, risorse, rete; la mia relazione con il sistema; altri sistemi dell'utente; cosa mi serve ancora sapere.
+- **Domande sistemiche**: elementi, regole, relazioni, ruoli, risorse, rete; la mia relazione con il sistema; altri sistemi dell'utente; cosa mi serve ancora sapere. "Cosa non ho ancora visto?" va contro la spontaneità del "lo so già".
 - <span class="c-es">Caso della ragazza che non va in gita</span>: in realtà decide la nonna paterna. Gli insegnanti parlavano con l'interlocutore sbagliato. La soluzione arriva dalla rete delle altre nonne.
 - **Omeostasi**: attaccare regole e valori irrigidisce il sistema. Il rifiuto di una proposta (<span class="c-es">la moglie che non accetta la casa di cura</span>) è una retroazione negativa, non "non si vuole far aiutare". Servono cambiamenti graduali.
 - Anche il **macro** conta. Il codice deontologico prevede l'**advocacy** (giustizia sociale).
@@ -54,7 +54,7 @@ Processi Comunicativi e Relazionali · Sessione 03
 ## La comunicazione come contesto
 
 - <span class="c-def">Processo di interazioni e influenzamento reciproco, in un contesto fisico e relazionale.</span> In sistemica comunicazione = comportamento = interazione = relazione.
-- Dalla metafora postale a quella architettonica: <span class="c-tesi">comunicando costruiamo spazi da abitare</span> (<span class="c-es">l'insegnante temuto</span>).
+- Il modello emittente → messaggio → ricevente (con feedback, disturbi, contesto) è la **metafora postale**; la lezione passa a quella architettonica: <span class="c-tesi">comunicando costruiamo spazi da abitare</span> (<span class="c-es">l'insegnante temuto</span>).
 - <span class="c-tesi">Significato = risposta (feedback)</span>: conta la reazione ottenuta. <span class="c-es">Contraerea: correggo il tiro.</span>
 
 ## Spontanea vs professionale

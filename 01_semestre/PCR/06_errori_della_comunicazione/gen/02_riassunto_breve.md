@@ -42,7 +42,7 @@ Processi Comunicativi e Relazionali · Sessione 06
   - Fretta, passi troppo grandi, telefono senza feedback, comunicazione spontanea, accusa che chiude → disconferma della madre.
   - <span class="c-impl">Lettura circolare: "cosa ho fatto io perché succedesse? Cosa non ho ancora visto?"</span>
 - ***My name is Joe***: la madre dice "il problema sono io", l'AS fa una smorfia e cambia argomento → **squalificazione** + **disconferma**; la smorfia può essere tradotta come conferma.
-  - <span class="c-tesi">Risposta giusta: legittimare l'emozione ("mi dispiace che lei pensi questo") e, se serve, metacomunicare per rinviare.</span>
+  - <span class="c-tesi">Risposta giusta: legittimare l'emozione ("mi dispiace tantissimo che lei pensi questa cosa") e, se serve, metacomunicare per rinviare.</span>
 
 ## Il catalogo degli errori
 

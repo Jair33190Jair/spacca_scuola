@@ -108,7 +108,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 
 | Chi | Cosa | Quando |
 |---|---|---|
-| <span class="c-dato">Watzlawick e colleghi</span> | *Pragmatica della comunicazione umana*, assiomi | — |
+| <span class="c-dato">Watzlawick, Beavin e Jackson</span> | *Pragmatica della comunicazione umana*, assiomi | — |
 | <span class="c-dato">Gregory Bateson</span> | notizia/comando, lontre [?], doppio legame | doppio legame: anni '50 |
 | Luft | esperimento "non comunicare" | — |
 | Marc & Picard | *La scuola di Palo Alto*, cap. 2 | — |

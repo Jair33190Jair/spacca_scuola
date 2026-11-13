@@ -25,7 +25,7 @@ Processi Comunicativi e Relazionali · Sessione 07
 - **Nessuna soluzione senza problema**; **l'aiuto non si impone**.
 - <span class="c-tesi">**Mai nessun intervento sopra, contro, senza l'altro.**</span>
 - Relazioni sufficientemente buone: ogni comportamento comunica, ogni messaggio è una **proposta relazionale**, sospendere aspettative negative (profezia che si autoavvera), conferme, occhi aperti sui feedback, **telecamera** su di sé, posizione **up flessibile**, <span class="c-tesi">prendersi cura della relazione</span>.
-- **Auto-osservazione**: premesse, aspettative, emozioni, stile, effetti circolari. Smettere di auto-osservarsi è uno dei guai peggiori.
+- **Auto-osservazione**: premesse, aspettative, emozioni, stile, effetti circolari. Smettere di auto-osservarsi è "uno dei guai" del professionista.
 
 ## Esplorazione, domande, influenzamento
 
@@ -47,7 +47,7 @@ Processi Comunicativi e Relazionali · Sessione 07
 - **Feedback** = bussola circolare per ricalibrare (comprensione, risposta alla proposta relazionale, retroazioni).
 - Miei feedback: **conferme** quando si può; **rifiuti non giudicanti** su **comportamenti osservabili**. <span class="c-warn">"Ti comporti da arrogante" = "sei arrogante".</span> No "sempre/mai".
 - **Valorizzazione**: conferma esplicita di comportamenti positivi concreti, non di identità (<span class="c-es">"porta Andrea a scuola ogni giorno" > "è una brava mamma"</span>).
-- **Legittimazione**: validare emozioni senza correggerle; le emozioni non sono giuste o sbagliate. <span class="c-warn">≠ "fa bene a provarla".</span> Attenzione a "capisco".
+- **Legittimazione**: validare emozioni senza correggerle; le emozioni non sono giuste o sbagliate. <span class="c-warn">≠ "fai bene a provarla".</span> Minimizzare o correggere un'emozione = **rifiuto giudicante**. Attenzione a "capisco".
 - Legittimare anche **le proprie** emozioni: sbagliati sono i comportamenti non gestiti. Strumenti: auto-osservazione, intervisione, supervisione.
 
 ## Linguaggio e metacomunicazione
@@ -81,6 +81,11 @@ Processi Comunicativi e Relazionali · Sessione 07
 - <span class="c-warn">"Mettersi nei panni dell'altro" è impossibile e rischioso</span> (giudizio, supponenza).
 - **Empatia** (Istituto CHANGE): ascolto profondo con risonanza emotiva, nel rispetto della differenza.
 - **Exotopia** (<span class="c-dato">Marianella Sclavi</span>): l'altro è **come me** (stesso valore) e **diverso da me** (altra prospettiva). Sospensione del giudizio, tensione dialogica.
+
+## Restituzione sui video degli errori
+
+- **Mouse**: termini dati per scontati, fretta, feedback ignorato. **Ragazzo in isolamento**: minaccia, sarcasmo, si parla di lui come se non ci fosse. **Visita domiciliare**: pregiudizio, causalità lineare, **indagare** invece di esplorare.
+- Posizione up ≠ errore; errore = *eccessivamente* up.
 
 ---
 

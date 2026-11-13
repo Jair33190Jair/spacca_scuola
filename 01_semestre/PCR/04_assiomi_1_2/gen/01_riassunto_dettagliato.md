@@ -14,7 +14,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 
 ## Gli assiomi: una mappa per agire
 
-Gli **assiomi della comunicazione** vengono da <span class="c-dato">*Pragmatica della comunicazione umana* (Watzlawick e colleghi, Scuola di Palo Alto)</span>. Sono cinque: oggi i primi due.
+Gli **assiomi della comunicazione** vengono da <span class="c-dato">*Pragmatica della comunicazione umana* (Watzlawick, Beavin e Jackson, Scuola di Palo Alto)</span>. Sono cinque: oggi i primi due.
 
 - <span class="c-tesi">Sono le caratteristiche strutturali di ogni comunicazione: tutti e cinque sempre presenti insieme, anche se non ce ne accorgiamo.</span>
 - Valgono con la stessa struttura ovunque: colloquio con un utente, coppia, famiglia, lavoro, rapporti tra Stati.

@@ -32,7 +32,8 @@ Processi Comunicativi e Relazionali · Sessione 01
 - <span class="c-tesi">La mappa non è il territorio</span>: la realtà non la conosciamo mai direttamente.
 - Conta anche **ciò che non vediamo**: anche un resoconto "oggettivo" sceglie cosa omettere.
 - Le mappe sono anche **relazionali**.
-- <span class="c-tesi">Valutare i comportamenti, non la persona</span> ("non sei stupido, ti comporti da stupido").
+- Non bollare la persona: dire "tu sei così" mette uno stampo, descrivere il comportamento no (esempio portato da uno studente e ripreso dalla docente).
+- <span class="c-tesi">Valutare i comportamenti, non la persona.</span>
 - <span class="c-warn">Comprendere ≠ giustificare</span>: riconosco che l'altro è altro da me. I miei giudizi personali verso un utente vanno messi tra parentesi.
 
 ## Approcci teorici (anche loro sono lenti situate)
@@ -54,12 +55,11 @@ Processi Comunicativi e Relazionali · Sessione 01
 - **Watzlawick**: "La credenza che la realtà che ognuno vede sia l'unica realtà è la più pericolosa di tutte le illusioni".
 - **Gergen (2009)**: "Le persone non sono entità isolate che esistono prima delle relazioni; sono il risultato delle relazioni".
 
-## Dalla lettura di Gergen
+## Dalla lettura di Gergen (non ripresa a lezione)
 
-- Tutto ciò che è reale è **costruito socialmente**, ma questo non vuol dire che "non esiste nulla": descriviamo sempre dall'interno di una tradizione.
-- Il linguaggio non è una fotografia ma **azione nelle relazioni** (giochi linguistici, Wittgenstein).
-- Fatti e valori non sono separabili. Verità con la **v minuscola** (locali) e con la **V maiuscola** (assolute) → **pluralismo radicale**.
-- Il significato nasce **nella relazione**, attraverso l'**azione supplementare** dell'altro → **sé relazionale**.
+- Costruzione sociale non vuol dire che "non esiste nulla": descriviamo sempre dall'interno di una tradizione.
+- Il linguaggio è **azione nelle relazioni** (giochi linguistici, Wittgenstein).
+- Il significato nasce con l'**azione supplementare** dell'altro → **sé relazionale**.
 
 ## Approccio sistemico
 
