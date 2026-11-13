@@ -20,11 +20,15 @@ Oggi quasi nessuno si definisce neoliberista. Allora è un **uomo di paglia**, u
 
 **Perché "neo".** Il <span class="c-dato">Dizionario storico della Svizzera (DSS)</span> indica la novità: <span class="c-tesi">la libertà del mercato non è più vista come naturale, ma come frutto di una volontà politica.</span> Il mercato va costruito e difeso, con leggi e istituzioni adatte. Resta il **Liberalismo**, la pianta madre; il neoliberismo è un innesto selezionato per una sola funzione.
 
-**Perché in un corso di lavoro sociale.** Il lavoro sociale è cresciuto dentro il **welfare state**, dove lo Stato si assume la protezione dai rischi sociali. <span class="c-dato">Dagli anni '80</span> questa cornice cambia. L'obiettivo della lezione è capire come il neoliberismo ha ridefinito il rapporto tra individuo, Stato e società. E per criticarlo, avvertono i docenti, bisogna prima capirlo bene.
+**Perché in un corso di lavoro sociale.** Il lavoro sociale è cresciuto dentro il **welfare state**, dove lo Stato si assume la protezione dai rischi sociali. <span class="c-dato">Dagli anni '80</span> questa cornice cambia. Obiettivo: capire come il neoliberismo ha ridefinito il rapporto tra individuo, Stato e società. E per criticarlo bisogna prima capirlo bene.
 
 ## 2. Storia: quarant'anni sotto terra
 
-Reagan (presidente dal 1981) e Thatcher (premier dal 1979) incarnano la svolta, ma non nasce tutto con loro. Pensa alla **gramigna** (*Elymus repens*): vedi i germogli, ma i rizomi lavorano da tempo.
+Reagan (presidente dal 1981) e Thatcher (premier dal 1979) incarnano la svolta. Le slide riportano i loro slogan:
+
+> «Le nove parole più terrificanti nella lingua inglese sono: "Io sono del governo e sono qui per aiutarla"» (Reagan) · «There is no alternative» (Thatcher)
+
+Monbiot nota il paradosso: una dottrina che promette scelta e libertà promossa con lo slogan "non c'è alternativa". Ma non nasce tutto con loro. Pensa alla **gramigna** (*Elymus repens*): vedi i germogli, ma i rizomi lavorano da tempo.
 
 | Quando | Cosa |
 |---|---|
@@ -47,7 +51,7 @@ Reagan (presidente dal 1981) e Thatcher (premier dal 1979) incarnano la svolta, 
 
 Il mezzo sono i <span class="c-def">think tank</span> ("serbatoi di pensiero"), per esempio l'<span class="c-dato">American Enterprise Institute (1938)</span>: borse di studio, cattedre, collane editoriali, influenza sui media. Per decenni lavorano sottotraccia nelle università. <span class="c-tesi">Quando il keynesismo entra in crisi, un'alternativa è già pronta.</span> Monbiot cita Friedman: "c'era un'alternativa pronta da cogliere".
 
-Il movimento non era compatto: il DSS descrive la rivalità fra **Scuola di Chicago** (Friedman), **Scuola austriaca** (Hayek, Mises) e **ordoliberali** di Friburgo (Eucken, Röpke), con la loro "economia sociale di mercato". Arrivano anche i Nobel: <span class="c-dato">Hayek 1974, Friedman 1976</span>. Monbiot nota una radicalizzazione: per Hayek lo Stato doveva impedire i monopoli, con Friedman il monopolio diventa un premio all'efficienza.
+Il movimento non era compatto: il DSS parla di rivalità fra **Scuola di Chicago** (Friedman), **Scuola austriaca** (Hayek, Mises) e **ordoliberali** di Friburgo (Eucken, Röpke), con la loro "economia sociale di mercato". Arrivano anche i Nobel: <span class="c-dato">Hayek 1974, Friedman 1976</span>. Monbiot nota una radicalizzazione: per Hayek lo Stato doveva impedire i monopoli, con Friedman il monopolio diventa un premio all'efficienza.
 
 **E la Svizzera?** Non è spettatrice: la MPS nasce qui e gli svizzeri sono tra i più rappresentati. Il DSS ricorda i Libri bianchi (<span class="c-dato">1991 e 1995</span>), che chiedono un'ampia deregolamentazione, e <span class="c-dato">Avenir Suisse (1999)</span>.
 
@@ -55,7 +59,7 @@ Il movimento non era compatto: il DSS descrive la rivalità fra **Scuola di Chic
 
 Le slide parlano di <span class="c-def">diversità nel tempo e nello spazio, ma unità di dottrina</span>, e di tre fasi: **shock therapy**, **rispettabilità**, **autoritarismo**. <span class="c-warn">A lezione le fasi non sono spiegate: "rispettabilità" e "autoritarismo" restano da chiarire [?].</span> La prima si lega alla <span class="c-def">Shock Doctrine</span> di Naomi Klein: imporre riforme impopolari approfittando di un trauma collettivo.
 
-Il neoliberismo convive anche con sistemi autoritari. Il DSS lo dice sobriamente; Monbiot cita Hayek in Cile, che preferisce una "dittatura liberale" a un governo democratico privo di liberalismo.
+Il neoliberismo convive anche con sistemi autoritari: Monbiot cita Hayek in Cile, che preferisce una "dittatura liberale" a un governo democratico privo di liberalismo.
 
 Fin qui la storia. Ora entriamo nel motore, e nelle sue crepe.
 
@@ -63,30 +67,33 @@ Fin qui la storia. Ora entriamo nel motore, e nelle sue crepe.
 
 <span class="c-tesi">Tesi centrale: il neoliberismo è un progetto politico (Harvey), non una teoria economica coerente.</span> L'economia neoclassica, dice il docente, ha i suoi difetti ma cerca coerenza interna. Qui i principi vengono piegati agli interessi che servono: ed è per questo che si contraddicono.
 
-| Principio | Argomento | Contraddizione indicata a lezione |
+| Principio | Argomento | Contraddizione o critica (lezione e letture) |
 |---|---|---|
 | **Mercato regolatore naturale** | Il mercato sa cosa serve per il massimo benessere | Nel 2008 gli Stati salvano le banche; i cittadini pagano |
 | **Competizione come valore universale** | Porta efficacia *e* equità (per esempio prezzi più bassi con il libero commercio) | "Due pesi, due misure": il mercato vale per i deboli, non per i grandi |
 | **Meno Stato** | Deregolamentazione e privatizzazione | Più burocrazia e controllo |
-| **Individuo imprenditore di sé** | Ognuno risponde del proprio destino | Ignora i vantaggi di partenza |
+| **Individuo imprenditore di sé** | Ognuno risponde del proprio destino | Ignora i vantaggi di partenza (glossario, Monbiot) |
 | **Responsabilità individuale al posto della solidarietà** | "Non esiste la società, esistono solo individui" (Thatcher) | La solidarietà è vista come un ostacolo |
 
-**Too big to fail.** <span class="c-es">Nel 2008 UBS è stata salvata con un massiccio intervento pubblico (a voce 60-70 miliardi di franchi [?]); più tardi lo Stato ha spinto UBS ad assorbire Credit Suisse, su iniziativa della ministra Karin Keller-Sutter.</span> "Troppo grande per fallire" nega l'idea stessa di mercato, dove chi è meno efficace fallisce. Monbiot riassume: le imprese incassano i profitti, lo Stato si accolla i rischi.
+**Too big to fail.** <span class="c-es">Nel 2008 UBS è stata salvata con un massiccio intervento pubblico (a voce 60-70 miliardi di franchi [?]); più tardi lo Stato ha spinto UBS ad assorbire Credit Suisse: la ministra Karin Keller-Sutter, si è saputo poi, presentò l'operazione ai vertici UBS come un obbligo.</span> "Troppo grande per fallire" nega l'idea stessa di mercato, dove chi è meno efficace fallisce. Monbiot riassume: le imprese incassano i profitti, lo Stato si accolla i rischi.
 
 **Due pesi.** <span class="c-es">Il docente ricorda che in Cile, dopo il golpe, la prima misura fu togliere l'assicurazione contro la disoccupazione: chi non lavora deve avere un forte incentivo a "darsi una mossa".</span>
+
+**Meno Stato, in pratica.** <span class="c-es">Già negli anni '70 negli USA l'Environmental Protection Agency, l'agenzia federale per l'ambiente, era accusata di ostacolare con le sue regole (per esempio contro l'inquinamento dei fiumi) chi voleva investire.</span>
 
 **Il mercato più libero è il più regolato.** <span class="c-es">Le borse hanno orari di apertura e limiti alle contrattazioni rigidissimi.</span> Lo Stato non scompare, cambia lavoro. Monbiot aggiunge che la concorrenza universale richiede misurazione universale: la dottrina che doveva liberarci dalla burocrazia ne ha creata una nuova.
 
 **Le parole che lo legittimano.**
 - <span class="c-es">*Atlas Shrugged* di Ayn Rand: Atlante alza le spalle e lascia cadere il mondo, elogio dell'individualismo estremo.</span>
-- La **meritocrazia**: per Monbiot ricchi e poveri interiorizzano la dottrina. I primi si credono meritevoli, i secondi si colpevolizzano.
+- I **cittadini ridefiniti come consumatori** (Monbiot): si "vota" comprando, e la disuguaglianza diventa virtuosa perché la ricchezza "sgocciola" su tutti (**trickle down**).
+- La **meritocrazia**: per Monbiot ricchi e poveri interiorizzano la dottrina. I primi si credono meritevoli, i secondi si colpevolizzano; Monbiot vi collega, citando Verhaeghe, depressione, ansia e solitudine.
 - La **libertà**: sempre per Monbiot è "libertà per i pesci grossi". Libertà dai sindacati significa comprimere i salari; dalle tasse, niente redistribuzione.
 
 **Le politiche concrete** (i termini dell'esercizio a gruppi): tagli fiscali, deregolamentazione, privatizzazione, esternalizzazione e concorrenza nei servizi pubblici.
 
 <span class="c-es">Elettricità e treni sono casi tipici. Un rapporto di esperti commissionato dal Consiglio federale, dice il docente, propone di stringere la spesa pubblica per liberare fondi verso altri settori [?].</span>
 
-Dietro alcune di queste scelte c'è una teoria di comodo: un economista, Lucas [?], sosteneva negli anni '70 che gli squilibri dei mercati si risolvono senza intervento esterno. Il docente la definisce debole anche sul piano teorico. <span class="c-warn">Attenzione: tutto questo è la lettura critica dei docenti e di Monbiot, non un fatto neutro.</span>
+Dietro alcune scelte c'è una teoria di comodo: Lucas [?], negli anni '70, sosteneva che gli squilibri dei mercati si risolvono senza intervento esterno. Per il docente è debole anche sul piano teorico. <span class="c-warn">Attenzione: tutto questo è la lettura critica dei docenti e di Monbiot, non un fatto neutro.</span>
 
 ## 4. Il bersaglio: i sindacati
 
@@ -107,7 +114,7 @@ Qui si parla del tuo futuro ufficio. Il welfare universale era pensato per tutta
 
 **Il conflitto chiave: <span class="c-def">valore d'uso contro valore di scambio</span>.** Nel capitalismo (lezione 02) il capitale vuole valori di scambio misurabili, che permettono di accumulare. Chi cura lavora invece per l'utilità di ciò che fa: per la persona che ha davanti. Quando il lavoro viene organizzato per un altro scopo, nascono tensioni molto forti.
 
-<span class="c-es">Esempio: un operatore segue persone disoccupate con un indice del 30-35%: entro un anno, quella quota deve trovare lavoro. La logica professionale cercherebbe un percorso adatto a medio-lungo termine. La logica gestionale spinge verso il posto più facile da trovare: precario, stressante, con poche garanzie. E spesso la persona lo perde.</span>
+<span class="c-es">Esempio: un operatore segue persone disoccupate con un indice del 30-35%: entro un anno, quella quota deve trovare lavoro. La logica professionale cercherebbe un percorso adatto a medio-lungo termine. La logica gestionale spinge verso il posto più facile da trovare: precario, stressante, con poche garanzie. E la persona rischia di perderlo.</span>
 
 <span class="c-es">Altro dato citato: operatori con 50-60 fascicoli quando va bene, 100-150 quando va male.</span> Il risultato è l'erosione della **dimensione relazionale**.
 
@@ -117,7 +124,7 @@ Qui si parla del tuo futuro ufficio. Il welfare universale era pensato per tutta
 - Servizi frammentati e **aziendalizzazione** delle professioni d'aiuto.
 - "Fare di più con meno", in competizione tra persone, équipe e istituzioni.
 
-I docenti ammettono di non avere in tasca la soluzione, ma ritengono che esserne consapevoli sia decisivo. Il tema torna nella lezione 09 sulle cure di lunga durata.
+Il docente ammette di non avere in tasca la soluzione: esserne consapevoli, però, è decisivo. Il tema torna nella lezione 09 (cure di lunga durata).
 
 ## 6. L'esempio paradigmatico: il debito
 
@@ -130,7 +137,7 @@ La realtà è più complicata, e ha due facce:
 
 Le cause più pesanti, sembra dire il docente, stanno in sanità, istruzione e imposte più che nei consumi di lusso [?]. <span class="c-impl">Il credito compensa ciò che la mercificazione toglie: se salute e studi costano sempre di più, ci si indebita.</span>
 
-<span class="c-es">Le offerte tipo "computer a pochi franchi al mese" sono "concepite per non essere capite": sotto, in piccolo, tassi molto alti (a voce 45% [?]).</span> <span class="c-es">Un docente racconta di aver lavorato anni fa nel microcredito in Marocco, "non ne sono fiero": il credito dipendeva da ciò che si poteva sequestrare alla persona, non dalla capacità di rimborso.</span>
+<span class="c-es">I prestiti al consumo tipo "computer a pochi franchi al mese" sono "concepiti per non essere capiti": sotto, in piccolo, tassi molto alti (a voce 45% [?]).</span> <span class="c-es">Un docente racconta di aver lavorato anni fa nel microcredito in Marocco, "non ne sono fiero": il credito dipendeva da ciò che si poteva sequestrare alla persona, non dalla capacità di rimborso.</span>
 
 Si lega qui la <span class="c-def">finanziarizzazione</span>: la finanza domina sull'economia reale. <span class="c-es">Il docente cita la Fiat, che dagli anni '80-'90 si sposta dalla produzione alla speculazione finanziaria.</span> Monbiot, citando Sayer, parla di <span class="c-def">reddito non guadagnato</span>: rendite, interessi, plusvalenze. Chi privatizza un servizio piazza "un casello" davanti a beni essenziali e riscuote il pedaggio.
 
@@ -163,7 +170,7 @@ Un collega cileno del docente ha trovato la formula: <span class="c-tesi">il neo
 
 ## 8. La micro-politica: morire a piccoli tagli
 
-Negli anni '60-'70 le politiche neoliberiste sono impopolari. Allora la strategia cambia: sparisce la parola "neoliberismo" e si passa alla <span class="c-def">micro-politica</span> (<span class="c-dato">Madsen Pirie e il gruppo di Saint Andrews</span>).
+Negli anni '60-'70 sono popolari le ideologie contrarie (slide); il docente aggiunge che gli effetti sociali di queste politiche sono così violenti che, annunciate apertamente, provocherebbero una reazione forte. Allora la strategia cambia: sparisce la parola "neoliberismo" e si passa alla <span class="c-def">micro-politica</span> (<span class="c-dato">Madsen Pirie e il gruppo di Saint Andrews</span>).
 
 Niente annunci di abolizione: si trasferisce la funzione al privato, un pezzo alla volta. Chamayou (2018) spiega la scommessa: i sindacati pubblici protestano, ma gli utenti non vedono subito cosa perdono, "tanto più che si sarebbe lasciato che i servizi pubblici si deteriorassero in anticipo".
 

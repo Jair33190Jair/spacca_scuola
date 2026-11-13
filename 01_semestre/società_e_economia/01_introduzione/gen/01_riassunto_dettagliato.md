@@ -25,11 +25,15 @@ Dentro questo filone, Società & Economia propone <span class="c-tesi">un'introd
 - il ruolo dello Stato;
 - l'approccio femminista al lavoro e all'economia.
 
+### Chi insegna
+
+Il responsabile del modulo è <span class="c-dato">Nicolas Pons-Vignon</span>. Con lui insegnano Oliver Galfetti, Spartaco Greppi, Angelica Lepori, Anja Tamò-Gafner, Gregorio Avilés e Christian Marazzi (professore emerito SUPSI). <span class="c-dato">Angelica Lepori</span>, docente ricercatrice al DEASS, conduce il seminario di lettura presentato più sotto.
+
 ## Perché l'economia nel lavoro sociale
 
 È la domanda con cui si apre il seminario: <span class="c-tesi">"Perché si studia economia in un corso di laurea in lavoro sociale?"</span> Le slide non danno una risposta formulata, ma offrono due piste.
 
-**La prima è la testimonianza di uno studente** riportata nella presentazione. Quindi è un'esperienza personale, non una teoria:
+**La prima è la testimonianza di uno studente** (indicato nella slide come "studente MATS / HETSL") riportata nella presentazione. Quindi è un'esperienza personale, non una teoria:
 
 > "È il tipo di argomento che ci permette di comprendere le situazioni delle persone al di là dei fattori individuali che verrebbero spiegati da corsi più basati sulla psicologia (e talvolta anche sulla sociologia)."
 
@@ -112,7 +116,7 @@ L'ultima slide introduce il tema "Capire la povertà e le risposte che suscita" 
 - <span class="c-def">approccio residuale</span>;
 - <span class="c-def">approccio relazionale</span>.
 
-<span class="c-warn">Le slide riportano solo questi due nomi, senza definirli [?].</span> Anche il titolo "Contenuti: uno sguardo sociale ai fenomeni economici" compare soltanto nel sommario. La spiegazione era probabilmente orale: conviene recuperarla da appunti o compagni.
+<span class="c-warn">Le slide riportano solo questi due nomi, senza definirli [?].</span> Anche il titolo "Contenuti: uno sguardo sociale ai fenomeni economici" compare soltanto nel sommario. Niente panico: i due approcci tornano nelle lezioni successive del modulo (vedi Collegamenti).
 
 ---
 
@@ -148,4 +152,5 @@ Il voto finale è composto per il 70% dall'esame individuale scritto finale, sui
 ## Collegamenti
 
 - Lezioni precedenti collegate: nessuna, questa è la presentazione iniziale del modulo.
+- Lezioni successive: approccio residuale e approccio relazionale alla povertà ricompaiono nelle risorse delle lezioni 02 (capitalismo), 05 (neoliberismo) e 08 (mercati del lavoro); il capitolo di Harari viene discusso nella lezione 04.
 - Da approfondire: definizione di approccio residuale e approccio relazionale [?]; contenuto del capitolo di Harari, da leggere per il seminario.

@@ -86,7 +86,7 @@ Società e economia · Sessione 08
 | <span class="c-dato">Weil</span> | frammentazione dei posti di lavoro | 2014 |
 | <span class="c-dato">Supiot</span> | dipendenza legale vs economica | — |
 | <span class="c-dato">Anderson</span> | governo privato autoritario | — |
-| <span class="c-dato">Graeber</span> | bullshit jobs | — |
+| <span class="c-dato">Graeber [?]</span> | bullshit jobs | — |
 | <span class="c-dato">Chang</span> | *Economia. Istruzioni per l'uso*, cap. 10 | 2015 |
 
 ### Parole chiave

@@ -65,6 +65,15 @@ Società e economia · Sessione 06
 
 - **Investimento** (Monbiot) → termine ambiguo: produzione o speculazione
 
+## Ripasso Monbiot (sintesi seminario)
+
+- <span class="c-def">Neoliberismo</span> → competizione come regola di tutta la vita
+  - sovranità del mercato
+  - Stato minimo → defiscalizzazione, privatizzazioni, deregolamentazione
+  - individui → consumatori
+- **Effetti** → auto-colpevolizzazione, malessere, frammentazione, disuguaglianze, meno servizi, **TINA**
+- **Origini** → Keynes → Mont Pelerin → crisi anni '70 → Friedman, Cile → Thatcher e Reagan
+
 ## Neutralità
 
 - <span class="c-tesi">Principio politico → modello economico</span>
@@ -93,8 +102,9 @@ Società e economia · Sessione 06
 | Rapporto sull'oro nazista | Scandalo pubblico | <span class="c-dato">anni '90</span> |
 | Harari | Fiducia nel futuro, credito | 2011 |
 | Monbiot | Finanza separata dalla produzione | 2016 |
+| Mont Pelerin Society (Hayek) | Primo laboratorio del neoliberismo | <span class="c-dato">1947</span> |
 | Ziegler | Neutralità morale, neocolonialismo | 2021 |
 
 ### Parole chiave
 
-`surplus` · `cooperative` · `casse rurali` · `alto valore aggiunto` · `capitale simbolico` · `colonialismo economico indiretto` · `finanziarizzazione` · `segreto bancario` · `paradiso fiscale` · `accumulazione senza produzione` · `neutralità morale` · `neocolonialismo del capitale`
+`surplus` · `cooperative` · `casse rurali` · `alto valore aggiunto` · `capitale simbolico` · `colonialismo economico indiretto` · `finanziarizzazione` · `segreto bancario` · `paradiso fiscale` · `accumulazione senza produzione` · `neutralità morale` · `neocolonialismo del capitale` · `neoliberismo` · `TINA`

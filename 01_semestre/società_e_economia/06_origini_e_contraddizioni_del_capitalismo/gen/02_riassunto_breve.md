@@ -54,6 +54,13 @@ Società e economia · Sessione 06
 - <span class="c-impl">Il denaro si separa da chi l'ha prodotto e sfugge alla redistribuzione fiscale.</span>
 - **Monbiot**: "investimento" è ambiguo, da attività produttiva a pura speculazione.
 
+## Ripasso: sintesi del seminario su Monbiot
+
+- <span class="c-def">Neoliberismo</span>: competizione come regola di ogni ambito della vita.
+- Tre punti: **sovranità del mercato**, **Stato minimo** (defiscalizzazione, privatizzazioni, deregolamentazione), **individui come consumatori**.
+- Effetti: auto-colpevolizzazione, malessere psichico, frammentazione sociale, disuguaglianze (anche tra Paesi), meno servizi, democrazia svuotata (**TINA**).
+- Origini: Keynes nel dopoguerra → <span class="c-dato">Mont Pelerin Society (1947, Hayek)</span> → crisi anni '70 → Friedman, Cile → Thatcher e Reagan → FMI e Banca Mondiale.
+
 ## Neutralità
 
 - <span class="c-tesi">Da principio politico a modello economico: fuori dalle guerre, dentro tutti i flussi.</span>

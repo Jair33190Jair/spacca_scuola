@@ -30,7 +30,7 @@ Per tenere tutto in testa, immagina un albero con cinque livelli. Ti basta ricor
 
 ### Le riforme dopo la Repubblica Elvetica
 
-A fine Settecento la Svizzera è un Paese povero e rurale. Con l'arrivo di Napoleone nasce la <span class="c-dato">Repubblica Elvetica (1798-1803)</span>, un sistema centralizzato sul modello francese. Per una confederazione di cantoni abituati a comandare in casa propria è uno scossone, e infatti dura poco.
+A fine Settecento la Svizzera è un Paese povero e rurale. Con Napoleone nasce la <span class="c-dato">Repubblica Elvetica (1798-1803)</span>, centralizzata sul modello francese: per cantoni abituati a comandare in casa propria è uno scossone, e dura poco.
 
 Lascia però il segno: arrivano riforme economiche e amministrative. Si alleggeriscono i carichi fiscali e feudali sui piccoli proprietari, e i privilegi feudali vengono aboliti gradualmente. In Svizzera non c'era un re, ma c'erano famiglie molto ricche che controllavano i territori. I contadini guadagnano autonomia e nasce un'agricoltura più produttiva, orientata al mercato interno.
 
@@ -45,7 +45,7 @@ Le cooperative hanno due funzioni da fissare:
 
 <span class="c-tesi">L'agricoltura diventa la base del primo accumulo di capitale svizzero: fornisce liquidità e fiducia alla nascente industria.</span>
 
-Il docente fa notare che il risparmio ci sembra ovvio, ma per un contadino di allora non esisteva: mangiavi quello che producevi e, se sopravvivevi, era già tanto. A lezione è stato sottolineato anche come questa cooperazione, unita a una competizione "sana", abbia accelerato il processo. Oggi, avverte il docente, funziona in modo ben diverso.
+Il docente fa notare che il risparmio ci sembra ovvio, ma per un contadino di allora non esisteva: mangiavi quello che producevi. A lezione si sottolinea anche che cooperazione e competizione "sana" hanno accelerato il processo, cosa che oggi funziona in modo ben diverso.
 
 ### Lo Stato bonifica e libera braccia
 
@@ -87,7 +87,7 @@ La Svizzera non ha mai posseduto colonie né eserciti d'oltremare, ma ha parteci
 
 Per te, botanico: <span class="c-es">è il vischio.</span> Non mette radici nel terreno, sta sull'albero di qualcun altro e ne prende la linfa. Il lavoro duro di tenere in piedi il tronco lo fa l'ospite.
 
-Il docente cita la mostra sul colonialismo svizzero tenuta in un grande museo di Zurigo, basata su ricerche a lungo poco divulgate: non era lo Stato a essere coloniale, ma singole persone e compagnie commerciali erano inserite nel sistema.
+Il docente cita la mostra sul colonialismo svizzero tenuta l'anno scorso in un grande museo di Zurigo, basata su ricerche a lungo poco divulgate, e mostra un servizio RSI che la presenta. Il messaggio del servizio: la Svizzera non era uno Stato coloniale, ma singole persone e compagnie commerciali erano inserite nel sistema coloniale.
 
 ### Il circuito del guadagno
 
@@ -100,13 +100,13 @@ La Svizzera importa materie prime a basso costo (cotone, cacao, caffè, oro, min
 | Meccanica di precisione | Macchinari anche per l'industria delle armi |
 | Chimica e farmaceutica | Zucchero dal Sud America, principi attivi dalle piante |
 
-Oltre ai beni, ci sono i servizi: trasporti, commerci e assicurazioni passano da reti controllate dalle potenze coloniali, ma imprenditori e banchieri svizzeri vi partecipano attivamente. Il docente aggiunge che alcune delle più grandi ditte di trasporto marittimo internazionale sono svizzere, nate in quel periodo, e che alla mostra si documentava la partecipazione di aziende svizzere al trasporto di schiavi. <span class="c-warn">Anche "nessuna colonia" va preso con le pinze: secondo il docente in alcuni casi sono documentate piccole colonie svizzere in Sud America.</span>
+Poi i servizi: trasporti, commerci e assicurazioni passano da reti delle potenze coloniali, con imprenditori e banchieri svizzeri attivamente coinvolti. Il docente aggiunge che alcune delle più grandi ditte di trasporto marittimo sono svizzere, nate allora, e che la mostra documentava la loro partecipazione al trasporto di schiavi. <span class="c-warn">Anche "nessuna colonia" va preso con le pinze: secondo il docente in alcuni casi sono documentate piccole colonie svizzere in Sud America.</span>
 
 ### Il vantaggio decisivo: niente spese
 
 Amministrare un impero costa: funzionari, eserciti, rivolte da sedare. <span class="c-tesi">La Svizzera usufruisce del "lato economico" dell'imperialismo senza sopportarne i costi politici, militari o morali.</span> Il docente lo paragona a un video di YouTube messo a velocità doppia: stesso guadagno, molte meno spese, quindi il capitale cresce più in fretta.
 
-Questi profitti finiscono nelle banche. <span class="c-dato">Zurigo, Ginevra e Basilea</span> diventano piazze sicure per i profitti coloniali, grazie a neutralità e discrezione. Non restano fermi come le monete di Zio Paperone: vengono reinvestiti. Il docente cita un libro dal titolo eloquente, *La Svizzera lava più bianco*, una denuncia del ruolo svizzero nel riciclaggio di denaro.
+Questi profitti finiscono nelle banche. <span class="c-dato">Zurigo, Ginevra e Basilea</span> diventano piazze sicure per i profitti coloniali, grazie a neutralità, stabilità politica (il docente ricorda che l'unica guerra civile durò un mese e diede vita allo Stato federale) e discrezione del segreto bancario. Non restano fermi come le monete di Zio Paperone: vengono reinvestiti. Il docente cita un libro dal titolo eloquente, *La Svizzera lava più bianco*, una denuncia del ruolo svizzero nel riciclaggio di denaro.
 
 ## Lingotti: il volto finanziario
 
@@ -126,7 +126,7 @@ Tocca da vicino il lavoro sociale un suo esempio: in Svizzera è il contribuente
 
 Nel secondo dopoguerra l'Europa è devastata, c'è incertezza e la paura dell'Unione Sovietica. La Svizzera, risparmiata dalla guerra, diventa un bastione del capitalismo e consolida la sua fama di <span class="c-def">paradiso fiscale</span>: stabilità, neutralità, segretezza e basse imposte.
 
-Le grandi banche (<span class="c-dato">UBS, Credit Suisse, Julius Baer</span>) gestiscono risparmi legittimi, ma anche fondi da evasione, corruzione, traffici e regimi autoritari. <span class="c-es">Il docente cita i "soldi dei dittatori": chi depositava poteva essere chiunque.</span>
+Le grandi banche (<span class="c-dato">UBS, Credit Suisse, Julius Baer</span>) gestiscono risparmi legittimi, ma anche fondi da evasione, corruzione, traffici e regimi autoritari. <span class="c-es">Il docente cita i "soldi dei dittatori" (per esempio Gheddafi): chi depositava poteva essere chiunque.</span>
 
 ### Il denaro si stacca dalla produzione
 
@@ -148,11 +148,19 @@ Si arriva così all'<span class="c-def">accumulazione senza produzione</span>:
 
 ### "Investimento": una parola ambigua
 
-Da Monbiot il docente riprende anche questa ambiguità. Nel capitalismo classico investire significa finanziare qualcosa di reale: una fabbrica, tecnologia, un ospedale. Nel capitalismo finanziario può significare solo speculare. Si può persino investire nella sanità non per il benessere delle persone, ma per vendere assicurazioni e farci soldi.
-
-Dalla sintesi su Monbiot (lezione 05) torna utile un altro aggancio. La defiscalizzazione delle imprese e la deregolamentazione sono ricette neoliberiste, e la disuguaglianza cresce anche tra Paesi. Il "regime fiscale competitivo" svizzero si legge bene con queste lenti.
+Da Monbiot il docente riprende anche questa ambiguità. Nel capitalismo classico investire significa finanziare qualcosa di reale (una fabbrica, un ospedale); in quello finanziario può significare solo speculare, per esempio investire nella sanità per vendere assicurazioni, non per il benessere delle persone.
 
 La Svizzera si inserisce in questa logica con banche globali e regole minime di trasparenza, fisco competitivo per attirare multinazionali e la neutralità come marchio di affidabilità.
+
+### Ripasso: la sintesi del seminario su Monbiot
+
+Tra i materiali della lezione c'è la sintesi delle risposte del seminario sul testo di <span class="c-dato">Monbiot</span> (lezione 05). Eccola compattata:
+
+- **Definizione.** Il <span class="c-def">neoliberismo</span> è un'ideologia che fa della competizione la regola di ogni ambito della vita: ogni limite alla concorrenza è visto come una minaccia alla libertà. Tre punti: **sovranità del mercato**, **Stato ridotto al minimo** (defiscalizzazione delle imprese, privatizzazioni, deregolamentazione), **individui ridotti a consumatori**. È così pervasivo da sembrare una legge di natura.
+- **Effetti.** Auto-colpevolizzazione di chi "fallisce", epidemie di malessere (depressione, ansia, burnout), frammentazione sociale, disuguaglianze crescenti anche tra Paesi, servizi pubblici meno accessibili, svuotamento della democrazia (lo slogan **TINA**, "Non c'è alternativa", reso famoso da Thatcher).
+- **Origini.** Dopo la guerra domina <span class="c-dato">Keynes</span> (Stato che garantisce occupazione e servizi). Tappe: <span class="c-dato">Mont Pelerin Society (1947, Hayek)</span>, crisi degli anni '70 (petrolio 1973, inflazione), idee di <span class="c-dato">Friedman</span>, esperimento cileno, <span class="c-dato">Thatcher e Reagan</span> negli anni '80, diffusione globale tramite FMI e Banca Mondiale.
+
+<span class="c-impl">Collegamento utile, anche se a lezione non è esplicitato: defiscalizzazione e disuguaglianza tra Paesi aiutano a leggere il "regime fiscale competitivo" svizzero.</span>
 
 ## Neutralità: politica o morale?
 
@@ -176,7 +184,7 @@ Lo scandalo esplode negli <span class="c-dato">anni '90</span>, con un rapporto 
 
 > "La neutralità elvetica non è un valore etico, ma una forma di complicità attiva con il sistema capitalistico mondiale." (Ziegler, 2021)
 
-<span class="c-warn">Questa è la tesi di un autore critico (il docente stesso la definisce una "mazzata" bella potente): all'esame distinguila dai fatti storici.</span> Il docente aggiunge una lettura personale sul presente: parla di "doppio standard" tra il conflitto Russia-Ucraina e la Palestina, e di capitali investiti in imprese israeliane senza impedimenti [?: passaggio poco chiaro nella trascrizione]. Riconosce anche il rovescio della medaglia: tenere la porta aperta con tutti dà spazio a dialogo e azione umanitaria.
+<span class="c-warn">Questa è la tesi di un autore critico (il docente stesso dice che "dà giù una mazzata abbastanza potente"): all'esame distinguila dai fatti storici.</span> Il docente aggiunge una lettura personale sul presente: parla di "doppio standard" tra il conflitto Russia-Ucraina e la Palestina, e di capitali investiti in imprese israeliane senza impedimenti [?: passaggio poco chiaro nella trascrizione]. Riconosce anche il rovescio della medaglia: tenere la porta aperta con tutti dà spazio a dialogo e azione umanitaria.
 
 ## Loghi: il neocolonialismo delle multinazionali
 
@@ -232,6 +240,9 @@ La legge del 1934 ha istituzionalizzato la fiducia: chiunque poteva depositare s
 
 **Che rapporto c'è tra neutralità ed economia nel caso svizzero? Qual è la critica di Ziegler?**
 Nata come principio politico per garantire indipendenza e pace interna, la neutralità è diventata un modello economico: restare fuori dalle guerre ha permesso di restare dentro tutti i flussi, come mostra lo scandalo dell'oro nazista. Ziegler parla di "neutralità morale": un atteggiamento apparentemente imparziale che beneficia delle ingiustizie globali senza assumersene la responsabilità. Per lui non è un valore etico, ma complicità attiva col capitalismo mondiale.
+
+**Chi ha beneficiato di più e chi di meno del modello svizzero?**
+Hanno beneficiato l'economia svizzera, le sue banche e le sue imprese, ma anche chi poteva nascondere capitali: evasori, corrotti, regimi autoritari. Hanno pagato il prezzo le persone schiavizzate nelle piantagioni da cui arrivavano le materie prime, le vittime dell'Olocausto e i loro eredi, i lavoratori e l'ambiente del Sud globale sfruttati dalle multinazionali. Ci perdono anche i Paesi d'origine dei capitali, perché il denaro sfugge al fisco e alla redistribuzione. Per questo le slide parlano di un modello fondato anche su "asimmetrie globali".
 
 ## Collegamenti
 

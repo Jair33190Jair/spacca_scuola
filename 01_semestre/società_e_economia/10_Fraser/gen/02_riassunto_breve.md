@@ -49,7 +49,8 @@ Società e economia · Sessione 10
 ## Politica e alienazione
 
 - Crisi **oggettiva** (il capitale erode le sue basi) e reazione **soggettiva** (come la si interpreta).
-- **Crisi di egemonia**: le narrazioni dominanti perdono credibilità.
+- **Crisi di legittimità** ("frattura dell'egemonia"): le narrazioni dominanti perdono credibilità.
+- Prima: neoliberismo progressista o reazionario; poi populismo progressista (Sanders) e reazionario (Trump).
 - **Neoliberismo progressista**: parvenza emancipatoria più finanziarizzazione.
 - Proposta di Fraser: **femminismo per il 99%**, contro il "femminismo aziendale".
 - **Alienazione**, senso profondo: perdita della capacità di decidere collettivamente come vivere.

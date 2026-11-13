@@ -14,7 +14,7 @@ Società e economia · Sessione 09 · 10 novembre 2025
 
 ## La bussola: tre parole da non confondere
 
-Un docente parte dal concetto più largo e scende verso il più specifico.
+Il docente parte dal concetto più largo e scende verso il più specifico.
 
 | | **Capitalismo** | **Economia neoclassica** | **Neoliberismo** |
 |---|---|---|---|
@@ -38,10 +38,10 @@ Il capitalismo, basandosi sul conflitto tra lavoro e capitale e tra capitali in 
 
 ### Le tre finte merci
 
-Secondo <span class="c-dato">Polanyi</span> (lezione 02) il capitalismo tende a trattare tutto come merce, ma tre cose non possono esserlo. Tag mentale: **LaNaDe**.
+Secondo <span class="c-dato">Polanyi</span> (1944, lezione 02) il capitalismo tende a trattare tutto come merce, ma tre cose non possono esserlo. Tag mentale: **LaNaDe**.
 
 - **Lavoro:** mercificato, può portare a uno sfruttamento generalizzato. Il docente teme che la frustrazione spinga verso figure pericolose, come negli anni '30 e, a suo avviso, oggi.
-- **Natura:** se nessuno obbliga a contare le conseguenze dello sfruttamento, non si contano, perché contarle costa. <span class="c-es">Gomorra di Saviano: l'Italia avrebbe risparmiato enormemente seppellendo al Sud, tramite le mafie, i rifiuti tossici delle industrie del Nord, a spese di chi viveva lì accanto.</span>
+- **Natura:** se nessuno obbliga a contare le conseguenze dello sfruttamento, non si contano, perché contarle costa. <span class="c-es">Gomorra di Saviano: l'Italia avrebbe risparmiato enormemente (anche per riuscire a entrare nella zona euro) seppellendo al Sud, tramite le mafie, i rifiuti tossici delle industrie del Nord, a spese di chi viveva lì accanto, vicino a Napoli.</span>
 - **Denaro:** le crisi finanziarie ricorrenti sono una conseguenza di questa mercificazione.
 
 <span class="c-warn">Attenzione: il docente insiste che non si tratta di "cattiveria".</span> Bisogna capire i meccanismi, non giudicare. <span class="c-es">Nella Francia del 1750 le famiglie facevano circa dieci figli perché tanti morivano piccoli.</span> Dire "prima era meglio" è ignoranza.
@@ -56,7 +56,7 @@ Il neoliberismo invece non è una teoria: nessuna rivista scientifica si chiamer
 
 La socialdemocrazia sostiene che si possa regolamentare il mercato per limitarne gli effetti negativi. Il suo riferimento è il <span class="c-dato">New Deal</span>, la risposta americana alla crisi del 1929: investimenti statali, più controlli, tasse più alte sui ricchi.
 
-<span class="c-warn">Attenzione: il neoliberismo non è "meno Stato".</span> Lo Stato interviene eccome, ma <span class="c-impl">diventa strumento di interessi di classe</span>, per esempio abbassando le tasse ai più ricchi. Parte da Cile, Stati Uniti e Inghilterra, poi si diffonde ovunque.
+<span class="c-warn">Attenzione: il neoliberismo non è "meno Stato".</span> Lo Stato interviene eccome, ma <span class="c-impl">diventa strumento di interessi di classe</span>, per esempio abbassando le tasse ai più ricchi. <span class="c-es">Al contrario, un'agenzia come l'EPA americana (protezione dell'ambiente), che può limitare emissioni o permessi per nuove miniere, è un intervento che va contro quegli interessi: ed è proprio contro questo che il neoliberismo si sviluppa.</span> Parte da Cile, Stati Uniti e Inghilterra, poi si diffonde ovunque.
 
 ### E il lavoro sociale?
 
@@ -74,7 +74,7 @@ Vale anche per i nostri temi: <span class="c-es">un'anziana in una piccola casa 
 
 Il neoliberismo, per il docente, è stato **lotta di classe**: screditare certe ricerche e attaccare i sindacati (<span class="c-es">la guerra di Thatcher ai minatori</span>). Viceversa, i progressi nascono da lotte.
 
-> Il diritto del lavoro è lo specchio del rapporto di forza tra lavoro e capitale (un professore di diritto a Parigi, citato a lezione).
+> "Il diritto del lavoro non è nient'altro che uno specchio del rapporto di forza tra lavoro [e] capitale" (un professore di diritto del lavoro a Parigi, citato dal docente).
 
 In un Paese dove il lavoro è poco organizzato, come la Svizzera, il diritto del lavoro protegge poco. E un contro-progetto paragonabile? A conoscenza del docente non esiste, e forse fa parte del problema.
 
@@ -123,14 +123,14 @@ Sul fronte degli scandali, le slide citano <span class="c-es">Orpéa, raccontata
 
 ### La malattia di Baumol
 
-<span class="c-warn">Da qui in poi il docente non ha avuto tempo: buona parte viene dalle slide e il tema sarà ripreso nel modulo Genesi del lavoro sociale.</span>
+<span class="c-warn">Baumol, immigrazione, robot, indicatori di qualità e sindacati stanno solo nelle slide: il docente non ha avuto tempo di trattarli a voce (a voce ha commentato solo turnover e SCOHPICA). Il tema sarà ripreso nel modulo Genesi del lavoro sociale.</span>
 
 La <span class="c-def">malattia di Baumol (1993), o malattia dei costi</span>: i servizi alla persona, come cure ed educazione, hanno una bassa crescita della produttività rispetto all'industria. Il motivo è doppio:
 
 - i loro processi sono "incompatibili con la standardizzazione";
 - "la qualità è inevitabilmente correlata alla quantità di lavoro umano" dedicato.
 
-Una quercia non cresce in sei mesi a forza di concime, e la relazione di cura nemmeno. Quindi la domanda è politica: la società è disposta a pagare? Per Baumol è economicamente possibile; il pareggio di bilancio è una **scelta politica**, con conseguenze pesanti.
+Una quercia non cresce in sei mesi a forza di concime, e la relazione di cura nemmeno. Quindi la domanda è politica: la società è disposta a pagare? Per Baumol è economicamente possibile, ma politicamente... La slide aggiunge che il pareggio di bilancio è una **scelta politica**, con conseguenze pesanti per la società.
 
 <span class="c-impl">L'ironia del NPM: spinge a standardizzare proprio un lavoro che non si può standardizzare.</span>
 
@@ -169,7 +169,7 @@ Anche la ricerca medica trascura un fattore: i **sindacati**, che pure miglioran
 
 ## Disoccupazione: la guida a Chang
 
-Le slide del seminario su Chang (2015, cap. 10) completano il quadro sul lavoro.
+Le slide del seminario su Chang (2015, cap. 10, già visto nella lezione 08) completano il quadro sul lavoro. <span class="c-dato">Ha-Joon Chang</span> è un economista sudcoreano (economia istituzionale e sviluppo), a Cambridge dal 1990 al 2021, poi alla SOAS di Londra. Il testo tocca due temi: la natura del lavoro nella società capitalista e le diverse letture della disoccupazione.
 
 | | **Neoclassici** | **Keynesiani** | **Marxisti** |
 |---|---|---|---|
@@ -179,15 +179,17 @@ Le slide del seminario su Chang (2015, cap. 10) completano il quadro sul lavoro.
 | **Soluzione** | Liberalizzare | Spesa pubblica, politiche espansive | Superare il capitalismo |
 | **Stato** | Minimo | Attivo | Strumento della classe dominante |
 
-Per i neoclassici, se il mercato è libero la disoccupazione è volontaria. Ne riconoscono tre forme:
+Per i neoclassici il mercato del lavoro si autoregola e tende "naturalmente" all'equilibrio: se è libero, la disoccupazione è volontaria, cioè il disoccupato sceglie "razionalmente" di restarne fuori. Ne riconoscono tre forme:
 
-- <span class="c-def">Frizionale:</span> momentanea, tra un impiego e l'altro. Rimedi: facilitare assunzioni e licenziamenti, aiutare la ricerca di lavoro.
+- <span class="c-def">Frizionale:</span> momentanea, tra un impiego e l'altro (dopo un licenziamento o perché si vuole cambiare). Più è difficile licenziare, meno si assume. Rimedi: facilitare assunzioni e licenziamenti, aiutare la ricerca di lavoro.
 - <span class="c-def">Tecnologica/strutturale:</span> <span class="c-warn">la slide è illeggibile (p. 8), vedi lezione 08.</span>
 - <span class="c-def">Politica:</span> causata da Stato e sindacati. Salari minimi e sindacati forti impediscono ai salari di scendere (unico caso di disoccupazione involontaria per i neoclassici); i sussidi alzano il salario al quale si accetta un lavoro.
 
-<span class="c-def">L'esercito industriale di riserva</span> (Marx) è la popolazione lavorativa eccedente: disoccupati, ma anche precari e sottoccupati. Tu che sei stato sergente la metafora la capisci: una riserva che si richiama quando serve. Le sue funzioni: controllare i salari, offrire flessibilità al capitale, dividere la classe operaia. È una condizione permanente del capitalismo.
+Per **Keynes** invece la **domanda aggregata** (consumi + investimenti + spesa pubblica + esportazioni nette) può essere troppo bassa per la piena occupazione. Abbassare i salari non aiuta: calano i consumi, le imprese non investono e si entra in una spirale recessiva. Da qui la <span class="c-def">disoccupazione involontaria</span>: il problema è la domanda, non il costo del lavoro. Lo Stato deve colmare il gap con spesa e investimenti pubblici, e il deficit può essere utile.
 
-Sulle **statistiche**, l'ILO considera disoccupato chi ha 15-74 anni, non ha lavorato nella settimana di riferimento, ha cercato attivamente nelle quattro settimane precedenti ed è disponibile. La SECO conta gli iscritti a un URC a fine mese. <span class="c-impl">Non vedono scoraggiati, lavoro precario e informale, qualità del lavoro, lavoro povero e lavoro non retribuito, compreso quello di cura.</span> Basta un'ora a settimana per risultare "occupati".
+Marx rovescia la visione neoclassica: <span class="c-def">l'esercito industriale di riserva</span> è la popolazione lavorativa eccedente: disoccupati, ma anche precari e sottoccupati. Tu che sei stato sergente la metafora la capisci: una riserva che si richiama quando serve. Le sue funzioni: controllare i salari, offrire flessibilità al capitale, dividere la classe operaia. È una condizione permanente del capitalismo: l'accumulazione sostituisce il lavoro umano con le macchine e crea sovrappopolazione **stagnante** (disoccupati o sottoccupati), **fluttuante** (chi entra ed esce dal mercato) e **latente** (spesso nelle campagne, pronta a migrare in città).
+
+Sulle **statistiche**: per Chang il lavoro forma identità, salute e dignità, e i numeri ufficiali lo semplificano. Sono utili (standardizzati, comparabili tra Paesi, mostrano l'impatto delle crisi, come dopo il 2008), ma vanno letti con attenzione. L'ILO considera disoccupato chi ha 15-74 anni, non ha lavorato nella settimana di riferimento, ha cercato attivamente nelle quattro settimane precedenti ed è disponibile. La SECO conta gli iscritti a un URC a fine mese. <span class="c-impl">Non vedono scoraggiati, lavoro precario e informale, qualità del lavoro, lavoro povero e lavoro non retribuito, compreso quello di cura.</span> Basta un'ora a settimana per risultare "occupati".
 
 ---
 
@@ -222,6 +224,9 @@ Offre domanda garantita e finanziamenti pubblici. I profitti nascono da speculaz
 
 **Perché la tecnologia non risolve la crisi?**
 L'esperienza giapponese mostra che i robot richiedono assistenza e creano più lavoro. Soprattutto sostituiscono compiti sociali e comunicativi con compiti di gestione delle macchine, riducendo il lavoro relazionale.
+
+**Come definisce la teoria neoclassica la disoccupazione frizionale, tecnologica/strutturale e politica? (domanda del seminario)**
+La frizionale è uno squilibrio momentaneo nel passaggio da un impiego all'altro, per licenziamento o scelta di cambiare: si risponde facilitando assunzioni e licenziamenti e aiutando la ricerca di lavoro. La tecnologica/strutturale (slide illeggibile, vedi lezione 08) nasce quando le competenze non combaciano più con quelle richieste. La politica è causata da Stato e sindacati: salari minimi e sindacati forti impediscono ai salari di scendere, i sussidi alzano il salario al quale si accetta un lavoro. La ricetta neoclassica è evitare interventi che disturbano il salario di equilibrio.
 
 **Cosa intende Marx con "esercito industriale di riserva"? (domanda del seminario)**
 È la popolazione lavorativa eccedente rispetto ai bisogni immediati del capitale: disoccupati, precari, sottoccupati. Non è un incidente ma una condizione funzionale del capitalismo: mette in concorrenza i lavoratori, frena i salari, fornisce manodopera flessibile e indebolisce la solidarietà.

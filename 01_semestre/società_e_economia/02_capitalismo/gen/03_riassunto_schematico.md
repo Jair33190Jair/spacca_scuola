@@ -82,7 +82,8 @@ Società e economia · Sessione 02
 | <span class="c-dato">Polanyi</span> | *La grande trasformazione* | 1944 |
 | Chang | *Kicking Away the Ladder* | — |
 | Kenny | *Getting Better* | — |
-| Harari | *Sapiens*, cap. 16 | — |
+| Harari | *Sapiens*, cap. 16 "Il credo capitalista" | 2017 (ed. Bompiani) |
+| Weber | *L'etica protestante e lo spirito del capitalismo* | — |
 | Egoli / Johannesburg | Fondazione | 1886 |
 | VOC | Fondazione | 1602 |
 | Bolla Mississippi | Picco | 1719 |

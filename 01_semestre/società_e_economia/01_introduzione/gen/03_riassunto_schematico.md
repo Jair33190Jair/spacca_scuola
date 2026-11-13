@@ -12,6 +12,7 @@ Società e economia · Sessione 01
 
 ## Modulo
 
+- **Responsabile** → Nicolas Pons-Vignon · **seminario** → Angelica Lepori
 - **Filone** → Approcci alla società complessa
 - **Temi** → precarietà · disuguaglianze · ruolo dello Stato · approccio femminista
 - **Struttura** → Fondamenti (1-5) → Capitalismo contemporaneo (6-12) → Alternative (13-14)

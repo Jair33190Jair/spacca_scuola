@@ -75,7 +75,9 @@ Società e economia · Sessione 09
 | Stato | Minimo | Attivo | Strumento di classe |
 
 - **Forme neoclassiche** → frizionale · tecnologica/strutturale <span class="c-warn">(p. 8 illeggibile)</span> · politica
+- **Keynes** → domanda aggregata bassa → disoccupazione involontaria; salari giù = spirale recessiva
 - **Esercito industriale di riserva** → eccedenza che frena i salari
+  - sovrappopolazione stagnante · fluttuante · latente
 - **ILO** → 15-74 anni, senza impiego, in cerca attiva, disponibili
 - **SECO** → iscritti a un URC a fine mese
 - **Punti ciechi** → scoraggiati, informale, qualità, lavoro di cura

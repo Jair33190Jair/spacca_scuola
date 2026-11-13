@@ -36,7 +36,8 @@ Società e economia · Sessione 10
 - **Capitalismo cannibale** → <span class="c-tesi">distrugge ciò di cui vive</span>
 - **Lotta per i limiti** → conflitti sui confini tra le sfere
 - **Oggettiva / soggettiva** → tendenza del sistema / interpretazione e azione
-- **Egemonia** → narrazione dominante in crisi
+- **Crisi di legittimità** → frattura dell'egemonia, narrazioni in competizione
+- **Populismi** → progressista (Sanders) / reazionario (Trump)
 - **Neoliberismo progressista** → emancipazione apparente + finanza
 
 | Regime | Periodo | Tratto |

@@ -14,7 +14,7 @@ Società e economia · Sessione 02 · 22 settembre 2025
 
 ## 1. Capitalismo o economia di mercato? Già la parola è una scelta
 
-La maggior parte degli economisti è **neoclassica** (la dominante, la vedrai meglio la settimana prossima) e non parla quasi mai di capitalismo: parla di <span class="c-def">economia di mercato</span>. La differenza non è di stile: "capitalismo" è un concetto legato all'analisi marxista.
+La maggior parte degli economisti è **neoclassica** (la dominante, la vedrai meglio la settimana prossima) e non parla quasi mai di capitalismo: parla di <span class="c-def">economia di mercato</span>. La differenza non è di stile: "capitalismo" è un concetto legato all'analisi marxista. Il docente ricorda che ogni definizione dipende da chi la dà: sul capitalismo c'è anche <span class="c-dato">Max Weber</span>, *L'etica protestante e lo spirito del capitalismo*.
 
 Per i neoclassici il mercato è uno stato quasi naturale, anche se va promosso:
 
@@ -27,7 +27,7 @@ Il docente smonta l'idea con tre esempi.
 
 <span class="c-es">Gran Bretagna e India.</span> Tra il 1600 e il 1850 l'economia britannica si è sviluppata con aiuti di Stato ed esercito. A fine Settecento il paese industrialmente più sviluppato era l'India, con tessuti di altissima qualità. I britannici ne hanno distrutto l'industria per far crescere Manchester e ridurre l'India a produttrice di materie prime. <span class="c-dato">Ha-Joon Chang</span> lo chiama *Kicking Away the Ladder*: abbiamo usato questa scala per salire, ora la togliamo a voi.
 
-<span class="c-es">La tassa sui super-ricchi in Francia.</span> Davanti al forte debito pubblico, l'economista Zucman propone di tassare redditi e capitale dei più ricchi. Il proprietario del gruppo LVMH reagisce con un attacco mediatico durissimo: la sua ricchezza sarebbe meritata. Ecco l'ideologia del merito in azione.
+<span class="c-es">La tassa sui super-ricchi in Francia.</span> Davanti al forte debito pubblico, l'economista Zucman [?: nome storpiato nella trascrizione], specialista di evasione fiscale, propone di tassare redditi e capitale dei più ricchi. Il proprietario del gruppo LVMH reagisce con un attacco mediatico durissimo: la sua ricchezza sarebbe meritata. Ecco l'ideologia del merito in azione.
 
 ## 2. La definizione di Marx: cinque ingredienti
 
@@ -66,9 +66,9 @@ Pensala da giardiniere: il contadino è una pianta in piena terra. Il capitalism
 
 ### Concorrenza e conflitto
 
-"Accumulare, accumulare! Questo è Mosè e i profeti!" La concorrenza **costringe** i capitalisti ad accumulare: chi resta indietro viene eliminato. <span class="c-impl">I marxisti vedono una compulsione, i neoclassici solo un incentivo.</span> <span class="c-es">Oggi si vede nella corsa all'intelligenza artificiale; nel Novecento con le "Sette Sorelle" del petrolio.</span>
+"Accumulare, accumulare! Questo è Mosè e i profeti!" La concorrenza **costringe** i capitalisti ad accumulare: chi resta indietro viene eliminato. <span class="c-impl">I marxisti vedono una compulsione, i neoclassici solo un incentivo.</span> <span class="c-es">Oggi si vede nella corsa all'intelligenza artificiale; nel Novecento con le "Sette Sorelle" del petrolio.</span> Questa concorrenza la riconoscono tutte le scuole di pensiero.
 
-Marx aggiunge il conflitto che i neoclassici non vedono: **capitale contro lavoro**. Chi lavora cerca di preservare la salute; il datore cerca l'intensità massima per aumentare la <span class="c-def">produttività</span> (produzione divisa per numero di lavoratori). <span class="c-es">Il docente confronta la schiavitù domestica in Africa orientale, che non puntava a estrarre il massimo lavoro, con le piantagioni di cotone del film di Tarantino.</span>
+Marx, nota il docente, non ragiona in termini di giusto o ingiusto: vuole capire perché le cose sono come sono. E aggiunge il conflitto che i neoclassici non vedono: **capitale contro lavoro**. Chi lavora cerca di preservare la salute, il datore l'intensità massima per aumentare la <span class="c-def">produttività</span> (produzione divisa per numero di lavoratori). <span class="c-es">Il docente confronta la schiavitù domestica in Africa orientale, che non puntava a estrarre il massimo lavoro, con le piantagioni di cotone del film di Tarantino.</span>
 
 <span class="c-impl">Questo metro oggi viene applicato anche al lavoro di cura e al lavoro sociale: ci tornerete nel modulo.</span>
 
@@ -106,7 +106,7 @@ Harari riassume l'economia moderna in una parola: **crescita**. Per gran parte d
 
 <span class="c-es">La pasticceria di El Dorado.</span> Un costruttore deposita 1 milione nella banca. La banca lo presta alla cuoca Jane Sweet, che paga il costruttore, che lo rideposita. Sul conto ora ci sono 2 milioni, in cassa sempre 1. Le banche possono prestare 10 dollari per ogni dollaro posseduto: il <span class="c-dato">90%</span> del denaro nei conti non ha copertura monetaria.
 
-"Sembra uno schema Ponzi", ammette Harari, ma il garante è la <span class="c-tesi">fiducia nel futuro</span>. Il <span class="c-def">credito</span> è la differenza tra la torta di oggi e quella di domani: permette di costruire il presente a spese del futuro. Se nessuno crede che la torta cresca, nessuno presta e l'economia resta bloccata.
+"Sembra un gigantesco schema Ponzi, non è vero?", chiede Harari, ma il garante è la <span class="c-tesi">fiducia nel futuro</span>. Il <span class="c-def">credito</span> è la differenza tra la torta di oggi e quella di domani: permette di costruire il presente a spese del futuro. Prima dell'età moderna gli affari erano un **gioco a somma zero** (la torta è fissa: se io mi arricchisco, tu ti impoverisci): nessuno prestava e l'economia restava bloccata.
 
 **Il cerchio virtuoso:** idea di progresso → fiducia → credito → sviluppo → più fiducia. Sembra una talea: oggi hai solo un rametto, ma investi perché sai cosa diventerà.
 
@@ -131,7 +131,7 @@ Harari lo mostra coi casi storici:
 - **Colombo come start-up.** Dopo molti "no", Isabella investe. Da lì il cerchio credito → scoperte → colonie → profitti → fiducia.
 - **Guerra e debiti.** La Gran Bretagna entra in guerra con la Cina nel <span class="c-dato">1840</span> in nome del libero mercato, per difendere il commercio dell'oppio: <span class="c-es">HSBC, ricorda il docente, nasce da questi traffici.</span> Nel <span class="c-dato">1881</span> i nazionalisti egiziani abrogano i debiti esteri; l'anno dopo arriva la flotta britannica. In Grecia i finanzieri londinesi comprano la causa con le obbligazioni: <span class="c-es">Navarino, 1827</span>, e il paese nasce ipotecato.
 
-Oggi questo vale il <span class="c-def">rating di credito</span>, la probabilità che un paese ripaghi: pace e giustizia contano quanto il petrolio. E il mercato non si regge da solo: la risorsa chiave è la fiducia, e solo la politica la protegge da truffe e violenza. Credere in un mercato libero da ogni condizionamento, dice Harari, è ingenuo come credere a Babbo Natale.
+Oggi questo vale il <span class="c-def">rating di credito</span>, la probabilità che un paese ripaghi: pace e giustizia contano quanto il petrolio. E il mercato non si regge da solo: la risorsa chiave è la fiducia, e solo la politica la protegge da truffe e violenza. Credere in un mercato libero da ogni condizionamento, dice Harari, è ingenuo come credere a Babbo Natale [?: passaggio illeggibile nella scansione, non verificabile].
 
 ### Il prezzo dell'ideologia
 
@@ -147,11 +147,11 @@ Il suo consiglio, vale per ogni votazione: <span class="c-tesi">"il diavolo è n
 
 ## 6. Progressista e distruttivo: Polanyi
 
-Il docente tiene molto a questo punto: il <span class="c-def">carattere progressista</span> del capitalismo, per Marx, non vuol dire "positivo". Vuol dire che **crea le condizioni per essere superato**: l'azione collettiva dei lavoratori ha più potenziale di quella dei contadini. Inoltre stimola la produzione più di ogni altro sistema, e la borghesia è stata rivoluzionaria (la Rivoluzione francese è borghese).
+Il docente tiene molto a questo punto: il <span class="c-def">carattere progressista</span> del capitalismo, per Marx, non vuol dire "positivo". Vuol dire che **crea le condizioni per essere superato**: l'azione collettiva dei lavoratori ha più potenziale di quella dei contadini. Inoltre stimola la produzione più di ogni altro sistema, e la borghesia è stata rivoluzionaria: ha aperto opportunità prima riservate a nobili e Chiesa (la Rivoluzione francese è borghese).
 
 Ricordiamo da dove veniamo: nel Ticino del 1820 <span class="c-es">bambini spazzacamini mandati a Milano e Zurigo</span> erano una fonte di reddito per tante famiglie. <span class="c-dato">Charles Kenny (*Getting Better*)</span> documenta il calo della mortalità infantile e l'aumento della speranza di vita. Il PIL pro capite resta piatto per secoli, poi sale così tanto che serve una scala logaritmica.
 
-Dietro non c'è una tecnologia "come la pioggia": <span class="c-es">la ferrovia nasce in Inghilterra (1815-20) per trasportare carbone</span>. Il progresso segue dove si può accumulare. E un antropologo peruviano, visti i tunnel svizzeri, chiede: "Ma perché bisogna andare più veloci?" Da dentro il sistema non vediamo il sistema.
+Dietro non c'è una tecnologia "come la pioggia": <span class="c-es">la ferrovia nasce in Inghilterra (1815-20) per trasportare carbone</span>. Il progresso segue dove si può accumulare. Un antropologo peruviano, ospite di una collega, vede i tunnel svizzeri e ne mette in dubbio il senso: perché bisogna andare più veloci? [?: nella trascrizione non è chiaro chi dica cosa] Da dentro il sistema non vediamo il sistema.
 
 Ma il costo è enorme: il docente cita una stima di 50 milioni di morti per il genocidio dei nativi americani [?: numero poco chiaro nella trascrizione].
 
@@ -214,4 +214,5 @@ Progressista non vuol dire buono: stimola la produzione e crea le condizioni per
 - Lezione precedente: i due approcci alla povertà e l'approccio residuale, che riemerge nell'idea di ricchezza meritata.
 - Prossimi passi: economia neoclassica (lezione 03), mercati del lavoro (lezione 08), produttività nella cura (lezione 09).
 - Seminario: lavoro a gruppi su credito e fiducia, crescita economica, capitalismo e politica (presentazioni 29.09.25).
+- L'intervista a Nancy Fraser presente tra i materiali è trattata nella lezione 10.
 - Domanda aperta dal seminario: il problema è l'essere umano o il sistema? E il *win-win* di Smith regge davvero?

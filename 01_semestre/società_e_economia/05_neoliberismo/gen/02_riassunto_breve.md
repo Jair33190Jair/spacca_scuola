@@ -26,6 +26,7 @@ Società e economia · Sessione 05
 - Tre gruppi: intellettuali, grandi capitalisti, politici conservatori. Veicolo: **think tank**.
 - **Anni '70**: stagflazione, keynesismo in crisi, alternativa già pronta.
 - <span class="c-dato">Cile: golpe 1973, riforme dal 1975</span>; <span class="c-dato">Thatcher 1979, Reagan 1981</span>; accelerazione anni '90.
+- Slogan: «Io sono del governo e sono qui per aiutarla» come le parole più terrificanti (Reagan); «There is no alternative» (Thatcher).
 - Riforme scelte (USA, Sudafrica) o imposte (aggiustamenti strutturali). Compatibile con sistemi autoritari.
 - Tre fasi nelle slide: shock therapy (Klein), rispettabilità, autoritarismo.
 - Svizzera: MPS, Libri bianchi 1991 e 1995, Avenir Suisse 1999.
@@ -37,7 +38,7 @@ Società e economia · Sessione 05
 - Meno Stato (**deregolamentazione**, **privatizzazione**) → ma più burocrazia e controllo.
 - **Individuo imprenditore di sé**, responsabilità individuale al posto della solidarietà ("non esiste la società").
 - Le borse, simbolo del libero mercato, sono fortemente regolate.
-- Per Monbiot: libertà "per i pesci grossi"; meritocrazia che giustifica la disuguaglianza.
+- Per Monbiot: cittadini come consumatori; disuguaglianza "virtuosa" (**trickle down**); libertà "per i pesci grossi"; meritocrazia che giustifica la disuguaglianza.
 
 ## Sindacati (F-D-L)
 

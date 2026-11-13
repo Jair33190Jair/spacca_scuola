@@ -29,11 +29,11 @@ Perché partire dai neoclassici? Perché, sottolinea il docente, sono il <span c
 
 <span class="c-es">Un suo aneddoto.</span> Dopo una ricerca sulla vulnerabilità degli indipendenti emersa col COVID (molti sono piccoli imprenditori poco più che lavoratori), il suo gruppo ha criticato una posizione del Consiglio federale. Prima risposta ricevuta: il <span class="c-def">**rischio morale**</span>, cioè il rischio che la gente abusi degli aiuti.
 
-Il docente è rimasto perplesso, perché il problema documentato è l'opposto: il <span class="c-def">**non ricorso**</span>, cioè persone che hanno diritto a un aiuto e non lo chiedono, circa il 30% [?]. Pesa lo stigma ("chi chiede succhia il sangue alla società"). Un indipendente, poi, per l'assistenza deve liquidare ciò che possiede: addio ripartenza.
+Il docente è perplesso: il problema documentato è l'opposto, il <span class="c-def">**non ricorso**</span>, cioè persone che hanno diritto a un aiuto e non lo chiedono, circa il 30% [?]. Pesa lo stigma: in Svizzera, spiega, chi chiede aiuto viene visto quasi come un parassita che succhia il sangue alla società. Un indipendente, poi, per l'assistenza deve liquidare ciò che possiede: addio ripartenza.
 
 ## La lente neoclassica: il lavoro come merce
 
-Ricordi la lezione 03? La scuola neoclassica guarda all'individuo come <span class="c-def">**homo oeconomicus**</span>: un soggetto solo economico, staccato dalla sua posizione sociale, che massimizza i propri bisogni in ogni epoca. Ragiona per deduzione e isola due variabili alla volta (<span class="c-def">**ceteris paribus**</span>: "a parità di tutto il resto"). Per questo parla di "economia pura" e non più di "economia politica".
+Ricordi la lezione 03? La scuola neoclassica guarda all'individuo come <span class="c-def">**homo oeconomicus**</span>: un soggetto solo economico, staccato dalla sua posizione sociale, che cerca la massima soddisfazione dei propri bisogni, sempre allo stesso modo in ogni epoca. Ragiona per deduzione e isola due variabili alla volta (<span class="c-def">**ceteris paribus**</span>: "a parità di tutto il resto"). Per questo parla di "economia pura" e non più di "economia politica".
 
 <span class="c-warn">Attenzione: nel parlato "classico" e "neoclassico" si confondono. Qui si parla dei neoclassici; Say è un classico.</span>
 
@@ -43,7 +43,7 @@ Il <span class="c-dato">salario</span> ha un'etimologia gustosa: viene dal sale,
 
 <span class="c-warn">Trappola classica: la domanda di lavoro viene dai datori, l'offerta dai lavoratori.</span>
 
-- <span class="c-def">**Offerta di lavoro**</span>: ognuno confronta l'utilità del salario con quella del tempo libero. Ragionamento **marginale**, ossia "quanto mi rende un'ora in più?". Si lavora finché la <span class="c-def">disutilità</span> (la fatica) di un'ora in più è pareggiata da ciò che si compra con quel guadagno. Sopra un certo punto, dice il docente, "preferisco andare a giardinare": sei proprio tu il suo esempio. L'offerta **cresce col salario**.
+- <span class="c-def">**Offerta di lavoro**</span>: ognuno confronta l'utilità del salario con quella del tempo libero. Ragionamento **marginale**, ossia "quanto mi rende un'ora in più?". Si lavora finché la <span class="c-def">disutilità</span> (la fatica) di un'ora in più è pareggiata da ciò che si compra con quel guadagno. Oltre un certo punto, per usare l'esempio del docente, preferisci andare a giardinare: sembra fatto apposta per te. L'offerta **cresce col salario**.
 - <span class="c-def">**Domanda di lavoro**</span>: il datore fa un <span class="c-def">trade-off</span> (scelta tra alternative) tra costo del lavoro e costo di altri fattori di produzione, come le macchine, per produrre al minor costo. Oggi l'<span class="c-es">intelligenza artificiale</span> che sostituisce lavoro è l'esempio lampante. La domanda **cala col salario**.
 
 Conseguenza logica per le cure: <span class="c-impl">manca personale? Si alzano gli stipendi.</span> Chi lavora a tempo parziale lavorerà di più, altri entreranno nel settore. Tieni a mente questa risposta: tornerà.
@@ -75,7 +75,7 @@ Perché insistere sulla disoccupazione "scelta"? <span class="c-impl">Se è una 
 | **Uguaglianza** dei fattori | Lavoro e capitale pagati secondo il contributo marginale | Niente sfruttamento: "se guadagno poco è colpa mia" |
 | **Imprenditore** efficace | Decide sempre bene, riduce i costi | Sindacati d'intralcio; imprenditore meglio del manager |
 
-Sull'ultimo pilastro il docente porta la sua tesi di dottorato, e qui ti sentirai a casa. <span class="c-es">Foreste sudafricane, anni '90-2000</span>: grandi imprese integrate (vivai, piantagioni, fabbriche) esternalizzano silvicoltura e taglio, restando proprietarie delle piantagioni. Prima un manager poteva dire "annata secca, mi servono più persone". Dopo, l'impresa stima il costo di 50 ettari e i piccoli subappaltatori si fanno concorrenza al ribasso.
+Sull'ultimo pilastro il docente porta la sua tesi di dottorato, e qui ti sentirai a casa. <span class="c-es">Foreste sudafricane, anni '90-2000</span>: grandi imprese integrate (vivai, piantagioni, fabbriche) esternalizzano silvicoltura e taglio, restando proprietarie delle piantagioni. Prima un manager poteva segnalare che l'annata era secca e servivano più persone. Dopo, l'impresa stima il costo di 50 ettari e i piccoli subappaltatori si fanno concorrenza al ribasso.
 
 Risultato: <span class="c-tesi">redditi schiacciati</span>. Il lavoro è manuale, quindi l'unico modo per stare nel prezzo è spremere chi taglia. Se il manager sfora non succede nulla; se il piccolo imprenditore sfora, fallisce. Si <span class="c-def">separa la responsabilità giuridica del lavoro da quella economica</span>. Niente di nuovo: è la relazione triangolare dello <span class="c-def">**sweating system**</span> dell'Inghilterra ottocentesca.
 
@@ -106,26 +106,26 @@ Partiamo dal diritto. Il <span class="c-def">**diritto commerciale**</span> pres
 
 Quindi il "mercato tra uguali" è un'<span class="c-tesi">illusione che nasconde i conflitti e il ruolo del lavoro nella creazione del valore</span>.
 
-**Offerta.** Non scegli tra piacere e fatica: lavori perché devi sopravvivere. È la <span class="c-def">**riproduzione**</span>: mantenere te e chi dipende da te. Con le lotte operaie un salario arriva a coprire più persone (**riproduzione allargata**). Nei romanzi di Dickens vedi l'inizio: paga legata al prezzo del cibo. E l'alcolismo era incoraggiato dai padroni, perché chi beve non si organizza. Oggi il bisogno dipende da istruzione, alloggio, trasporti e, in Svizzera, dalla <span class="c-es">cassa malati</span>: più sale, più sei costretto a guadagnare.
+**Offerta.** Non scegli tra piacere e fatica: lavori perché devi sopravvivere. È la <span class="c-def">**riproduzione**</span>: mantenere te e chi dipende da te. Con le lotte operaie un salario arriva a coprire più persone (**riproduzione allargata**). Nei romanzi di Dickens [?] vedi l'inizio: paga legata al prezzo del cibo. E l'alcolismo era incoraggiato dai padroni, perché chi beve non si organizza. Oggi il bisogno dipende da istruzione, alloggio, trasporti e, in Svizzera, dalla <span class="c-es">cassa malati</span>: più sale, più sei costretto a guadagnare.
 
-**Domanda.** Il datore non compra "lavoro" ma <span class="c-def">**forza lavoro**</span>, che poi deve organizzare e controllare. Da qui il <span class="c-tesi">ruolo strategico della disoccupazione</span>: frena i salari e disciplina. "Non sei contenta? Guarda la fila fuori."
+**Domanda.** Il datore non compra "lavoro" ma <span class="c-def">**forza lavoro**</span>, che poi deve organizzare e controllare. Da qui il <span class="c-tesi">ruolo strategico della disoccupazione</span>: frena i salari e disciplina. Il messaggio implicito è: se non sei contento, fuori c'è la fila.
 
 La lotta riguarda la distribuzione del <span class="c-def">**plusvalore**</span> (il valore prodotto oltre il costo della forza lavoro), ma anche il **controllo del processo produttivo**: il "laboratorio segreto della produzione". La filosofa <span class="c-dato">Elizabeth Anderson</span>, liberale e non marxista, chiama il posto di lavoro un <span class="c-def">**governo privato autoritario**</span>: accettiamo otto-dieci ore al giorno di condizioni che in politica chiameremmo dittatura.
 
 ## Chang: il lavoro preso sul serio
 
-Chang (<span class="c-dato">*Economia. Istruzioni per l'uso*, cap. 10</span>) nota una stranezza: passiamo al lavoro circa metà delle ore di veglia, eppure l'economia ne parla solo quando manca. Ma <span class="c-tesi">il lavoro ci forgia</span>: condiziona salute, mente e identità.
+Chang (<span class="c-dato">*Economia. Istruzioni per l'uso*, cap. 10</span>) nota una stranezza: passiamo al lavoro circa metà delle ore di veglia, eppure l'economia ne parla solo quando manca. Per i neoclassici sopportiamo la <span class="c-def">disutilità</span> del lavoro solo per il reddito. Ma <span class="c-tesi">il lavoro ci forgia</span>: condiziona salute, mente e identità. Adam Smith temeva che una divisione del lavoro eccessiva incrinasse le capacità mentali (pensa a Chaplin in *Tempi moderni*); e dopo l'abolizione della schiavitù circa un milione e mezzo di indiani, cinesi e giapponesi sono emigrati come **lavoratori vincolati**, con contratti di 3-10 anni senza libertà di cambiare.
 
 La "libera scelta" vacilla. <span class="c-es">Lochner contro New York (1905)</span>: la Corte Suprema USA dichiara incostituzionale il limite di 10 ore nei panifici, perché priverebbe i lavoratori della libertà di lavorare quanto vogliono. Ma, chiede Chang, è libera una scelta quando l'alternativa è morire di fame?
 
 Alcuni dati:
 
 - Lavoro forzato: <span class="c-dato">21 milioni</span> di persone (ILO, 2012). Lavoro minorile: <span class="c-dato">123 milioni</span> di bambini tra 5 e 14 anni. La povertà non basta a spiegarlo: la Corea del Sud degli anni '60 lo aveva quasi eliminato sotto i 12 anni con la scuola primaria obbligatoria.
-- Ore annue (OCSE, 2011): Messico <span class="c-dato">2250</span>, Corea 2090, Grecia 2039, contro Germania 1406 e Paesi Bassi 1382. <span class="c-impl">Lo stereotipo del popolo "pigro" è falso: la povertà viene soprattutto dalla bassa produttività, cioè capitali, tecnologie, infrastrutture e istituzioni.</span>
+- Ore annue (OCSE, 2011): Messico <span class="c-dato">2250</span>, Corea 2090, Grecia 2039, contro Germania 1406 e Paesi Bassi 1382. <span class="c-impl">Lo stereotipo del popolo "pigro" è falso: la povertà viene soprattutto dalla bassa produttività (capitali, tecnologie, infrastrutture, istituzioni).</span>
 
 I **costi della disoccupazione** sono economici (sussidi europei del 60-75% del salario per massimo due anni, USA 30-40%, quasi nulla nei paesi in via di sviluppo), umani (dignità, depressione, suicidio) e sociali (macchine ferme, zone in declino come la Rust Belt, competenze che invecchiano).
 
-Eppure ci siamo abituati. Nell'<span class="c-dato">Età dell'oro</span> Europa occidentale e Giappone stavano all'1-2%; a Ginevra, nei primi anni '70, meno di dieci disoccupati su circa 200.000 abitanti. <span class="c-tesi">La piena occupazione si può raggiungere: la disoccupazione non è inevitabile.</span>
+Eppure ci siamo abituati. Nell'<span class="c-dato">Età dell'oro</span> Europa occidentale e Giappone stavano all'1-2%; a Ginevra, nei primi anni '70, meno di dieci disoccupati su circa 200.000 abitanti. <span class="c-tesi">La piena occupazione si può raggiungere: la disoccupazione non è inevitabile.</span> Chang chiude così: l'economia ci tratta da consumatori, non da lavoratori, e oggi un lieve aumento dell'inflazione spaventa più di una disoccupazione elevata.
 
 ## I cinque tipi di disoccupazione
 
@@ -175,7 +175,7 @@ Il mercato **non è uguale per tutti**: genere e origine contano. Certi lavori s
 
 Ultimo buco neoclassico: il <span class="c-tesi">significato del lavoro</span>. Nella ricerca del docente con il personale delle cure, oltre allo stipendio basso il principale motivo di insoddisfazione è che <span class="c-impl">sanno come si cura bene, ma l'organizzazione spinge a contenere i costi più che a dare qualità</span>.
 
-<span class="c-dato">David Graeber</span> raccoglie invece migliaia di testimonianze sui *bullshit jobs*: persone ben pagate che sentono di non portare nulla alla società, come chi rende splendida l'immagine di un'impresa che sfrutta. Il saluto del docente vale anche per te: il lavoro sociale non sarà mai un *bullshit job*.
+L'antropologo <span class="c-dato">David Graeber</span> [?] raccoglie invece migliaia di testimonianze sui *bullshit jobs*: persone ben pagate che sentono di non portare nulla alla società, come chi rende splendida l'immagine di un'impresa che sfrutta. Il saluto del docente vale anche per te: il lavoro sociale non sarà mai un *bullshit job*.
 
 ---
 

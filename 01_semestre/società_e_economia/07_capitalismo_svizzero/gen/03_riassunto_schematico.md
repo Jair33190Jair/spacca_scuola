@@ -77,6 +77,9 @@ Società e economia · Sessione 07
 
 | Chi | Cosa | Quando |
 |-----|------|--------|
+| Nova Lectio | Video di partenza del seminario | 2020 |
+| Harari (citato dal gruppo 1) | Capitalismo = fiducia nel futuro | — |
+| Repubblica elvetica | Centralizzazione napoleonica | 1798-1803 |
 | Congresso di Vienna | Neutralità riconosciuta | 1815 |
 | Thatcher, Reagan | Svolta neoliberista | Fine anni '70, 1981 |
 | Studio ticinese | 14-15% poveri | 1985 |

@@ -57,6 +57,7 @@ Società e economia · Sessione 08
 - Stereotipi sui "pigri" falsi: le ore lavorate sono spesso più alte nei paesi meno ricchi.
 - Costi della disoccupazione: reddito, dignità, salute mentale, competenze, declino sociale.
 - Età dell'oro: 1-2% in Europa occidentale e Giappone → la piena occupazione è possibile.
+- L'economia ci tratta da consumatori, non da lavoratori: l'inflazione spaventa più della disoccupazione.
 
 | Tipo | Causa | Risposta |
 |---|---|---|
@@ -78,7 +79,7 @@ Società e economia · Sessione 08
 - **Ispettorato del lavoro** (ILO n. 81, 1947) sotto pressione. Svizzera: controlli regolari in edilizia, rari nella ristorazione → <span class="c-impl">una convenzione vale la forza di chi la firma.</span>
 - Approccio **residuale** (conta ciò che porti al mercato) vs **relazionale** (più peso collettivo).
 - **Discriminazioni** di genere e origine influenzano i salari (pulizie).
-- **Senso del lavoro**, assente nei neoclassici: cure (qualità contro costi), *bullshit jobs* (Graeber).
+- **Senso del lavoro**, assente nei neoclassici: cure (qualità contro costi), *bullshit jobs* (Graeber [?]).
 
 ---
 

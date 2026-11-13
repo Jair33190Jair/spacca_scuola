@@ -14,6 +14,8 @@ Società e economia · Sessione 12 · 1 dicembre 2025
 
 ## Il punto di partenza
 
+La lezione è divisa in due: la prima parte, più teorica, è della docente **Anja Tamò-Gafner** (economia plurale ed ESS); la seconda del docente **Gregorio Avilés** (impresa sociale d'inserimento lavorativo).
+
 La docente riparte dalla visione del libero mercato: lo Stato interviene il meno possibile, domanda e offerta si equilibrano e, se ognuno cura il proprio interesse, la collettività ne beneficia senza volerlo. Nella storia questo modello ha creato ricchezza, ma anche problemi sociali e ambientali che lo Stato deve poi riparare.
 
 Da qui le domande della lezione: si può crescere all'infinito? Deve per forza funzionare così? Oltre a mercato e Stato ci sono altri attori? La risposta è uno <span class="c-tesi">sguardo plurale sull'economia, complementare e a volte alternativo</span>.
@@ -127,6 +129,8 @@ Anche i bisogni cambiano: in America Latina si cerca un'uscita dall'assistenzial
 - **Economia informale.** L'ESS facilita l'accesso a finanziamenti, tecnologia e commercializzazione, migliora il potere negoziale dei produttori e dà voce a chi è nell'informalità.
 - **Donne.** Spesso molto presenti nell'ESS, trovano flessibilità per conciliare lavoro retribuito e cura non retribuita, oltre a spazi di voce e advocacy.
 
+Le slide del seminario aggiungono una quarta sfida: ridurre le **disuguaglianze multidimensionali** (reddito, salute, istruzione).
+
 La visione finale è un <span class="c-tesi">nuovo paradigma di produzione e consumo centrato su persone e pianeta</span>, in linea con l'Agenda 2030. Gli autori citano la prima ministra scozzese Sturgeon (<span class="c-dato">2018</span>): l'obiettivo della politica economica dev'essere la salute e la felicità dei cittadini, non il PIL.
 
 ## L'ESS in Svizzera e i suoi limiti
@@ -158,15 +162,15 @@ Si trova al **crocevia** tra Stato (redistribuzione), mercato e comunità (recip
 | Tipo | Risorse e obiettivo |
 |------|---------------------|
 | Non profit classica | Risorse pubbliche e/o reciprocitarie, commerciali nulle o limitate |
-| **Impresa sociale** | Più della metà delle spese, o tutte, coperte da ricavi commerciali |
-| Impresa socialmente responsabile | Scopo di lucro, ma valore per più portatori di interesse (<span class="c-def">stakeholder value</span>) |
-| Impresa a scopo di lucro | Massimizzazione dei profitti per gli azionisti (<span class="c-def">shareholder value</span>) |
+| **Impresa sociale** | Più della metà delle spese coperta da risorse commerciali; utili reinvestiti |
+| Impresa socialmente responsabile | Spese coperte dalle vendite; scopo di lucro, ma valore per più portatori di interesse (<span class="c-def">stakeholder value</span>) |
+| Impresa a scopo di lucro | Spese coperte dalle vendite; massimizzazione dei profitti per gli azionisti (<span class="c-def">shareholder value</span>) |
 
 ### Da dove nasce
 
 | Origine | Movimento | Dove |
 |---------|-----------|------|
-| **A** | Da cooperative o imprese capitaliste verso più interesse generale | Italia: dopo la legge Basaglia e la chiusura dei manicomi, alcune cooperative di lavoratori includono persone con malattie psichiatriche |
+| **A** | Da cooperative o imprese capitaliste verso più interesse generale | Italia, anni '70-'80: dopo la legge Basaglia e la chiusura dei manicomi, alcune cooperative di lavoratori includono persone con malattie psichiatriche |
 | **B** | Da associazioni e fondazioni verso più mercato | Svizzera: si parla di **settore non profit** |
 
 In cooperativa ogni socio ha lo stesso peso, indipendentemente dalle quote, a differenza della società anonima. <span class="c-warn">Le cooperative sono spesso escluse dal "settore non profit" svizzero, perché possono distribuire una parte limitata degli utili ai soci.</span>
@@ -187,9 +191,9 @@ Queste imprese (**WISE**, Work Integration Social Enterprises) nascono contro l'
 2. L'attività economica genera una quota significativa delle risorse, generalmente la maggioranza.
 3. Una quota significativa dei lavoratori svantaggiati è assunta e retribuita in forma <span class="c-def">non simbolica</span>.
 
-<span class="c-tesi">Secondo il docente, applicando con rigore il terzo criterio, molte imprese sociali svizzere ne resterebbero fuori.</span> Spesso i lavoratori vivono di prestazioni sociali e ricevono pochi franchi l'ora: ricorda circa 4-5 franchi in una struttura dove ha lavorato [?].
+<span class="c-tesi">Secondo il docente, applicando con rigore il terzo criterio, molte imprese sociali svizzere ne resterebbero fuori.</span> Spesso i lavoratori vivono di prestazioni sociali (assistenza, disoccupazione, rendita d'invalidità, prestazioni complementari) e ricevono pochi franchi l'ora: in aula si cita l'esempio di circa 4-5 franchi l'ora in una struttura della Fondazione Diamante [?: dalla trascrizione non è chiaro chi parli].
 
-La giustificazione è che hanno già una rendita e che un salario più alto potrebbe far perdere il diritto alle prestazioni. Ma, osserva il docente, mantenersi col proprio lavoro è psicologicamente e simbolicamente diverso. Dall'aula emerge che il salario è un tema frequente tra chi lavora in queste strutture. Il docente aggiunge che i laboratori sono comunque un bene, visto quanto è ancora poco inclusivo il mercato ordinario.
+La giustificazione è che hanno già una rendita e che un salario più alto potrebbe far perdere il diritto alle prestazioni. Ma, osserva il docente, mantenersi col proprio lavoro è psicologicamente e simbolicamente diverso. Dall'aula emerge che il salario è un tema frequente tra chi lavora in queste strutture. Nella discussione si riconosce anche che i laboratori sono comunque un bene, visto quanto è ancora poco inclusivo il mercato ordinario.
 
 ### Il lavoro "vero"
 
@@ -206,7 +210,7 @@ Rispetto alle istituzioni sociali, l'impresa sociale offre beni e servizi utili 
 | Maggiore apertura e integrazione nel territorio |
 | Maggiore permeabilità verso il mercato ordinario |
 
-<span class="c-es">Esempi citati: in Ticino la Fondazione Diamante; Sostare a Bellinzona, partecipata dal SOS Ticino, che gestisce il ristorante Casa del Popolo con progetti per persone migranti e in assistenza; un hotel-ristorante a Lugano [nome non chiaro]. Il prossimo sarà il ristorante «Da Noi» di Como, cooperativa sociale che punta a salari di mercato indipendentemente dalla capacità produttiva.</span>
+<span class="c-es">Esempi citati: in Ticino la Fondazione Diamante; Sostare a Bellinzona, partecipata dal SOS Ticino, che gestisce il ristorante Casa del Popolo con progetti per persone migranti e in assistenza; un hotel-ristorante a Lugano [nome non chiaro]. Il prossimo incontro (15.12) sarà sul ristorante «Da Noi» di Como, cooperativa sociale che punta a salari di mercato indipendentemente dalla capacità produttiva, presentato dal socio fondatore e presidente Guido Grilli [?].</span>
 
 ### I conti di un'impresa a "prodotti multipli"
 
@@ -219,12 +223,12 @@ Rispetto alle istituzioni sociali, l'impresa sociale offre beni e servizi utili 
 
 | Testo | Apporto |
 |-------|---------|
-| **Harari** | Fede dogmatica nella crescita, resa possibile dal credito, contro i limiti naturali |
-| **Monbiot** | Il neoliberismo è un progetto politico (TINA, "non c'è alternativa"), non una legge naturale |
-| **Chang** | Il lavoro è dignità e identità; la disoccupazione non dipende solo da salari troppo alti (frizionale, tecnologica/strutturale, politica, ciclica, di lunga durata) |
-| **Fraser** | Capitalismo cannibale: dipende da politica, natura e riproduzione sociale, ma le saccheggia |
+| **Harari** | Il capitalismo vive di fiducia nel futuro, che rende possibile il credito; la crescita è un dogma quasi religioso, ma si scontra con i limiti naturali |
+| **Monbiot** | Il neoliberismo è un progetto politico (TINA, "non c'è alternativa"), non una legge naturale: nasce negli anni '30 con Mises e Hayek, si impone con Thatcher e Reagan e poi tramite FMI e Banca Mondiale |
+| **Chang** | Il lavoro è dignità e identità, non un "male necessario" come per i neoclassici; accettare un lavoro qualsiasi senza alternative non è una scelta libera; la disoccupazione non dipende solo da salari troppo alti (frizionale, tecnologica/strutturale, politica, ciclica, di lunga durata) |
+| **Fraser** | Capitalismo cannibale: dipende da politica, natura e riproduzione sociale (cura, svolta soprattutto da donne e persone razzializzate, gratis o mal pagata), ma le saccheggia |
 
-<span class="c-tesi">Il filo conduttore: crescita, mercato, competizione, efficienza e merito sono presentati come neutri e naturali, ma sono costruzioni ideologiche.</span> <span class="c-impl">L'ESS è la risposta pratica al TINA: un'alternativa esiste già.</span>
+<span class="c-tesi">Il filo conduttore: crescita, mercato, competizione, efficienza e merito sono presentati come neutri e naturali, ma sono costruzioni ideologiche.</span> <span class="c-impl">Collegamento nostro (non detto così a lezione): l'ESS si può leggere come una risposta pratica al TINA, perché mostra che un'alternativa esiste già.</span>
 
 <span class="c-warn">Criteri per gli scritti: approfondimento e completezza, risposta puntuale senza divagazioni; struttura (prepara una scaletta in bozza); espressione linguistica.</span>
 
@@ -267,8 +271,8 @@ L'impresa sociale ha richieste produttive più vicine al mercato, maggiore risch
 
 ## Collegamenti
 
+- Lezioni 02 e 04: Harari e il credo capitalista.
 - Lezione 05: neoliberismo, TINA e Monbiot.
 - Lezione 08: mercati del lavoro e Chang.
 - Lezioni 10-11: Fraser e la riproduzione sociale.
-- Prossimo incontro (15.12): il ristorante «Da Noi» di Como.
 - Da approfondire: salari nelle imprese sociali svizzere; come distinguere l'ESS autentica dal washing.

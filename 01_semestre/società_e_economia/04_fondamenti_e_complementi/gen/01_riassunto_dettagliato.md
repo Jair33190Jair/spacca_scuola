@@ -18,11 +18,11 @@ Società e economia · Sessione 04 · 5 ottobre 2025 (data delle slide)
 
 Il docente precisa che non è una lezione di economia, né di ideologia: non vuole trasmettere un pensiero unico. Vuole darti strumenti per interpretare un presente caotico, perché ciò che vivrai come lavoratore del sociale si può ricondurre a queste scuole di pensiero.
 
-Il punto di partenza riprende la lezione 03. Per i classici la disuguaglianza è un possibile esito, quasi parte della natura delle cose. Marx chiede invece: è davvero naturale, come una legge fisica? <span class="c-tesi">Per Marx disuguaglianze, disoccupazione di massa, povertà e crisi non sono incidenti di percorso: sono il normale funzionamento del capitalismo.</span>
+Il punto di partenza riprende la lezione 03. Per i classici la disuguaglianza è un possibile esito, quasi parte della natura delle cose. Marx chiede invece: è davvero naturale, come una legge fisica? Le slide spingono ancora più in là: e se fosse l'obiettivo primario del sistema? <span class="c-tesi">Per Marx disuguaglianze, disoccupazione di massa, povertà e crisi non sono incidenti di percorso: sono il normale funzionamento del capitalismo.</span>
 
-Da qui la battuta amara delle slide: Marx spiega perché voi assistenti sociali avrete sempre lavoro. Il docente aggiunge subito che avere sempre lavoro non significa avere un lavoro riconosciuto e sostenuto. Chi lavora nel sociale subisce gli stessi fenomeni di chi aiuta: ritmi a volte insostenibili, salari sempre meno adeguati, soprattutto per chi entra oggi nel mercato del lavoro.
+Da qui la frase forte delle slide: Marx spiega perché voi assistenti sociali avete sempre lavoro. Il vostro campo d'azione non è un'eccezione, ma *la prova vivente delle contraddizioni del capitalismo*. Il docente aggiunge subito che avere sempre lavoro non significa avere un lavoro riconosciuto e sostenuto. Chi lavora nel sociale subisce gli stessi fenomeni di chi aiuta: ritmi a volte insostenibili, salari sempre meno adeguati, soprattutto per chi entra oggi nel mercato del lavoro.
 
-Il docente porta alcuni esempi sui giovani di <span class="c-dato">15-24 anni</span>. Esclusi gli apprendisti, circa <span class="c-dato">un terzo</span> ha un contratto a tempo determinato, spesso breve, e di questi circa il <span class="c-dato">40%</span> sono stage [?]. Il tema pesa perché in Svizzera i **diritti sociali** (disoccupazione, infortuni, malattia, pensione) dipendono dalla posizione sul mercato del lavoro. <span class="c-impl">Se il lavoro manca o è pagato poco, si indeboliscono anche i diritti.</span>
+Il docente porta alcuni esempi sui giovani di <span class="c-dato">15-24 anni</span>. Esclusi gli apprendisti [?], circa <span class="c-dato">un terzo</span> ha un contratto a tempo determinato, spesso breve, e di questi circa il <span class="c-dato">40%</span> sono stage [?]. Il tema pesa perché in Svizzera i **diritti sociali** (disoccupazione, infortuni, malattia, pensione) dipendono dalla posizione sul mercato del lavoro. <span class="c-impl">Se il lavoro manca o è pagato poco, si indeboliscono anche i diritti.</span>
 
 ## 2. Marx: la critica radicale
 
@@ -67,7 +67,7 @@ Marx non ha mai parlato di lavoro sociale. Ai suoi tempi esistevano filantropia,
 
 | | Visione **critica** | Visione **emancipatoria** |
 |---|---|---|
-| **Chi sei** | agente del sistema | fattore di presa di coscienza |
+| **Chi sei** | «agente del sistema» | «consapevolezza di classe»: fattore di presa di coscienza |
 | **Cosa fai** | arginare la miseria, gestire il disagio | aiutare a capire la natura sistemica della propria condizione |
 | **Effetto** | controllo sociale, intervento "a valle" che preserva il sistema | da "ho fallito io" a "il sistema è strutturalmente ingiusto" |
 | **Orizzonte** | i danni vengono attenuati, le cause restano | rivendicazione collettiva dei diritti |
@@ -88,17 +88,19 @@ Resta una domanda etica, che le slide pongono così:
 
 > Il vostro lavoro sta rattoppando il sistema o sta dando alle persone gli strumenti per capirlo e cambiarlo?
 
-Il docente la rende concreta: i servizi sono finanziati di solito dall'ente pubblico, che chiede sempre più efficienza con sempre meno mezzi. Siete agenti di cambiamento o solo ammortizzatori?
+Secondo le slide, l'analisi di Marx dà il vocabolario per denunciare l'ingiustizia sociale, ma pone anche la sfida più radicale al ruolo stesso dell'assistente sociale *all'interno dello Stato*. Il docente la rende concreta: i servizi sono finanziati di solito dall'ente pubblico, che chiede sempre più efficienza con sempre meno mezzi. Siete agenti di cambiamento o solo ammortizzatori?
 
 ## 4. Keynes: salvare il capitalismo da sé stesso
 
 <span class="c-dato">John Maynard Keynes (1883-1946)</span> nasce l'anno in cui muore Marx. Hanno alcune analogie, ma la meta è diversa: Marx vuole superare il capitalismo verso una società socialista. Keynes, approccio egualitario sotto molti aspetti pur restando un liberale [?], vede il capitalismo lasciato libero come una specie di giungla e nello Stato l'occasione per salvarlo dalle sue contraddizioni. <span class="c-dato">*Teoria generale dell'occupazione, dell'interesse e della moneta* (1936)</span> è l'opera principale.
 
+<span class="c-tesi">Keynes legittima l'intervento dello Stato per due ragioni: giustizia sociale, ma anche efficienza tecnica dell'economia.</span> Lo Stato sociale nasce così come investimento per tutti.
+
 ### Il contesto: la Grande Depressione
 
 I neoclassici dicevano che il mercato si autoregola. Ma negli anni Trenta dalla crisi non si usciva: peggiorava di anno in anno, con una disoccupazione altissima in alcuni paesi (la trascrizione riporta 50-60% [?]) e un decennio tragico, sfociato nella Seconda guerra mondiale.
 
-Il docente, per farti sentire quell'epoca, consiglia romanzi come *Furore* (Steinbeck), *La via del tabacco* (Caldwell), *Cielo di sabbia* e *La famiglia Karnowski* (I. J. Singer) [?], e le foto di <span class="c-dato">Dorothea Lange (1895-1965)</span>, autrice di *Migrant Mother*.
+Il docente, per farti sentire quell'epoca, consiglia alcuni romanzi (la slide li intitola "Tre romanzi", ma nella trascrizione i titoli sono quattro): *Furore* (Steinbeck), *La via del tabacco* (Caldwell [?]), *Cielo di sabbia* (autore non chiaro [?]) e *La famiglia Karnowski* di I. J. Singer. Consiglia anche le foto di <span class="c-dato">Dorothea Lange (1895-1965)</span>, autrice di *Migrant Mother*.
 
 ### La rivoluzione: il problema è la domanda
 
@@ -148,7 +150,7 @@ Secondo le slide, siete i beneficiari diretti della rivoluzione keynesiana e la 
 
 ## 6. Il seminario su Harari: la crescita e il suo prezzo
 
-Il capitolo 16 di *Sapiens* (*Il credo capitalista*, testo nella lezione 02) mostra il capitalismo all'opera nella storia.
+Il capitolo 16 di *Sapiens* (*Il credo capitalista*, testo nella lezione 02) mostra il capitalismo all'opera nella storia. Le fonti sono le slide di discussione di <span class="c-dato">Galfetti e Lepori (30.09.2024)</span> e la traccia dell'esercizio di sintesi del seminario <span class="c-dato">Tamò-Gafner (6.10.2025)</span>, che le riprende.
 
 **Le trasformazioni:**
 
@@ -156,7 +158,7 @@ Il capitolo 16 di *Sapiens* (*Il credo capitalista*, testo nella lezione 02) mos
 - **Colonie:** capitali privati finanziano spedizioni; le colonie danno risorse e diventano mercati. Crescono banche e società di capitali.
 - **Etica capitalista:** il capitalismo da teoria *descrittiva* diventa etica *prescrittiva*: <span class="c-dato">"Egoismo è altruismo"</span>. Scienza e capitale si rafforzano a vicenda, e la fiducia nel progresso alimenta il credito.
 - **Sfruttamento:** tratta degli schiavi, piantagioni, miniere, Congo belga.
-- **Rivoluzioni democratiche e industriale:** emerge la borghesia e si produce per il profitto. La società si divide tra chi vende la forza-lavoro e chi la compra. <span class="c-impl">È esattamente la contraddizione capitale-lavoro di Marx.</span> Si pone anche la questione del lavoro di riproduzione.
+- **Rivoluzioni democratiche e industriale:** emerge la borghesia, contrapposta a nobili, Chiesa e monarchia assoluta, e si produce per il profitto e l'accumulazione. La società si divide tra chi vende la forza-lavoro e chi la compra. <span class="c-impl">È esattamente la contraddizione capitale-lavoro di Marx.</span> Si pone anche la questione del lavoro di riproduzione.
 
 **La crescita** è trattata come bene supremo, motore di giustizia, libertà e felicità: un dogma.
 
@@ -216,5 +218,5 @@ Lo sviluppo del credito fondato sulla fiducia nel futuro, l'espansione coloniale
 
 - **Lezione 02:** testo di Harari e definizione marxiana del capitalismo.
 - **Lezione 03:** classici e neoclassici, esempio della maglietta, colpevolizzazione dell'utente.
-- **Da approfondire:** neoliberismo (lezione 05), capitalismo svizzero (lezione 07), Stato sociale (semestre primaverile).
+- **Da approfondire:** neoliberismo (lezione 05), capitalismo svizzero (lezioni 06-07), Stato sociale (semestre primaverile).
 - **Letture indicate:** Chang, *Economia. Istruzioni per l'uso* (2015); Cesaratto, *Sei lezioni di economia* (2016); due testi del docente su spesa pubblica (2020) e debito pubblico (2025).

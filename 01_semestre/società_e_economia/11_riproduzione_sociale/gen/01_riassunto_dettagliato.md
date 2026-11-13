@@ -10,11 +10,11 @@
 # Riproduzione sociale: il lavoro che tiene in piedi il capitalismo
 Società e economia · Sessione 11 · 23 novembre 2025 (data delle slide)
 
-> Finora abbiamo guardato la chioma dell'albero capitalista: fabbriche, salari, profitti. Oggi scendiamo alle radici, cioè a chi cucina, pulisce, cura ed educa perché qualcuno possa presentarsi al lavoro. Per chi farà lavoro sociale è una lezione che parla direttamente del proprio mestiere.
+> Finora abbiamo guardato la chioma dell'albero capitalista: fabbriche, salari, profitti. Oggi scendiamo alle radici: chi cucina, pulisce, cura ed educa perché qualcuno possa andare al lavoro. Per un futuro operatore sociale, è il proprio mestiere.
 
 ## Cosa hai fatto stamattina prima di venire a scuola?
 
-La docente parte da qui: ti sei lavato, hai fatto colazione, magari hai steso il bucato o preparato il pranzo a qualcuno. Sono gesti che facciamo quasi senza dar loro valore. Eppure sono ciò che ti permette di arrivare in aula o al lavoro nutrito, pulito e in salute.
+La docente parte da qui: ti sei lavato, hai fatto colazione, magari hai steso il bucato o preparato il pranzo. Gesti a cui non diamo valore, ma che ti fanno arrivare in aula o al lavoro nutrito, pulito e in salute.
 
 Il nome tecnico è <span class="c-def">lavoro di riproduzione sociale</span>: l'insieme delle attività che mantengono in vita le persone e i legami tra loro, giorno per giorno e di generazione in generazione. Fraser ci mette dentro mettere al mondo e crescere i figli, curare gli anziani, mantenere la casa, costruire comunità.
 
@@ -24,9 +24,9 @@ Il lavoro di cura c'è sempre stato, anche nel Medioevo. La domanda è un'altra:
 
 ### Perché è lavoro, anche se nessuno lo chiama così
 
-Non basta la fatica a definire un lavoro: anche chi va a correre fa fatica. La docente indica la differenza con il lavoro salariato nell'**assenza di regole e di contrattazione**. A casa tua nessuno ti dice in che ordine pulire o quanto tempo metterci.
+Non basta la fatica a definire un lavoro: anche chi va a correre fa fatica. Per la docente la differenza con il lavoro salariato è l'**assenza di regole e di contrattazione**.
 
-<span class="c-es">Stesso lavoro, due mondi: se pulisci a casa tua decidi tu; se pulisci a casa d'altri ti dicono "queste tre cose in un'ora" e ti pagano.</span> L'attività è identica, cambia il rapporto sociale.
+<span class="c-es">Stesso lavoro, due mondi: se pulisci a casa tua decidi tu; se pulisci a casa d'altri ti dicono "queste tre cose in un'ora" e ti pagano.</span>
 
 Perché allora è lavoro? Perché richiede energia e competenze, ma soprattutto perché, secondo la docente, è parte essenziale del ciclo economico.
 
@@ -34,9 +34,9 @@ Perché allora è lavoro? Perché richiede energia e competenze, ma soprattutto 
 
 ## La storia che mancava: streghe, fabbriche, focolare
 
-Ripasso lampo: il capitalismo si basa sulla proprietà privata dei mezzi di produzione, sullo sfruttamento del lavoro salariato e sull'estrazione di profitto. Di solito la sua nascita si lega alle rivoluzioni industriali e democratiche e al colonialismo. Alcune economiste obiettano: *manca un pezzo*.
+Ripasso lampo: capitalismo = proprietà privata dei mezzi di produzione, sfruttamento del lavoro salariato, estrazione di profitto; nasce, si dice, con rivoluzioni industriali e democratiche e colonialismo. Alcune economiste obiettano: *manca un pezzo*.
 
-Nelle società precapitalistiche produzione e riproduzione stavano spesso insieme: i contadini lavoravano e vivevano nello stesso luogo. Secondo <span class="c-dato">Silvia Federici</span> c'è un fatto quasi sempre omesso per capire la rottura: la <span class="c-def">caccia alle streghe</span>.
+Prima del capitalismo produzione e riproduzione stavano spesso insieme, nella famiglia contadina. Secondo <span class="c-dato">Silvia Federici</span> (economista italiana che vive negli Stati Uniti) c'è un fatto quasi sempre omesso per capire la rottura: la <span class="c-def">caccia alle streghe</span>.
 
 Fu un fenomeno di massa, che colpì spesso donne sole, non sposate, libere, a volte guaritrici che conoscevano corpo ed erbe (con le tue mille piante in testa, all'epoca avresti dovuto stare attento). L'obiettivo: disciplinare i comportamenti coniugali e sessuali e ridefinire la donna come **"angelo del focolare"**.
 
@@ -50,11 +50,11 @@ Il meccanismo ha tre passaggi:
 
 ### "Sei potenzialmente madre, quindi..."
 
-Perché proprio le donne? Si invoca una vocazione alla cura. La differenza biologica esiste, nota la docente, ma su di essa si è costruito un **ruolo sociale**, e il legame diretto tra le due cose non è dimostrato. Prova contraria: anche gli uomini sono potenzialmente padri, ma a loro la società non chiede lo stesso.
+Perché proprio le donne? Si invoca una vocazione alla cura. La differenza biologica esiste, nota la docente, ma su di essa si è costruito un **ruolo sociale**, senza un legame diretto dimostrato. Prova contraria: anche gli uomini sono potenzialmente padri, ma a loro la società non chiede lo stesso.
 
 ## I quattro regimi di Fraser
 
-La docente segue qui <span class="c-dato">Nancy Fraser</span> (*Capitalismo cannibale*). La tesi dell'autrice è che la riproduzione sociale cambi forma con ogni fase del capitalismo.
+La docente segue <span class="c-dato">Nancy Fraser</span> (*Capitalismo cannibale*): la riproduzione sociale cambia forma con ogni fase del capitalismo.
 
 | Regime | Dove sta la riproduzione | Cosa succede |
 |---|---|---|
@@ -67,23 +67,23 @@ Tag mentale: **Villaggio → Focolare → Welfare → Bireddito**.
 
 ### Liberal-coloniale: proteggere o rinchiudere?
 
-All'inizio l'industria mette al lavoro chiunque. <span class="c-es">I bambini erano ricercati nelle miniere perché piccoli: passavano nei cunicoli più stretti.</span> Risultato: le famiglie non riescono più a far fronte alla riproduzione. Fraser parla di una crisi doppia: le classi povere non riescono a rigenerarsi, le classi medie entrano in panico morale.
+All'inizio l'industria mette al lavoro chiunque. <span class="c-es">I bambini erano ricercati nelle miniere perché piccoli: passavano nei cunicoli più stretti.</span> Le famiglie non reggono più la riproduzione. Per Fraser è una crisi doppia: le classi povere non si rigenerano, le classi medie vanno in panico morale.
 
 La risposta è la legislazione protettiva. <span class="c-tesi">La tensione, sottolinea la docente, è tra protezione e controllo: le donne vengono protette dalla fabbrica non per emanciparle, ma per chiuderle in un lavoro non riconosciuto e non pagato.</span>
 
-La sociologa <span class="c-dato">Maria Mies</span> chiama questo processo **casalinghizzazione**, "l'altra faccia della colonizzazione": entrambe sostengono il sistema. Nelle colonie, infatti, niente protezione: famiglie divise, comunità devastate. Fraser aggiunge un dettaglio gustoso: Marx ed Engels credevano che lo svuotamento della famiglia operaia eliminasse l'oppressione femminile. Secondo lei accadde l'opposto.
+La sociologa <span class="c-dato">Maria Mies</span> chiama questo processo **casalinghizzazione**, "l'altra faccia della colonizzazione": entrambe sostengono il sistema. Nelle colonie niente protezione: famiglie divise, comunità devastate. Dettaglio di Fraser: Marx ed Engels credevano che lo svuotamento della famiglia operaia eliminasse l'oppressione femminile; accadde l'opposto.
 
 <span class="c-es">Vicino a Bergamo c'è una città operaia, oggi patrimonio UNESCO, costruita attorno a una fabbrica: case degli operai, villa del padrone che guarda dall'alto, chiesa, perfino il cimitero diviso per ceto.</span> La gerarchia si vede nella pianta della città.
 
 ### Regolato dallo Stato: un compromesso con molte contraddizioni
 
-Nel Novecento lo Stato si assume una parte della riproduzione: servizi sociali, scuola pubblica, sicurezza sociale. Motivi misti: salvare il sistema dalla sua instabilità, ma anche rivendicazioni di donne e sindacati, che vedevano nei servizi democratizzazione. La scuola pubblica, almeno in teoria, dà pari opportunità.
+Nel Novecento lo Stato si assume una parte della riproduzione: servizi sociali, scuola pubblica, sicurezza sociale. Motivi misti: salvare il sistema dalla sua instabilità, ma anche rivendicazioni di donne e sindacati, che vedevano nei servizi democratizzazione (la scuola pubblica, almeno in teoria, dà pari opportunità).
 
-<span class="c-warn">Il sollievo però tocca soprattutto le famiglie bianche del centro, e si regge sull'espropriazione continua della periferia.</span> E mentre si socializzano i servizi, la cultura continua a celebrare la casalinga felice: guarda le pubblicità degli anni '50 e '60. Fino agli anni '70 il modello **monoreddito** era quello prevalente.
+<span class="c-warn">Il sollievo però tocca soprattutto le famiglie bianche del centro, e si regge sull'espropriazione continua della periferia.</span> Intanto la cultura celebra la casalinga felice (le pubblicità anni '50-'60): fino agli anni '70 prevale il modello **monoreddito**.
 
 ### Finanziarizzato: il paradosso di oggi
 
-Il neoliberismo punta al disinvestimento dello Stato: tagli e privatizzazioni, competizione, l'idea del "farsi da soli". Nei paesi occidentali cresce il terziario, e la forza lavoro che serve sono soprattutto le donne. Fraser aggiunge il motore del regime: il **debito**.
+Il neoliberismo punta al disinvestimento dello Stato (tagli, privatizzazioni, "farsi da soli"). In Occidente cresce il terziario, e la forza lavoro che serve sono soprattutto le donne. Per Fraser il motore del regime è il **debito**.
 
 <span class="c-tesi">Il paradosso: il sistema scarica la cura sulle famiglie e nello stesso tempo le mette nell'impossibilità di svolgerla.</span>
 
@@ -95,13 +95,17 @@ Tre vie d'uscita, tutte a carico di donne:
 
 <span class="c-es">Due esempi USA di Fraser: aziende come Apple e Facebook offrono il congelamento degli ovuli (normalmente 10.000 dollari) per far rimandare la maternità; i tiralatte a mani libere permettono di estrarre il latte mentre si guida verso il lavoro.</span>
 
-Fraser parla anche di **neoliberismo progressista**: un'ideologia che celebra diversità ed emancipazione mentre smantella le protezioni sociali.
+Fraser parla anche di **neoliberismo progressista**: celebra diversità ed emancipazione mentre smantella le protezioni sociali.
 
-Fin qui ci sei? Questa era la parte storica, la più densa. Ora tiriamo le fila.
+Fin qui ci sei? La parte storica, la più densa, è fatta.
 
 ## Le 3 D: il cuore della contraddizione
 
-Fraser sintetizza così, e la docente la riprende:
+La frase da tenere a mente, riportata nelle slide:
+
+> «In generale, quindi, le società capitaliste separano la riproduzione sociale dalla produzione economica, associando la prima alle donne e occultando la sua importanza» (Fraser, 2022, p. 64)
+
+Le slide la scompongono nelle 3 D:
 
 | | |
 |---|---|
@@ -109,11 +113,11 @@ Fraser sintetizza così, e la docente la riprende:
 | **Dipendenza** | L'economia ufficiale non sta in piedi senza riproduzione sociale |
 | **Disconoscimento** | Quel lavoro è relegato in casa, non pagato o sottopagato, in un mondo in cui il denaro è potere |
 
-Fraser aggiunge una quarta D: **destabilizzazione**. L'economia usa la cura da <span class="c-def">free rider</span> (come chi viaggia senza biglietto): ne approfitta senza pagarla. Ma la spinta all'accumulazione illimitata consuma ciò da cui dipende.
+Fraser aggiunge una quarta D: **destabilizzazione**. L'economia usa la cura da <span class="c-def">free rider</span> (chi viaggia senza biglietto), ma la spinta all'accumulazione illimitata consuma ciò da cui dipende.
 
 <span class="c-tesi">Tesi di Fraser: la crisi della cura non è un incidente, ma una contraddizione insita nel capitalismo in quanto tale.</span> È un albero che si nutre delle proprie radici; Fraser usa l'**uroboro**, il serpente che si mangia la coda, e il verbo "cannibalizzare".
 
-Le trasformazioni nascono anche dalle <span class="c-def">lotte di confine</span>, quelle sulla linea tra economia e società, produzione e riproduzione. <span class="c-dato">Karl Polanyi</span> vedeva un **duplice movimento** (mercato contro protezione sociale); Fraser ne fa un **triplice movimento**, aggiungendo l'emancipazione. Il salario familiare era alleanza mercato + protezione a spese dell'emancipazione; oggi emancipazione + mercato contro la protezione.
+Le trasformazioni nascono anche dalle <span class="c-def">lotte di confine</span>, sulla linea tra produzione e riproduzione. <span class="c-dato">Karl Polanyi</span> vedeva un **duplice movimento** (mercato contro protezione sociale); Fraser ne fa un **triplice movimento**, aggiungendo l'emancipazione. Il salario familiare era alleanza mercato + protezione a spese dell'emancipazione; oggi emancipazione + mercato contro la protezione.
 
 La conclusione dell'autrice: non bastano ritocchi alle politiche sociali, serve una trasformazione strutturale. <span class="c-warn">La docente precisa che quella di Fraser è una visione marxista e che un superamento del capitalismo le pare, oggi, molto difficile da intravedere.</span> Accenna anche al rischio che la crisi attuale riproduca lo schema industriale, riportando le donne a casa [?].
 
@@ -126,27 +130,27 @@ Secondo Fraser, <span class="c-dato">Arruzza e Bhattacharya</span>, oggi esce in
 3. **Lavoro femminile pagato nelle case** altrui, con forte razzializzazione.
 4. **Comunità curante**: ad esempio chi si occupa dell'anziana vicina di casa.
 
-<span class="c-tesi">Anche fuori casa, la cura mantiene i tratti del lavoro domestico: pagata poco, poco valorizzata, precaria e logorante.</span> <span class="c-es">Esempio della docente: stessa età, stessa formazione, stesse ore, eppure tra un apprendista muratore e un apprendista del settore cura/domestico [?] ballano due-trecento [?] al mese.</span> Per lei non c'è altra ragione che il disconoscimento: se le donne lo fanno gratis a casa, si può pagare poco fuori.
+<span class="c-tesi">Anche fuori casa, la cura mantiene i tratti del lavoro domestico: pagata poco, poco valorizzata, precaria e logorante.</span> <span class="c-es">Esempio della docente: a parità di età, formazione e ore, tra un apprendista muratore e uno del settore cura/domestico [?] ballano due-trecento [?] al mese.</span> Per lei l'unica ragione è il disconoscimento: se le donne lo fanno gratis a casa, fuori si può pagare poco.
 
 ### Non si riproducono solo i corpi
 
-<span class="c-warn">Attenzione: non si riproduce solo la vita, ma la forza lavoro e i ruoli.</span> "Comportati bene, ascolta la maestra, non ribellarti": sono competenze che servono poi al lavoro. Anche la scuola, osserva la docente, forma lavoratori che stanno dentro le regole. E si riproducono le appartenenze di genere o etnia, quindi le forme di oppressione.
+<span class="c-warn">Attenzione: non si riproduce solo la vita, ma la forza lavoro e i ruoli.</span> Quando i genitori dicono di comportarsi bene, stare attenti alla maestra e non ribellarsi, trasmettono competenze che servono poi al lavoro: rispettare le regole, non protestare. Anche la scuola, osserva la docente, forma lavoratori che stanno dentro le regole. E si riproducono le appartenenze di genere o etnia, quindi le forme di oppressione.
 
-Paradosso finale: chi dovrebbe ribellarsi è spesso chi, senza colpa e anche volendo trasmettere altro, tramanda il ruolo. E individualmente uscirne è difficile: se il marito guadagna di più, chi riduce il lavoro?
+Paradosso: chi dovrebbe ribellarsi (le donne) è spesso chi, senza colpa, tramanda il ruolo. E uscirne da soli è difficile: se il marito guadagna di più, chi riduce il lavoro?
 
 ### E il Nord Europa?
 
-In aula qualcuno cita i paesi scandinavi. La docente concorda che lì la redistribuzione sia migliore (congedi parentali divisi, maggior partecipazione degli uomini) ma invita alla prudenza, citando l'Islanda [?] come uno dei casi in cui funziona ancora. Sono politiche positive, ma:
+In aula qualcuno cita i paesi scandinavi. La docente concorda che lì la redistribuzione sia migliore (congedi parentali divisi, uomini più coinvolti; cita l'Islanda [?]) ma invita alla prudenza. Politiche positive, ma:
 
 - servono anche a **garantirsi manodopera**, dove ce n'è meno di riserva;
 - il peso resta più sulle donne;
 - anche se fosse pari, resterebbe lavoro **privato e non pagato**.
 
-<span class="c-es">Stesso discorso per gli asili: spesso sono accessibili solo a chi lavora.</span> Se sei disoccupata o casalinga, di solito no. Il bambino non è il vero destinatario: lo è il mercato del lavoro. <span class="c-warn">Opinione della docente: non significa che siano inutili, ma che la contraddizione resta.</span>
+<span class="c-es">Stesso discorso per gli asili: spesso sono accessibili solo a chi lavora, non a disoccupate o casalinghe.</span> Il vero destinatario non è il bambino, ma il mercato del lavoro. <span class="c-warn">Opinione della docente: non significa che siano inutili, ma che la contraddizione resta.</span>
 
 ## Il lavoro che il PIL non vede
 
-Il <span class="c-def">PIL</span> somma i beni e servizi finali prodotti in un paese in un periodo; il **PNL** guarda invece a ciò che producono le imprese nazionali, ovunque si trovino. Limiti noti: misura la produzione, non il benessere; conta il legname venduto ma non la foresta persa, conta il prodotto inquinante ma non l'inquinamento.
+Il <span class="c-def">PIL</span> somma i beni e servizi finali prodotti in un paese in un periodo (il **PNL** conta invece le imprese nazionali, ovunque producano). Misura la produzione, non il benessere: conta il legname venduto ma non la foresta persa, il prodotto inquinante ma non l'inquinamento.
 
 La critica dell'economia femminista: <span class="c-tesi">il PIL ignora le donne.</span> <span class="c-es">Cucinare conta se il cibo viene venduto, non se cucini a casa tua.</span>
 
@@ -154,7 +158,7 @@ Numeri dalle slide:
 
 - <span class="c-dato">Tre quarti</span> del lavoro domestico e di assistenza non retribuito mondiale è svolto da donne (stima McKinsey); più un paese è povero, più la distribuzione è diseguale (OCSE).
 - Valore annuo: <span class="c-dato">10 bilioni di dollari USA, circa il 13% del reddito nazionale lordo mondiale</span>; le Nazioni Unite stimano il <span class="c-dato">39%</span>.
-- In Svizzera, <span class="c-dato">oltre il 41%</span> del valore aggiunto lordo dell'economia nazionale allargata viene dalle economie domestiche.
+- In Svizzera l'Ufficio federale di statistica (UST) misura il lavoro non remunerato: domestico e familiare, volontariato organizzato e informale. <span class="c-dato">Oltre il 41%</span> del valore aggiunto lordo dell'economia nazionale allargata viene dalle economie domestiche.
 
 ## Donne tra casa e salario
 
@@ -174,7 +178,7 @@ Gli uomini dedicano più tempo al lavoro remunerato, le donne a quello non remun
 
 <span class="c-warn">Tra 2020 e 2024 la serie si interrompe per un cambio di metodo.</span> Il non remunerato cresce per entrambi. _[La docente dice "soprattutto per le donne"; il grafico mostra una crescita simile: circa +5 ore lui, +4 lei.]_ Con un figlio sotto i 15 anni il divario nel non remunerato sale da circa 9 a oltre 20 ore.
 
-Il modello è passato dal "tradizionale" (lui al 100%, lei in casa) al <span class="c-def">modello neotradizionale</span>: lui a tempo pieno, lei a tempo parziale. **Coppie 2024** (<span class="c-dato">UST-RIFOS, partner 25-54 anni</span>; % circa):
+Dal modello "tradizionale" (lui al 100%, lei in casa) si è passati al <span class="c-def">modello neotradizionale</span>: lui a tempo pieno, lei a tempo parziale. **Coppie 2024** (<span class="c-dato">UST-RIFOS, partner 25-54 anni</span>; % circa):
 
 | Coppie | Lui pieno, lei senza attività | Lui pieno, lei parziale 1-89% | Entrambi pieno |
 |---|---|---|---|
@@ -183,24 +187,20 @@ Il modello è passato dal "tradizionale" (lui al 100%, lei in casa) al <span cla
 | Figlio/a minore 4-12 | 11 | 54 | 14 |
 | Figlio/a minore 13-24 | 9 | 52 | 22 |
 
-**Chi fa cosa, 2023** (<span class="c-dato">UST-IFG, coppie 25-54 anni</span>; % esatte principalmente lei/entrambi/principalmente lui, "–" se non indicato):
+**Chi fa cosa, 2023** (<span class="c-dato">UST-IFG, coppie 25-54 anni</span>; % esatte principalmente lei/entrambi/principalmente lui):
 
-- **Casa:** bucato 61,5/30,1/7,4; regali 60,7/34,9/–; organizzazione del quotidiano 53,4/41,9/–; pasti 48,3/38,8/12,0; pulizie 46,9/39,9/–; spesa 37,2/50,6/11,7; amministrazione 24,1/36,7/38,2; piccole riparazioni 6,8/24,6/66,4.
-- **Figli sotto i 13 anni:** restare a casa se malati 63,1/30,0/–; vestirli 51,2/41,3/–; compiti 37,4/52,0/–; accompagnarli 36,3/51,0/–; metterli a letto 24,7/68,1/–; giocare 21,4/72,9/–.
+- **Casa:** bucato 61,5/30,1/7,4; pasti 48,3/38,8/12,0; amministrazione 24,1/36,7/38,2; piccole riparazioni 6,8/24,6/66,4.
+- **Figli sotto i 13 anni** (lei/entrambi): restare a casa se malati 63,1/30,0; vestirli 51,2/41,3; giocare 21,4/72,9.
 
-La docente riassume: agli uomini soldi e riparazioni, il resto prevalentemente alle donne. I numeri precisano: lui prevale nelle riparazioni e, di poco, nell'amministrazione.
+La docente riassume: agli uomini soldi e riparazioni, il resto prevalentemente alle donne (i numeri: lui prevale nelle riparazioni e, di poco, nell'amministrazione). La slide 31 (anno e unità non indicati [?]) conferma, uomini/donne: totale 22,0/32,4; gli uomini superano le donne solo nei lavori manuali (1,5/0,8) e amministrativi (1,5/1,3).
 
-La slide 31 (popolazione totale; anno e unità non indicati [?]) conferma, uomini/donne: totale 22,0/32,4; pasti 5,9/9,5; pulire 2,7/5,2; bucato e stiro 1,3/3,0; animali, piante, giardinaggio 1,5/2,3. Gli uomini superano le donne solo nei lavori manuali (1,5/0,8) e amministrativi (1,5/1,3).
+E "svolto da entrambi"? Non sappiamo in che proporzione. Spesso gli uomini fanno la parte visibile (asilo, parco giochi); pulire, nutrire e restare a casa col bimbo malato tocca a lei. E c'è il <span class="c-def">carico mentale</span>: anche se dividi i compiti, chi pensa a cosa va fatto, al regalo per il compleanno dell'amica? È come in un gioco di ruolo: uno combatte, ma chi tiene l'inventario e la mappa è sempre la stessa persona.
 
-E quando la statistica dice "svolto da entrambi"? Non sappiamo in che proporzione. Spesso gli uomini fanno la parte visibile (asilo, parco giochi), mentre pulire, nutrire e restare a casa col bimbo malato tocca a lei. E qui arriva il <span class="c-def">carico mentale</span>: anche se dividi i compiti, chi pensa a cosa va fatto? Il regalo per la festa dell'amichetto, la visita, la lista. È come in un gioco di ruolo: uno combatte, ma chi tiene l'inventario e la mappa è sempre la stessa persona.
-
-<span class="c-es">Da qui il fumetto di una vignettista, *Bastava chiedere*: "se me lo dicevi lo facevo".</span> <span class="c-warn">La docente precisa: non è un'accusa ai singoli uomini, ma il risultato di una socializzazione funzionale al sistema.</span> Conclude con un video segnalato nelle slide (dal minuto 5).
+<span class="c-es">Da qui il libro di una vignettista, *Bastava chiedere*, con la frase classica "ma se me dicevi lo facevo".</span> <span class="c-warn">La docente precisa: non è un'accusa ai singoli uomini, ma il risultato di una socializzazione funzionale al sistema.</span> Conclude segnalando un video di Michela Murgia [?] (dal minuto 5).
 
 ### Discriminazioni e parità "verso il basso"
 
-Le conseguenze toccano molti ambiti: per l'OIL il <span class="c-dato">41% (oltre 600 milioni)</span> delle donne in età lavorativa è senza prospettive di sviluppo ed esclusa dalla vita politica e sociale. Meno ore pagate, più part-time, carriere frenate, professioni di cura svalutate perché ritenute "naturali".
-
-Si misura con il **gender gap del WEF** (criteri economici, politici, educativi e di salute; massimo 1.0) e il **Gender Equality Index dell'EIGE** (lavoro, denaro, conoscenza, tempo, potere, salute; da 0 a 100).
+Per l'OIL il <span class="c-dato">41% (oltre 600 milioni)</span> delle donne in età lavorativa è senza prospettive di sviluppo ed esclusa dalla vita politica e sociale. Meno ore pagate, più part-time, carriere frenate, professioni di cura svalutate perché ritenute "naturali". Si misura con il **gender gap del WEF** (criteri economici, politici, educativi e di salute; massimo 1.0) e il **Gender Equality Index dell'EIGE** (lavoro, denaro, conoscenza, tempo, potere, salute; da 0 a 100).
 
 <span class="c-warn">Ma attenzione alla parità verso il basso:</span>
 
@@ -217,11 +217,11 @@ Si misura con il **gender gap del WEF** (criteri economici, politici, educativi 
 | III | <span class="c-dato">Anni '90-2010</span> | Oltre "la Donna": critica a un femminismo solo bianco, benestante, cis ed eterosessuale |
 | IV? | Oggi | Lavoro, salario, cura, violenza; <span class="c-def">intersezionalità</span>, social (#MeToo), **sciopero** esteso alla riproduzione |
 
-Lo sciopero delle donne c'è stato anche in Svizzera (nelle slide, la campagna Unia del 2023). L'intersezionalità è la chiave finale: non tutte le donne sono uguali, genere, etnia e classe si sovrappongono.
+Sciopero delle donne anche in Svizzera (slide: campagna Unia 2023). Chiave finale, l'intersezionalità: non tutte le donne sono uguali, genere, etnia e classe si sovrappongono.
 
 ## E noi, operatori sociali?
 
-Nella discussione sul testo di Fraser, il lavoro sociale risulta collocato proprio nei <span class="c-def">"prerequisiti negati"</span>: cura, welfare, comunità, ciò che il capitalismo sfrutta senza sostenere. Secondo le risposte raccolte in classe:
+Nella discussione in classe sul testo di Fraser, il lavoro sociale sta proprio nei <span class="c-def">"prerequisiti negati"</span>: cura, welfare, comunità, che il capitalismo sfrutta senza sostenere. Le risposte raccolte:
 
 - l'operatore ripara danni prodotti dal sistema (povertà, esclusione), senza averne i mezzi;
 - ne derivano pressione a fare "di più con meno", precarietà, rischio burnout;
@@ -229,9 +229,9 @@ Nella discussione sul testo di Fraser, il lavoro sociale risulta collocato propr
 
 <span class="c-es">Esempi: l'assistenza domiciliare trattata come "costo" e non investimento; campagne per riconoscere le badanti come lavoratrici essenziali.</span>
 
-**Crisi ecologica e cura** hanno, nella stessa discussione, una logica comune: il capitale consuma natura e cura, cioè i propri prerequisiti. Disastri e inquinamento aumentano i bisogni di assistenza.
+**Crisi ecologica e cura** hanno una logica comune: il capitale consuma natura e cura, i propri prerequisiti; disastri e inquinamento aumentano i bisogni di assistenza.
 
-I tre cartelloni dei gruppi in aula (sintesi di studenti, non fonti autorevoli) concordano su questo, con catene come *inquinamento → malattie → più bisogno di cura, che resta svalutata*; uno parla di "razzismo ambientale". Divergono sui beneficiari: per un gruppo tutti, ma non in egual misura; per un altro gli individui e l'intera società; per un terzo "il capitalismo stesso". Una delle mappe scrive anche "solo se retribuito è visibile": il confronto con quanto detto a lezione mostra che la paga, da sola, non basta a dare valore.
+I tre cartelloni dei gruppi in aula (sintesi di studenti, non fonti autorevoli) concordano, con catene come *inquinamento → malattie → più bisogno di cura, che resta svalutata*; uno parla di "razzismo ambientale". Sui beneficiari divergono: "tutti, ma non in egual misura", l'intera società, "il capitalismo stesso".
 
 ---
 
@@ -261,16 +261,19 @@ I tre cartelloni dei gruppi in aula (sintesi di studenti, non fonti autorevoli) 
 La differenza non è la fatica, ma l'assenza di regole e contrattazione: lo stesso lavoro, a casa d'altri, ha compiti, tempi e paga. È comunque lavoro perché richiede energie e competenze e perché è indispensabile al ciclo economico, anche se il PIL non lo conteggia.
 
 **Che cosa intende Fraser con divisione, dipendenza e disconoscimento?**
-Il capitalismo separa produzione e riproduzione assegnando la seconda alle donne, dipende da essa per funzionare e ne nega il valore, lasciandola non pagata o sottopagata. Per Fraser ne nasce una contraddizione strutturale: la spinta all'accumulazione illimitata cannibalizza ciò da cui il sistema dipende, generando tendenze alla crisi.
+Il capitalismo separa produzione e riproduzione assegnando la seconda alle donne, dipende da essa e ne nega il valore, lasciandola non pagata o sottopagata. Ne nasce una contraddizione strutturale: l'accumulazione illimitata cannibalizza ciò da cui il sistema dipende (destabilizzazione).
 
 **Che cos'è la casalinghizzazione e che rapporto ha con la colonizzazione?**
-Dopo la crisi prodotta dal lavoro di donne e bambini in fabbrica, la legislazione protettiva riporta le donne in casa: protezione e controllo insieme, perché non le emancipa ma le assegna a un lavoro non pagato. Mies la chiama l'altra faccia della colonizzazione perché entrambe sostengono il sistema; nelle colonie, intanto, non c'è protezione e i legami familiari vengono distrutti.
+Dopo la crisi prodotta dal lavoro di donne e bambini in fabbrica, la legislazione protettiva riporta le donne in casa: protezione e controllo insieme, perché le assegna a un lavoro non pagato invece di emanciparle. Mies la chiama l'altra faccia della colonizzazione perché entrambe sostengono il sistema; nelle colonie non c'è protezione e i legami familiari vengono distrutti.
 
 **Perché il neoliberismo produce una crisi della riproduzione sociale?**
-Riduce i servizi pubblici e scarica la cura sulle famiglie, ma insieme spinge le donne nel lavoro salariato, togliendo tempo e condizioni per svolgerla. Ne derivano doppio lavoro, modello neotradizionale, carico mentale e delega a donne spesso migranti nel circolo vizioso della cura. Chi può paga, gli altri si arrangiano.
+Taglia i servizi pubblici e scarica la cura sulle famiglie, ma insieme spinge le donne nel lavoro salariato, togliendo tempo e condizioni per svolgerla. Ne derivano doppio lavoro e delega a donne spesso migranti (circolo vizioso della cura): chi può paga, gli altri si arrangiano.
+
+**Quali disuguaglianze genera il mancato riconoscimento del lavoro di riproduzione sociale?**
+Una ripartizione diseguale del lavoro pagato e non pagato (le donne fanno più ore non remunerate, soprattutto con figli piccoli, e lavorano spesso part-time: modello neotradizionale), salari più bassi nelle professioni di cura e un carico mentale che resta alle donne. Va letta in chiave intersezionale (genere, etnia, classe). Attenzione alla parità verso il basso, che riduce i divari peggiorando le condizioni di tutti.
 
 **Cosa significa per un operatore sociale lavorare nei "prerequisiti negati"?**
-Significa agire nelle sfere che il capitalismo sfrutta ma non sostiene, riparando danni che il sistema genera, spesso senza mezzi e con il rischio di precarietà e burnout. Ne deriva un ruolo anche politico: difendere i diritti sociali e contribuire a far riconoscere la cura come bene comune.
+Agire nelle sfere che il capitalismo sfrutta ma non sostiene, riparando danni che il sistema genera, spesso senza mezzi e con rischio di precarietà e burnout. Ne deriva un ruolo politico: difendere i diritti sociali e far riconoscere la cura come bene comune.
 
 ## Collegamenti
 

@@ -42,7 +42,7 @@ Società e economia · Sessione 02
   - **Capitale industriale**: colonie, schiavitù, debito pubblico, protezionismo.
 - Inghilterra: rivoluzione agraria (XVII-XVIII sec.), terra e lavoro come fattori di produzione.
 - Problema iniziale: **mancanza di manodopera**.
-- <span class="c-tesi">"La forza è la levatrice di ogni vecchia società."</span>
+- <span class="c-tesi">"La forza è la levatrice di ogni vecchia società incinta di una nuova."</span>
 - Harari: circa 10 milioni di africani deportati, circa il 70% nello zucchero; "fredda indifferenza unita all'avidità".
 - **Africa australe**: Egoli (<span class="c-dato">1886</span>), oro, indentured workers insufficienti → <span class="c-def">forcible commodification</span>: Bantustan, tassa sui neonati, esercito.
 
@@ -63,7 +63,6 @@ Società e economia · Sessione 02
 - Olanda batte Spagna grazie alla fiducia (rimborsi, tribunali indipendenti); VOC (1602), azioni e borse.
 - Guerre per gli investitori: oppio (1840, HSBC), Egitto (1881), Grecia (Navarino, 1827).
 - **Rating di credito**: probabilità che un paese ripaghi.
-- Mercato totalmente libero: per Harari ingenuo come Babbo Natale.
 - Sogno americano come ideologia (docente): raro, spesso c'è eredità.
 - **Tasse dirette** proporzionali; **indirette** (IVA) pesano di più su chi guadagna meno; cassa malati svizzera quasi unica. "Il diavolo è nei dettagli."
 

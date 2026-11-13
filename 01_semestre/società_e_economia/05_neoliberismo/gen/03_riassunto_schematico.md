@@ -17,6 +17,17 @@ Società e economia · Sessione 05
   - **Neoliberismo** → <span class="c-def">mercato come frutto di volontà politica</span>
 - <span class="c-tesi">**Progetto politico**, non teoria coerente</span>
 
+## Origini e diffusione
+
+- **Contesto** → parentesi keynesiana anni '30-'70 → crisi anni '70 (**stagflazione**)
+- **Attori** → intellettuali + grandi capitalisti + politici conservatori
+  - veicolo → **think tank** (American Enterprise Institute, 1938)
+- **Svolta** → Thatcher «There is no alternative»; Reagan: il governo che aiuta come minaccia
+- **Diffusione** → scelta (USA, Sudafrica) o imposta (**aggiustamenti strutturali**)
+  - compatibile con democrazie e dittature
+- **3 fasi** (slide) → shock therapy (Klein) · rispettabilità · autoritarismo
+- **Svizzera** → MPS · Libri bianchi 1991, 1995 · Avenir Suisse 1999
+
 ## Principi → contraddizioni
 
 | Principio | Contraddizione |

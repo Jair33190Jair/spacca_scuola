@@ -17,12 +17,13 @@ Mappa concettuale scritta a mano che lega cannibalizzazione, crisi ecologica e r
 Capitolo sulla contraddizione tra produzione economica e riproduzione sociale e sulle sue forme nei quattro regimi storici del capitalismo.
 
 ## Il ruolo delle donne nel sistema economico (lezione donne e economia def)
-*Una docente, 2025*
+*Angelica Lepori Sergi, 2025*
 Slide della lezione: nascita del capitalismo e lavoro di riproduzione sociale, lavoro non remunerato e PIL, discriminazioni, indici di parità e ondate femministe.
-Le pagine 25-31 (vignetta di Mafalda, grafici e tabella statistica svizzeri) sono immagini: il contenuto è stato letto dalle immagini; i valori dei grafici senza etichette (pagine 26-28) sono stime.
+<span style="color:red">⚠ Pagine non leggibili: 25, 26, 27, 28, 29, 30, 31</span>
+Le pagine 25-31 (vignetta di Mafalda, grafici e tabella statistica svizzeri) sono state lette dal PDF; i valori dei grafici senza etichette (pagine 26-28) sono stime.
 
 ## Risposte Fraser
-*Discussione in classe a partire da Devir D., N. Fraser (2022), Il capitalismo si infiltra nelle nostre vite quotidiane, Jacobin*
+*Discussione in classe a partire da Devir D., N. Fraser (2022), Il capitalismo si infiltra nelle nostre vite quotidiane, Jacobin (slide datate 28 ottobre 2024)*
 Slide con le risposte a quattro domande: invisibilizzazione della cura, ruolo del lavoro sociale, valorizzazione della cura, legame con la crisi ecologica.
 
 ## trascrizione_11

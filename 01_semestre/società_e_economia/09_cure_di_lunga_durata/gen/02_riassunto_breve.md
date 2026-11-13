@@ -20,13 +20,13 @@ Società e economia · Sessione 09
 - **Demercificazione** → togliere bisogni elementari dal profitto (programma del sindaco di New York: alloggi, supermercati municipali).
 - **Economia neoclassica** → teoria dominante, fine Ottocento; **individualismo metodologico**, massimizzazione dell'utilità, equilibrio senza interventi.
 - **Neoliberismo** → <span class="c-tesi">progetto politico, non teoria</span>: Parigi 1938, egemone dagli anni '70-'80, contro comunismo e soprattutto **socialdemocrazia** (New Deal).
-- <span class="c-warn">Non significa meno Stato</span>: lo Stato diventa strumento di interessi di classe.
+- <span class="c-warn">Non significa meno Stato</span>: lo Stato diventa strumento di interessi di classe (tasse più basse per i ricchi, contro agenzie come l'EPA).
 
 ## Ricadute sul lavoro sociale
 
 - URC: pressione a ricollocare in fretta, valutazione sul risultato.
 - Ragione dichiarata (responsabilità, attivazione) ≠ motivo reale (tagli alla spesa pubblica).
-- Il docente: il neoliberismo è lotta di classe; i progressi nascono da lotte. Il diritto del lavoro è lo specchio dei rapporti di forza.
+- Il docente: il neoliberismo è lotta di classe; i progressi nascono da lotte. Il diritto del lavoro è "uno specchio del rapporto di forza tra lavoro [e] capitale" (professore parigino citato dal docente).
 - Ragionare solo sull'individuo nasconde le dinamiche di gruppo e di classe.
 
 ## La crisi delle cure di lunga durata
@@ -65,7 +65,8 @@ Società e economia · Sessione 09
 | Soluzione | Liberalizzare | Spesa pubblica | Superare il capitalismo |
 
 - Forme neoclassiche: **frizionale**, **tecnologica/strutturale** (slide illeggibile, vedi lezione 08), **politica** (Stato e sindacati).
-- **Esercito industriale di riserva** → eccedenza funzionale al capitale: frena i salari, divide i lavoratori.
+- **Keynes** → domanda aggregata insufficiente, **disoccupazione involontaria**; tagliare i salari innesca una spirale recessiva.
+- **Esercito industriale di riserva** (Marx) → eccedenza funzionale al capitale: frena i salari, divide i lavoratori. Sovrappopolazione stagnante, fluttuante, latente.
 - Statistiche (ILO, SECO): comparabili, ma ignorano scoraggiati, informale, qualità, lavoro non retribuito e di cura.
 
 ---

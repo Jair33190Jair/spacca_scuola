@@ -14,6 +14,7 @@ Società e economia · Sessione 01
 
 ## Il modulo
 
+- Responsabile: **Nicolas Pons-Vignon**; seminario di lettura con **Angelica Lepori**.
 - Filone: **Approcci alla società complessa**.
 - Introduzione al funzionamento dell'economia: sguardo storico e dibattito fra teorie.
 - Questioni contemporanee: **precarietà, disuguaglianze, ruolo dello Stato, approccio femminista** al lavoro e all'economia.

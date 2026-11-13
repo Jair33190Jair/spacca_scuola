@@ -118,9 +118,11 @@ Le fantasie di liberazione dalla materia, da Elon Musk in giù, per Fraser signi
 
 - <span class="c-def">Crisi oggettiva</span>: il capitale cerca lavoro, natura e benefici politici gratis, e così erode le proprie basi.
 - <span class="c-def">Reazione soggettiva</span>: le persone riconoscono che "c'è qualcosa nel sistema" e decidono di agire. Tutto dipende da come interpretano la crisi e da chi indicano come colpevole.
-- <span class="c-def">Crisi di egemonia</span>: la narrazione dominante perde credibilità e altre entrano in competizione.
+- <span class="c-def">Crisi di legittimità</span>: la narrazione condivisa perde credibilità. Fraser parla di "frattura dell'egemonia": più racconti entrano in competizione per diventare la nuova narrazione dominante (controegemonia).
 
 <span class="c-def">Neoliberismo progressista</span>: una parvenza egualitaria ed emancipatoria unita alla finanziarizzazione (per Fraser, la linea dei Clinton). Secondo lei Trump ha convinto molti che le politiche neoliberali fossero colpa di femminismo e multiculturalismo.
+
+Lo schema politico, in breve: prima la scelta era solo tra **neoliberismo progressista** e **neoliberismo reazionario** (multiculturalismo o etnonazionalismo, ma comunque finanziarizzazione). Poi si sono aperte due opzioni nuove: il **populismo progressista** di Sanders e il **populismo reazionario** di Trump. Al potere, per Fraser, Trump ha abbandonato il lato economico del populismo, approdando a un neoliberismo "iper-reazionario".
 
 La sua proposta: non serrare i ranghi, ma separare chi si riconosce in femminismo e antirazzismo dagli alleati neoliberali (contro il "femminismo aziendale", per un **femminismo per il 99%**). Fraser cita 8,5 milioni di elettori passati da Obama (2012) a Trump (2016) come segno che quell'elettorato non è irrecuperabile.
 
@@ -148,7 +150,7 @@ Un docente presenta il circuito con due scopi: capire il perché dell'imperialis
 
 La **teoria neoclassica** parte dall'individuo isolato e razionale, che sceglie in base all'utilità: come se i prodotti fossero già sugli scaffali. Il suo eroe è **Robinson Crusoe**, l'uomo autosufficiente.
 
-<span class="c-es">Il docente fa notare il dettaglio che i manuali saltano: prima che la nave affondi, Robinson ne recupera corde, fucile e altri attrezzi.</span> Si porta dietro un pezzo di società. "Il romanzo è più vero dell'uso che se ne è fatto."
+<span class="c-es">Il docente fa notare il dettaglio che i manuali saltano: prima che la nave affondi, Robinson ne recupera corde, fucile e altri attrezzi.</span> Si porta dietro un pezzo di società. Come dice il docente, «il romanzo è più vero dell'uso che si è fatto del romanzo».
 
 Il <span class="c-def">circuito economico</span> parte invece dalle **categorie sociali** (forza lavoro, datori di lavoro) e tiene insieme la **sfera della produzione** (P) e la **sfera del consumo** (C): nessuna esiste senza l'altra.
 
@@ -162,7 +164,7 @@ Il <span class="c-def">circuito economico</span> parte invece dalle **categorie 
 
 Poi il denaro va da P a C, finisce nelle spese, ritorna al punto di partenza e viene <span class="c-def">distrutto</span> nella sua funzione economica. Come i soldi di un gioco da tavolo: la banca li distribuisce a inizio partita, li ritira a fine partita, si ricomincia.
 
-<span class="c-warn">Il divario tra denaro scritturale e fiduciario spiega le corse agli sportelli:</span> finché tutto gira nessuno verifica la copertura, ma nel panico tutti vogliono i contanti, come nella crisi del 2008. In Svizzera i depositi sono garantiti fino a 100'000 franchi.
+<span class="c-warn">Il divario tra denaro scritturale e fiduciario spiega le corse agli sportelli:</span> finché tutto gira nessuno verifica la copertura, ma nel panico tutti vogliono i contanti, come nella crisi del 2008. Il docente cita una copertura dei depositi fino a 100'000 franchi.
 
 ## Il PIL, la torta e il potere d'acquisto
 
@@ -179,7 +181,7 @@ Se una parte del salario è **risparmiata** (nell'esempio 200'000 su 1 milione),
 Due tesi:
 
 - <span class="c-def">Equilibrio strutturale</span>: con i redditi distribuiti si può comprare tutto il PIL.
-- <span class="c-def">Squilibrio strutturale</span>: <span class="c-tesi">è "la tesi che vi propongo", dice il docente: i salari distribuiti comprano solo una parte del PIL, e l'offerta supera la domanda.</span> Anche con salari alti.
+- <span class="c-def">Squilibrio strutturale</span>: <span class="c-tesi">è la tesi del docente («quella che io vi propongo»): i salari distribuiti comprano solo una parte del PIL, e l'offerta supera la domanda.</span> Anche con salari alti.
 
 Resta un **surplus** in cerca di sbocco. Storicamente, due soluzioni.
 
@@ -227,13 +229,16 @@ Scuole, sanità, opere pubbliche, spesso finanziate a debito, generano salari ag
 
 ## Domande di orientamento allo studio
 
-*Le prime tre riprendono le domande delle slide. La discussione in classe non è registrata: le risposte sono costruite dai testi.*
+*Le prime quattro riprendono le domande delle slide. La discussione in classe non è registrata: le risposte sono costruite dai testi.*
 
 **Perché il capitalismo tende a invisibilizzare le attività di cura?**
 Perché l'unica misura di valore del sistema è l'accumulazione di profitti, e il lavoro di riproduzione sociale, finché non produce profitto, appare senza valore. Inoltre il sistema dipende da questo lavoro ma ha interesse a non pagarne il costo. La separazione tra produzione e riproduzione lo colloca "fuori dall'economia" e la divisione di genere lo naturalizza.
 
 **Il lavoro sociale opera nei "prerequisiti negati". Che cosa significa?**
 Che operatrici e operatori lavorano dove il sistema dipende da attività che non riconosce: cura, welfare, comunità. Ne condividono quindi la marginalità e possono trovarsi in mezzo alla crisi della riproduzione sociale. In questa lettura il loro lavoro non è un accessorio, ma una delle condizioni di funzionamento della società.
+
+**In che modo il lavoro sociale può contribuire a dare valore e visibilità al lavoro di cura?**
+Le fonti non danno una risposta: questa è ricostruita dalla logica di Fraser. Il primo passo è rendere visibile ciò che il sistema nasconde, cioè chi svolge la cura, chi ne beneficia e a quali condizioni (proprio la mappa del lavoro di gruppo). Poi riconoscere che la cura è una condizione di funzionamento della società, non un costo. Infine sostenere le "lotte per i limiti" a suo favore: salari dignitosi per chi cura e servizi pubblici finanziati.
 
 **Quali connessioni tra crisi ecologica e crisi della riproduzione sociale?**
 Entrambe nascono, per Fraser, dalla stessa dinamica: il capitale prende gratis ciò che gli serve senza farsi carico dei costi di rinnovo. I danni ricadono in modo diseguale, soprattutto su Sud globale e comunità razzializzate.

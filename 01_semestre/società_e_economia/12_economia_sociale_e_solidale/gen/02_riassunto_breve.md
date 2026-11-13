@@ -40,7 +40,7 @@ Società e economia · Sessione 12
 - L'informale copre oltre metà della forza lavoro.
 - OIL: ESS come contributo all'**Agenda del lavoro dignitoso**. UNTFSSE fondato nel 2013.
 - Durante la pandemia l'ESS ha mostrato **resilienza**; risponde ai bisogni scoperti da pubblico e privato.
-- Politiche: leggi quadro in Tunisia (2020) e Senegal (2021), Spagna (2011), Piano d'azione UE (2021). America Latina: ESS come alternativa, legata al cambiamento sociale.
+- Politiche: legge quadro in Tunisia (2020), legge in Senegal (2021), Spagna (2011), Piano d'azione UE (2021). America Latina: ESS come alternativa, legata al cambiamento sociale.
 - **Sfide**: transizione ecologica, formalizzazione dell'informale, inclusione delle donne, disuguaglianze multidimensionali.
 - Visione: nuovo paradigma di produzione e consumo, in linea con l'Agenda 2030.
 
@@ -71,7 +71,7 @@ Società e economia · Sessione 12
 
 ## Seminario
 
-- Harari: crescita come dogma. Monbiot: neoliberismo come progetto politico (TINA). Chang: lavoro e tipi di disoccupazione. Fraser: capitalismo cannibale.
+- Harari: fiducia nel futuro e credito, crescita come dogma. Monbiot: neoliberismo come progetto politico (TINA), non legge naturale. Chang: lavoro come dignità, non "male necessario"; tipi di disoccupazione. Fraser: capitalismo cannibale, crisi della riproduzione sociale.
 - Filo conduttore: concetti presentati come naturali sono costruzioni ideologiche.
 - <span class="c-warn">Scritti: risposte puntuali e complete, struttura con scaletta, buona espressione.</span>
 

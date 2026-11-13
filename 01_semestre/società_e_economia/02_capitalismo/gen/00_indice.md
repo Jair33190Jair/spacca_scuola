@@ -4,6 +4,9 @@
 Slide della lezione "Le contraddizioni del capitalismo" (22 settembre 2025): capitalismo ed economia di mercato, definizione di Marx, accumulazione originaria, carattere progressista del capitalismo, Polanyi e il caso dell'Africa australe.
 <span style="color:red">⚠ Pagine non leggibili: 23, 24</span>
 
+## Fraser intervista Il capitalismo si infiltra nelle nostre vite quotidiane
+Doppione della risorsa presente nella lezione 10 (Fraser), dove viene trattata. Non usata per i riassunti di questa lezione.
+
 ## Il credo capitalista
 *Yuval Noah Harari, 2018*
 Capitolo 16 di *Sapiens. Da animali a dèi*: credito e fiducia nel futuro, crescita economica, legami tra capitale, imperi e politica, costi umani del libero mercato. La traccia del seminario indica l'edizione Bompiani 2017.

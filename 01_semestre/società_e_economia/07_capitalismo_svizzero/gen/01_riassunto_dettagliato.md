@@ -32,7 +32,7 @@ Il docente parte da un fatto vissuto come un'umiliazione. Il <span class="c-dato
 1. **Reindustrializzare.** Costringere chi esporta (per esempio la farmaceutica svizzera) a produrre sul suolo americano.
 2. **Contenere il deficit federale**, gonfiato dalle stesse politiche fiscali a favore dei ricchi.
 
-Dietro c'è il disastro della globalizzazione in casa americana: le multinazionali hanno spostato la produzione in Cina, Taiwan, Vietnam, dove lavoro e fisco costano meno. Regioni come il <span class="c-es">Kentucky e Detroit</span> sono rimaste "desertificate", con povertà, emarginazione e droga (il fentanyl). Trump e i neoconservatori hanno cavalcato questa rabbia, dando la colpa ai governi precedenti.
+Dietro c'è il disastro della globalizzazione in casa americana: le multinazionali hanno spostato la produzione in Cina, Taiwan, Vietnam, dove lavoro e fisco costano meno. Regioni come il <span class="c-es">Kentucky e Detroit</span> sono rimaste "desertificate", con povertà, emarginazione e droga (il fentanyl [?]). Trump e i neoconservatori hanno cavalcato questa rabbia, dando la colpa ai governi precedenti.
 
 Il docente nota anche una contraddizione: i dazi finiscono <span class="c-impl">sui prezzi pagati dai consumatori americani</span>, e intanto la "Trump card" serve ad attirare i super-ricchi, mentre agli studenti stranieri il soggiorno viene reso sempre più difficile.
 
@@ -49,11 +49,11 @@ Ci piace raccontarci come un Paese piccolo, ma i numeri citati dal docente dicon
 | Esportazioni sul PIL | <span class="c-dato">60%</span> (Francia, Italia, Germania: 35%) |
 | Esportazioni verso gli USA | <span class="c-dato">6° Paese</span> |
 
-Il reddito annuo di questi investimenti viene citato attorno ai <span class="c-dato">100 miliardi</span> [?]. Il docente cita queste cifre a memoria: prendile come ordini di grandezza.
+Il reddito annuo di questi investimenti viene citato attorno ai <span class="c-dato">100 miliardi</span> [?]. Il docente introduce le cifre con un "credo": prendile come ordini di grandezza. In trent'anni di globalizzazione, sottolinea, la Svizzera ha beneficiato "alla grande" della liberalizzazione del commercio e della circolazione dei capitali.
 
-<span class="c-tesi">Siamo una potenza finanziaria e industriale proiettata verso l'esterno</span>: per un'America che vuole tornare egemone, quindi, un concorrente. Si aggiunge una questione di **narrazione**, che secondo il docente in economia pesa: dalla battuta attribuita a Voltaire (<span class="c-es">"se vedete un banchiere svizzero saltare dalla finestra, seguitelo: c'è da guadagnarci"</span>) alla vicenda dell'oro ebraico, fino a un uomo vicino a Trump che alla RSI definisce gli svizzeri ricchi e i banchieri "corrotti e corruttori".
+<span class="c-tesi">Siamo una potenza finanziaria e industriale proiettata verso l'esterno</span>: per un'America che vuole tornare egemone, quindi, un concorrente. Si aggiunge una questione di **narrazione**, che secondo il docente in economia pesa: dalla battuta attribuita a Voltaire [? nome storpiato nella trascrizione, "filosofo dell'Illuminismo"]: <span class="c-es">se vedi un banchiere svizzero saltare dalla finestra, seguilo, perché c'è da guadagnarci</span> (parafrasi) alla vicenda dell'oro ebraico, fino a un uomo vicino a Trump che alla RSI definisce gli svizzeri ricchi e i banchieri un popolo di "corrotti corruttori".
 
-Al momento della lezione la trattativa è ferma: una missione svizzera torna a mani vuote e la situazione resta incerta. Il differenziale con l'UE preoccupa alcune imprese, che pensano di spostarsi in Germania o Francia. Ma, avverte il docente, un'impresa non fa la valigia da un giorno all'altro. Trent'anni di globalizzazione ci tornano indietro <span class="c-impl">come un boomerang</span>.
+Al momento della lezione la trattativa è ferma: una missione svizzera torna a mani vuote e la situazione resta incerta. Il differenziale con l'UE preoccupa alcune imprese, che pensano di spostarsi in Germania o Francia. Ma un'impresa non fa la valigia da un giorno all'altro. Trent'anni di globalizzazione ci tornano indietro <span class="c-impl">come un boomerang</span>.
 
 Fin qui il presente. Ora torniamo indietro: come ci siamo arrivati?
 
@@ -69,9 +69,10 @@ Il punto di partenza è la **povertà naturale**: <span class="c-def">scarsità 
 - **Agricoltura cooperativa.** Le piccole aziende mettono insieme le risorse e razionalizzano (per esempio la produzione del latte). Nasce un surplus: una parte si vende, una parte si risparmia.
 - **Casse di risparmio rurali.** Prime banche comunitarie: raccolgono i risparmi e prestano alle imprese. <span class="c-impl">L'agricoltura diventa il primo accumulo di capitale</span>, che finanzia l'industria nascente.
 - **Ottocento: industria.** La Svizzera non può competere con chi ha colonie, reti commerciali e molta manodopera. Punta sui **beni ad alto valore aggiunto**: <span class="c-def">prodotti in cui conoscenza e lavoro specializzato valgono più delle materie prime</span> (tessile, orologi, meccanica di precisione, chimica, farmaceutica).
-- **Condizioni di contorno.** Politecnici, stabilità politica, libertà commerciale, tutela della proprietà intellettuale.
+- **Condizioni di contorno.** Politecnici, stabilità politica, libertà commerciale, tutela della proprietà intellettuale; infrastrutture statali (opere idriche) che aumentano la superficie coltivabile.
+- **Risultato.** Dall'export di latte e filati a quello di farmaci, strumenti e conoscenza scientifica.
 
-Il gruppo cita Harari: il capitalismo moderno nasce quando <span class="c-tesi">la fiducia nel futuro permette di costruire il presente</span>.
+Il gruppo cita Harari (lo hai incontrato nella lezione 02): il capitalismo moderno nasce quando <span class="c-tesi">la fiducia nel futuro permette di costruire il presente</span>.
 
 ## Neutralità: vendere a tutte le fazioni
 
@@ -84,9 +85,9 @@ Secondo i lavori di gruppo ha portato quattro vantaggi economici:
 3. **Commercio** con tutte le parti in guerra.
 4. **Buona reputazione** internazionale.
 
-Sempre secondo i gruppi, dopo la guerra esportazioni e finanziamenti servono alla ricostruzione dei Paesi distrutti. In un *Fallout* sarebbe il mercante che vende a tutte le fazioni e dorme tranquillo.
+Dopo la guerra, sempre secondo i gruppi, export e finanziamenti servono alla ricostruzione. In un *Fallout* sarebbe il mercante che vende a tutte le fazioni e dorme tranquillo.
 
-Il docente però smonta il mito: si parla di <span class="c-tesi">"neutralità mascherata"</span>. Oggi, per lui, la neutralità è **asimmetrica**: la Svizzera si schiera contro l'invasione russa dell'Ucraina e aderisce alle sanzioni, ma non si esprime su quanto accade a Gaza [?], sostenendo di fatto il governo. <span class="c-warn">Questa è una valutazione personale del docente.</span>
+Il docente però ridimensiona il mito: ricorda che qualcuno parla di <span class="c-tesi">"neutralità mascherata"</span>. Oggi, per lui, la neutralità è **asimmetrica**: la Svizzera si schiera contro l'invasione russa dell'Ucraina e aderisce alle sanzioni, ma non si esprime su quanto accade a Gaza [?], sostenendo di fatto il governo. <span class="c-warn">Questa è una valutazione personale del docente.</span>
 
 ## Il colonialismo senza colonie
 
@@ -96,7 +97,7 @@ Come funzionava, secondo i gruppi:
 
 - **Importazione** dalle colonie europee di materie prime a basso costo (cotone, cacao, caffè, oro, minerali), rese economiche dallo sfruttamento di chi le produceva.
 - **Esportazione** di beni finiti di qualità (tessuti, orologi, prodotti chimici, strumenti scientifici), anche verso i mercati coloniali.
-- **Banche come intermediari** tra potenze coloniali, grazie a neutralità e discrezione.
+- **Banche come intermediari** tra potenze coloniali, grazie a neutralità e discrezione: i guadagni coloniali venivano depositati e reinvestiti nel sistema bancario elvetico (e in parte in compagnie di navigazione straniere, secondo il gruppo 4).
 
 Memorizzalo con il **vischio** (*Viscum album*): non possiede l'albero, ma ne prende la linfa. E, da emiparassita, fa pure la sua parte di fotosintesi: esattamente la Svizzera, che produce davvero ma attinge da un sistema altrui.
 
@@ -108,7 +109,7 @@ Il **segreto bancario** garantisce <span class="c-def">l'anonimato di chi deposi
 |---|---|
 | Luogo privilegiato per sicurezza e fiducia | **Evasione fiscale** |
 | Attira capitali esteri | **Riciclaggio** di denaro di origine illecita |
-| Crescita economica | Danno etico: protezione di criminali e dittatori |
+| Crescita economica, fino al "paradiso fiscale" | Danno etico: protezione di criminali e dittatori |
 | | Pressioni internazionali, fino all'abolizione del segreto per lo scambio di informazioni fiscali |
 
 Qui nasce l'**accumulazione senza produzione**: <span class="c-def">una banca guadagna comprando e rivendendo titoli, valute e materie prime, con profitti generati dal solo spostamento del denaro</span>, senza fabbriche né posti di lavoro.
@@ -119,11 +120,11 @@ Qui nasce l'**accumulazione senza produzione**: <span class="c-def">una banca gu
 
 Secondo il docente, negli <span class="c-dato">ultimi tre decenni circa</span> l'economia svizzera si è spostata gradualmente verso la finanza, senza aver eliminato l'industria. <span class="c-warn">Un gruppo colloca invece il passaggio tra Ottocento e Novecento: tieni buona la versione del docente, che parla della centralità attuale della finanza.</span>
 
-UBS e Credit Suisse erano tra le prime banche al mondo, **sistemiche**: <span class="c-def">così grandi che non si possono lasciar fallire</span>. <span class="c-es">Nel 2008 UBS rischia di fallire e il Consiglio federale interviene con miliardi di franchi in 24 ore.</span> Scenario simile, sembra, con la fusione con Credit Suisse [? passaggio poco chiaro]: decisioni in 24 ore e verbali non accessibili.
+UBS e Credit Suisse erano tra le prime cinque banche al mondo, **sistemiche**: <span class="c-def">così grandi che non si possono lasciar fallire</span>. <span class="c-es">A settembre 2008 UBS rischia di fallire e il Consiglio federale interviene con miliardi di franchi in 24 ore.</span> Scenario simile, sembra, con la fusione con Credit Suisse [? passaggio poco chiaro]: decisioni in 24 ore e verbali non accessibili.
 
 ## Chi ha guadagnato e chi no
 
-Secondo un gruppo, la ricchezza si è concentrata sempre in alto, epoca dopo epoca: proprietari terrieri, poi industriali, poi multinazionali e chi era già ricco. La popolazione resterebbe nella "stessa posizione" e le disuguaglianze crescerebbero. Il gruppo cita anche il commercio prebellico con Germania e Italia (armi, macchinari, prodotti chimici, per il <span class="c-dato">45%</span> della produzione [?]) e la manodopera immigrata dal <span class="c-dato">1945</span>.
+Secondo un gruppo, la ricchezza si è concentrata sempre in alto, epoca dopo epoca: proprietari terrieri, poi industriali, poi multinazionali e chi era già ricco. La popolazione resterebbe nella "stessa posizione" e le disuguaglianze crescerebbero. Il gruppo cita anche il commercio prebellico con Germania e Italia (armi, macchinari, prodotti chimici, per il <span class="c-dato">45%</span> della produzione [?], con dipendenza da quei Paesi per il carbone) e la manodopera immigrata dal <span class="c-dato">1945</span>.
 
 <span class="c-warn">Attenzione a una contraddizione tra i gruppi: uno descrive l'agricoltura come autonomia contadina e cooperazione, l'altro come sfruttamento dei contadini da parte dei proprietari. Il docente non ha sciolto il punto.</span>
 
@@ -155,12 +156,12 @@ La soglia, ammette il docente, è discutibile. <span class="c-es">Chi eredita un
 
 ### Chi sono i nuovi poveri
 
-- **Donne e famiglie monoparentali**: il gruppo predominante, dagli anni '80 a oggi.
+- **Donne e famiglie monoparentali**: il gruppo predominante, dagli anni '80 a oggi (divorzi, figli cresciuti da sole, difficoltà a conciliare cura e lavoro stabile).
 - **Giovani.**
 - **Persone indebitate**: già a metà anni '80 il piccolo credito segnala impoverimento. Ci si indebita per la salute (franchigia alta per risparmiare sui premi) o per **simboli di status** (l'auto della pubblicità). Oggi leasing e rate sono la norma, mentre i salari non crescono.
 - **Working poor**: <span class="c-def">persone povere non perché non lavorano, ma nonostante lavorino</span>.
 
-Il termine nasce negli USA a fine anni '70, da un sociologo [? nome non chiaro]. Descrive gli ex operai di <span class="c-es">Detroit</span>: fabbriche delocalizzate in Messico, carriere ventennali interrotte, reinserimento nei fast-food, il cosiddetto "modello McDonald's" con salari bassi, ritmi alti e nessuna tutela.
+Il termine nasce negli USA a fine anni '70, da un sociologo (nella trascrizione "Hington" [?]). Descrive gli ex operai di <span class="c-es">Detroit</span>: fabbriche delocalizzate in Messico, carriere ventennali interrotte, reinserimento nei fast-food, il cosiddetto "modello McDonald's" con salari bassi, ritmi alti e nessuna tutela.
 
 In **Ticino** il grande bacino di **frontalieri** ha un <span class="c-def">effetto dumping</span>, cioè una compressione dei salari. Risultato: <span class="c-dato">tassi di working poor doppi rispetto alla media svizzera</span>.
 
@@ -172,7 +173,7 @@ Vale anche per il lavoro sociale: <span class="c-es">35 operatori licenziati da 
 
 ## La povertà è una forma della ricchezza
 
-Ecco la tesi centrale, da portarti all'esame. Scoprire i working poor in un Paese ricco significa che la povertà è **trasversale**, attraversa tutto il corpo sociale:
+Ecco la tesi centrale, da portarti all'esame. Scoprire i working poor in un Paese ricco significa che la povertà è **trasversale**, attraversa tutto il corpo sociale. In sintesi (formula ricomposta da due passaggi della trascrizione):
 
 > <span class="c-tesi">La povertà è una forma della ricchezza. Non c'è ricchezza senza povertà, non c'è crescita senza precarizzazione, non c'è sviluppo senza sottosviluppo.</span>
 
@@ -188,7 +189,7 @@ Ecco la tesi centrale, da portarti all'esame. Scoprire i working poor in un Paes
 
 Il docente anticipa un tema che riprenderete nel modulo sui mondi del lavoro. Formalmente l'<span class="c-dato">84-85%</span> lavora a tempo indeterminato, ma <span class="c-warn">quel dato va preso con le pinze</span>: il diritto del lavoro svizzero è tra i più deboli, in pratica la garanzia è qualche mese di preavviso (cita tre mesi), e in Italia, Francia o Germania le tutele sono maggiori.
 
-Le forme di precarietà formano un **PICNIC** senza tavolo:
+Le forme di precarietà, con la sigla **P-I-C-N** (un "picnic" a cui manca il finale):
 
 | Lettera | Forma | Cosa sapere |
 |---|---|---|
@@ -196,6 +197,8 @@ Le forme di precarietà formano un **PICNIC** senza tavolo:
 | **I** | **Interinali** | Attraverso agenzie; circa il <span class="c-dato">7%</span> |
 | **C** | **Chiamata** | Circa il <span class="c-dato">5%</span>, anche nel sociale a livello comunale |
 | **N** | **Nuovi indipendenti** | Vedi sotto |
+
+Il docente ricorda il vecchio mito dell'ascesa sociale (dal portinaio al vertice della banca [?]): oggi i figli non hanno più prospettive pari o migliori dei genitori.
 
 **I nuovi indipendenti.** Una volta erano architetti, avvocati, medici. Oggi sono anche il frutto dell'**esternalizzazione**: <span class="c-es">già negli anni '70 tecnici del suono e cameraman RSI aprivano una piccola ditta</span>, e chi li ingaggia non paga gli oneri sociali. In Ticino sono <span class="c-dato">28.000</span>, circa il <span class="c-dato">17%</span> della popolazione attiva. Sono <span class="c-def">eterodiretti</span>: dipendono da chi dà loro lavoro e sono i primi a saltare nelle crisi.
 
@@ -254,6 +257,7 @@ Non necessariamente: il diritto del lavoro svizzero è debole e i contratti poss
 
 ## Collegamenti
 
+- **Lezione 02 (capitalismo):** Harari e la fiducia nel futuro come motore del capitalismo.
 - **Lezione 05 (neoliberismo):** Thatcher e Reagan, deregolamentazione e fisco a favore dei ricchi.
-- **Lezione 06 (origini e contraddizioni del capitalismo svizzero):** consegna del video e punto di partenza del seminario.
-- **Da approfondire:** il modulo sui mondi del lavoro riprenderà il tema; il docente annuncia una futura lezione su imperialismo e debito.
+- **Lezione 06 (origini e contraddizioni del capitalismo svizzero, Oliver Galfetti):** consegna del video Nova Lectio e scheda del seminario.
+- **Lezione 08 (mercati del lavoro)** e **da approfondire:** il modulo sui mondi del lavoro riprenderà il tema; il docente annuncia una futura lezione su imperialismo e debito.

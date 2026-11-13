@@ -18,14 +18,15 @@ Il docente lo dice subito: non è una lezione di economia né di curve di domand
 
 Secondo il docente queste idee suonano a volte balzane e sono spesso intrise di ideologia. Il settore sociale e quello sanitario ne sono molto esposti, e non sempre in senso positivo. Fino a qualche decennio fa il ruolo dominante spettava ai giuristi; oggi pesa soprattutto il linguaggio degli economisti [?]. È un linguaggio opaco, a volte volutamente: dietro passano decisioni che ti toccano da vicino.
 
-La domanda di partenza è provocatoria:
+La domanda di partenza, nelle slide, è provocatoria:
 
-> Perché, in un mondo ricco, esistono ancora povertà e disuguaglianze così profonde? Perché lo Stato a volte interviene e altre volte dice di dover tagliare?
+> Perché, in un mondo ricco, esistono ancora povertà e disuguaglianze così profonde? Perché lo Stato a volte interviene con prestazioni e servizi, e altre volte dice di dover tagliare la spesa?
 
 Tre precisazioni del docente:
 
 - **Le disuguaglianze non sono solo materiali.** Contano anche l'accesso a servizi e reti e le lacune formative. Si può non essere poveri e non sapere come arrivare a un servizio, quindi a un diritto.
 - **Dietro una prestazione sociale c'è un diritto**, previsto da una legge che la collettività ha deciso di darsi.
+- **Non è solo un problema del Sud globale**: povertà e disuguaglianze crescono anche in Europa occidentale, Svizzera compresa.
 - <span class="c-tesi">Povertà, disoccupazione e inflazione non sono fenomeni naturali: nascono dalle attività umane e dal sistema economico, politico, sociale e culturale.</span>
 
 <span class="c-warn">I principi economici non sono la legge di gravità.</span> Il tasso di disoccupazione non è un dato univoco come <span class="c-es">il peso di un elefante o la temperatura di una stanza</span>: va interpretato. Tienilo a mente ogni volta che qualcuno ti sventola un numero.
@@ -61,7 +62,7 @@ I <span class="c-def">fattori della produzione</span> sono tre (tag mentale: **T
 | **Lavoro** | Risorse personali, forza lavoro | Lavoro minorile, salari di sussistenza o anche sotto; schiavitù nelle piantagioni di cotone |
 | **Capitale** | Macchinari, strumenti, soldi per avviare l'impresa | Massima libertà d'azione per chi lo possiede |
 
-A lezione è emersa la domanda: con quale filosofia si trattavano terra e operai? Risposta del docente: nessun rispetto particolare. La filosofia è quella del **liberismo**: massima libertà a chi anima la vita economica. I diritti economici sono ampi per chi può esercitarli; quelli civili e sociali restano scarsi, e il voto femminile non c'è.
+A lezione è emersa la domanda: con quale filosofia si trattavano terra e operai? Risposta del docente: nessun rispetto particolare. La filosofia è quella del **liberismo**: massima libertà a chi anima la vita economica. I diritti economici sono ampi per chi può esercitarli; quelli civili e sociali restano scarsi, e il voto femminile non c'è [?].
 
 ### E il lavoro sociale? "Improduttivo, ma necessario"
 
@@ -91,9 +92,9 @@ La <span class="c-def">mano invisibile</span>: ogni individuo, perseguendo il pr
 
 Attenzione al dettaglio che distingue i classici dai successori: <span class="c-tesi">per loro l'equilibrio non è garantito né indolore, perché due classi con interessi opposti si contendono il sovrappiù.</span> Il **conflitto capitale/lavoro** è parte del sistema. A seconda delle epoche vince l'una o l'altra parte. Tienilo a mente: i neoclassici lo cancelleranno.
 
-Da questa idea discendono le critiche attuali allo Stato sociale: non a caso i detrattori dicono **Stato assistenziale**, con connotazione negativa. <span class="c-warn">I classici però non erano oppositori dogmatici dello Stato: gli riconoscevano un ruolo utile</span>, come per l'istruzione.
+Da questa idea discendono le critiche attuali allo Stato sociale (slogan riportato nelle slide: «Lo Stato non deve intralciare la mano invisibile»): non a caso i detrattori dicono **Stato assistenziale**, con connotazione negativa. <span class="c-warn">I classici però non erano oppositori dogmatici dello Stato: gli riconoscevano un ruolo utile</span>, come per l'istruzione.
 
-Il mercato, poi, non sempre funziona. Esistono i <span class="c-def">fallimenti del mercato</span>. <span class="c-es">L'ambiente è il caso tipico: il mercato non **internalizza** i costi ambientali, cioè non li mette nei propri conti perché ridurrebbero i profitti, e li scarica sulla collettività.</span> Sono gli **effetti esterni**, ed è lì che deve intervenire lo Stato.
+Il mercato, poi, non sempre funziona. Esistono i <span class="c-def">fallimenti del mercato</span>. <span class="c-es">L'ambiente è il caso tipico: il mercato non **internalizza** i costi ambientali, cioè non li mette nei propri conti perché ridurrebbero i profitti, e li scarica sulla collettività.</span> Sono gli **effetti esterni**, ed è lì che deve intervenire lo Stato. Le slide lo legano a te: il tuo lavoro esiste anche perché la mano invisibile, da sola, non risolve i problemi di tutti.
 
 ### Le due impronte dei classici
 
@@ -180,7 +181,7 @@ Il ring dei classici, con capitale e lavoro agli angoli opposti, è sparito: res
 
 <span class="c-warn">Non sono sinonimi: all'esame non confonderle.</span> <span class="c-es">Nell'inserimento lavorativo si fissano criteri precisi (tot persone inserite in tot settimane o mesi) e l'attività viene misurata e confrontata con il suo costo.</span>
 
-**2. La colpevolizzazione dell'individuo.** Se tutto è scelta razionale, la tua condizione è colpa tua. <span class="c-es">Al sovraindebitato si dice: "hai fatto il passo più lungo della gamba", con consumi velleitari.</span>
+**2. La colpevolizzazione dell'individuo.** Se tutto è scelta razionale, la tua condizione è colpa tua: il discorso pubblico attribuisce la povertà a scarsa iniziativa personale e l'indebitamento a consumi velleitari. <span class="c-es">Al sovraindebitato si dice: "hai fatto il passo più lungo della gamba", con consumi velleitari.</span>
 
 Secondo il docente è una trappola in cui non devi cadere. Esiste una forma di dipendenza da consumo, ma l'indebitamento è anche funzionale alla crescita del sistema. E soprattutto <span class="c-tesi">tra le cause principali del sovraindebitamento non ci sono i consumi velleitari, ma le spese sanitarie (la cassa malati in primis), gli affitti e le imposte.</span>
 
@@ -197,7 +198,9 @@ Secondo il docente è un **ossimoro**: da un lato si chiede efficienza e conteni
 
 ### La tua sfida professionale
 
-> Voi operate in un sistema che parla il linguaggio neoclassico. Dovete conoscerlo per dialogare con le istituzioni e giustificare i fondi. La vostra sfida è difendere la complessità umana da un modello che tende a semplificare tutto in scelte razionali.
+Le slide chiudono così:
+
+> Voi operate in un sistema che parla il linguaggio neoclassico (efficienza, costo-beneficio). Dovete conoscerlo per dialogare con le istituzioni e giustificare i fondi. La vostra sfida è difendere la complessità umana da un modello che tende a semplificare tutto in scelte razionali.
 
 Conoscere la lingua dell'avversario, senza farti convincere che sia l'unica: è la tua guardia alta.
 

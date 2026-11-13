@@ -90,6 +90,10 @@ Società e economia · Sessione 12
 
 ## Seminario
 
+- **Harari** → crescita come dogma, credito, limiti naturali
+- **Monbiot** → neoliberismo = progetto politico (TINA)
+- **Chang** → lavoro = dignità; tipi di disoccupazione
+- **Fraser** → capitalismo cannibale, riproduzione sociale
 - **Filo conduttore** → concetti "naturali" = costruzioni ideologiche
 - **Criteri scritti** → completezza, struttura, espressione
 
@@ -107,6 +111,7 @@ Società e economia · Sessione 12
 | Defourny & Nyssens | crocevia | 2013 |
 | Adam | scala delle imprese | 2008 |
 | Marocchi | perimetro WISE | 2023 |
+| Tamò-Gafner / Avilés | docenti (ESS / impresa sociale) | 1.12.2025 |
 
 ### Parole chiave
 
