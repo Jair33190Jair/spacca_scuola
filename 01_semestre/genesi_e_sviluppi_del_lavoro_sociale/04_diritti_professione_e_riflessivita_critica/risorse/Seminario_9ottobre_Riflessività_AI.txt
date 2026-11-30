@@ -1,0 +1,204 @@
+[FONTE: Seminario_9ottobre_Riflessività_AI.pdf]
+
+Scuola universitaria professionale della Svizzera italiana
+Dipartimento economia aziendale, sanità e sociale
+
+SUPSI
+
+Seminario
+
+«Genesi e sviluppo del lavoro sociale»
+Indicazioni per l'esercizio di lettura
+critica
+
+Danuscia Tschudi
+
+9 ottobre 2025
+
+---
+
+SUPSI DEASS / Seminario «Genesi e sviluppo del lavoro sociale»
+
+Cosa significa lettura critica’?
+
+09/10/2025
+
+---
+
+(0°)
+
+SUPSI DEASS / Seminario «Genesi e sviluppo del lavoro sociale»
+
+La riflessività critica nel lavoro sociale/1
+
+«[Sue e Neal] Thompson propongono invece una riflessività critica che sia profonda e
+ad ampio raggio (sguardo critico in profondità e ad ampio raggio). Non a caso
+
+sostengono l’importanza di ritagliarsi del tempo, non solo per esaminare il proprio
+
+lavoro analiticamente, ma anche per farlo criticamente: attraverso uno sguardo critico.
+
+(Visentin, 2010, 2013).
+
+09/10/2025
+
+---
+
+SUPSI DEASS / Seminario «Genesi e sviluppo del lavoro sociale» 4
+La riflessivitaà critica nel lavoro sociale/2
+
+Secondo questo modello, la riflessività critica è un approccio alla pratica professionale.
+in cui:
+
+1. ci poniamo domande per andare alla ricerca di cosa c'è oltre la facciata delle
+situazioni che incontriamo, in modo da avere qualcosa in più che una conoscenza
+superficiale;
+
+2. teniamo conto dei processi sociali e politici che penalizzano gruppi di persone
+emarginate e rinforzano meccanismi di discriminazione e oppressione.
+
+Diventa quindi fondamentale che l'operatore, nell'esercizio della pratica professionale,
+
+stabilisca un equilibrio tra conoscenze teoriche e pratiche (Visentin, 2010, p. 158).
+
+---
+
+SUPSI Seminario Genesi e sviluppo del lavoro sociale
+
+Posso usare l'intelligenza artificiale nell'esercizio di lettura
+critica’?
+
+L'IA può essere utilizzata come uno strumento di supporto, non deve
+sostituire il proprio lavoro personale. Il suo uso va esplicitato e precisato.
+
+---
+
+SUPSI Seminario Genesi e sviluppo del lavoro sociale 6
+
+Esempi di supporti degli ausili tecnologici (p.es. IA)
+
+Contributi indiretti dell’IA (Université di Neuchàtel, n.d):
+
+* TIA fornisce ispirazione o idee iniziali sul tema trattato;
+
+* TIA è un supporto per raccogliere o organizzare materiali di ricerca (p.es.
+gestire le citazioni, organizzare la revisione della letteratura); verificare
+l'ortografia e la grammatica;
+
+* TIA fornisce un supporto per la traduzione ma poi il testo è riletto
+criticamente dall’autore/autrice e modificato.
+
+Contributi diretti:
+
+* generazioni di testi e idee incluse nel testo;
+
+* analisi e interpretazioni generate dall'|A.
+
+---
+
+SUPSI Seminario Genesi e sviluppo del lavoro sociale 7
+
+Aspetti a cui prestare attenzione nell'utilizzo dell’.A
+
+* L'IA non può essere l’unica fonte, I’IA può essere un supporto ma non
+sostituire il vostro lavoro di analisi. P.es. chiedere all'.A di condurre
+l’analisi di un corpus di testi in un lavoro di tesi è problematico poiché
+l’analisi di tali testi è parte integrante di un lavoro di tesi (Burri et al., 2024).
+
+* Verificare sempre le fonti fornite dall’|A.
+
+* Prestare attenzione all’utilizzo dell’IA rispetto alla legge sulla
+protezione dei dati (p.es. in caso di interviste nei quali si è garantito
+l'anonimato e la confidenzialità) e ai diritti d'autore. Caricare interi testi e
+dati protetti dalla proprietà intellettuale sull’IA potrebbe infrangere le
+norme legali in merito (Burri et al., 2024).
+
+---
+
+SUPSI
+
+Principi nell'uso dell.A
+
+«- L’IA dovrebbe aiutarti a pensare, non pensare al posto tuo. (...).
+
+- Usa l’IA in modo responsabile ed etico. Interagisci con gli strumenti di IA in modo
+critico, valutando attentamente i risultati generati e considerando potenziali bias,
+limiti e implicazioni etiche. (...).
+
+- Sei responsabile dei lavori che presenti.
+
+-  L’uso dell’.IA dev'essere dichiarato.»
+
+(Fornara, 2024, p. 7).
+
+---
+
+SUPSI Seminario Genesi e sviluppo del lavoro sociale 9
+
+Come si cita il supporto fornito dall’intelligenza artificiale’?
+
+Contributo dell’IA: «menzionarlo nell’introduzione del lavoro, in una nota a
+piè di pagina o nella metodologia. E° necessario indicare anche per cosa è
+stato utilizzato» (Fornara, 2024; cfr. anche Université de Neuchàtel, n.d).
+
+Esempio di contributo indiretto: « In questo lavoro ho utilizzato ChatGPT 40
+(Open Al, https ://chat.openai.com/chat) per correggere la versione in inglese
+dell'abstract».
+
+Esempio di contributo diretto: «L'immagine di pagina 5 è stata creata
+utilizzando Midjourney per visualizzare il concetto di economia circolare» in
+data 5 settembre 2025.
+
+(Fornara, 2024, p.6)
+
+---
+
+SUPSI
+
+Per approfondire
+
+Corso «Accompagnamento allo studio e ricerca bibliografica», non perdete la
+
+lezione del 17 ottobre sulla ricerca di fonti e sull'uso consapevole e critico dell’|À.
+
+10
+
+---
+
+SUPSI 11
+
+Bibliografia
+
+Burri, M.; Kaufmann, D. e Ostovan, N. (2024). “AI in economic research — A
+guide for students and instructors”. IRENE Policy Reports 24-03, IRENE Institut
+de recherches économiques, Université de Neuchatel;
+https://libra.unine.ch/entities/publication/ca2c198c-f96e-4487-a6af-
+5c224ee3bdc3/details
+
+SEDIFO (2024), lezione Insegnamento universitario inclusivo, 1.10.2024
+
+Fornara, F. (2024b). Intelligenza artificiale generativa nella formazione di base:
+possibili approcci e proposte di formulazione delle regole d’uso, SEDIFO
+SUPSI (2024), lezione Accompagnamento allo studio e ricerca bibliografica.
+Gestire le fonti nel lavoro scientifico, 1° e 8 ottobre 2024
+
+Thompson, N.; Thompson, S. (2008), The Critically Reflective Practitioner,
+Macmillan Education Elt
+
+Université di Neuchatel (n.d.), Guide sur le travail académique originale et
+l'intégrité scientifique,
+https://www.unine.ch/files/live/sites/systemsite/files/General/Plagiat/Plagiat_guid
+e_etudiants.pdf
+
+Visentin, M. (2010), «Orizzonti di lettura. Riflessività e Social Work". Sociologia
+e politiche sociali, vol. 13, 1/2010, pp.157-168).
+
+---
+
+SUPSI DEASS / Seminario «Genesi e sviluppo del lavoro sociale» 12
+
+Grazie per l’attenzione!
+
+danuscia.tschudi@supsi.ch
+tel. 058 666 61 79
+Ufficio 207

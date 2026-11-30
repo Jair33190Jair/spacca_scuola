@@ -1,0 +1,705 @@
+[FONTE: Traduzione_ita_Transformative eco-social work_Boetto_2017_def.pdf]
+
+ATTENZIONE: questa traduzione del testo “Boetto, H. (2017). A Transformative Eco-
+Social Model: Challenging Modernist Assumptions in Social Work. British Journal of Social 
+Work (2017) 47, 48–67’’ realizzata da R.Ricciardi con l’ausilio di uno strumento di 
+traduzione automatica è da considerarsi un documento di lavoro da utilizzare solo ed 
+esclusivamente nell’ambito del Modulo di Genesi e sviluppo del lavoro sociale per 
+comprendere meglio il testo originale in inglese, il quale fa stato. Tale traduzione non è da 
+diffondere in altri contesti e da usare per scopi altri rispetto a quanto esplicitato.  
+ 
+Un modello eco-sociale trasformativo: sfidare gli assunti 
+modernisti nel Lavoro sociale 
+Heather Boetto* 
+ 
+Abstract 
+ 
+Questo articolo sostiene la necessita di un cambiamento eco-sociale trasformativo nel 
+lavoro sociale per affrontare il paradosso più impegnativo della professione: le radici 
+moderniste intrinseche che contraddicono la base filosofica della pratica. La doppia 
+dipendenza tra lo stato sociale e il capitalismo industriale mette in luce il ruolo della 
+professione nel sostenere il modernismo e il suo contributo involontario all'uso improprio 
+della natura. Nel contesto di una crisi ambientale globale in accelerazione che colpisce in 
+modo sproporzionato i più poveri del mondo, un approccio alla pratica sensibile all’ambiente 
+non è mai stato così importante. Utilizzando un approccio incentrato sull’ecologia, questo 
+documento mira ad affrontare il paradosso della professione concettualizzando un modello 
+eco-sociale che sia congruente con le dimensioni ontologiche (essere), epistemologiche 
+(pensare) e metodologiche (agire) della pratica. Adottando una base filosofica distinta che 
+enfatizza l'olismo e l’interdipendenza, il lavoro sociale può costruire una base filosofica 
+coerente e promuovere un cambiamento trasformativo verso un ambiente più sostenibile. 
+ 
+Parole chiave: Filosofia, pratica professionale, teoria del lavoro sociale 
+ 
+Accettato: settembre 2016 
+ 
+Introduzione 
+Il cambiamento trasformativo all'interno del lavoro sociale da una visione antropocentrica a 
+una visione ecocentrica è fondamentale per affrontare gli impatti della crisi ambientale 
+globale (Gray e Coates, 2015). Questa concettualizzazione rappresenta un cambiamento 
+significativo nella consapevolezza del posto degli esseri umani nel mondo naturale e sfida la
+
+---
+
+base ontologica convenzionale del lavoro sociale. Bell (2012) sostiene che la professione 
+continui a fare eccessivo affidamento sui paradigmi convenzionali del lavoro sociale 
+tradizionale, che affondano le loro radici nel positivismo e nel modernismo. Essa sostiene 
+inoltre che l’incoerenza tra i fondamenti ontologici del lavoro sociale e molti dei suoi concetti 
+epistemologici, come gli approcci anti-oppressivi e critici, rappresenti una contraddizione 
+fondamentale nella concettualizzazione della base filosofica della professione. Basandosi 
+sull'analisi di Bell (2012), si sostiene che un approccio alla pratica incentrato sull'ecologia 
+fornisce il cambiamento trasformativo necessario per affrontare le incongruenze con gli 
+assunti modernisti prevalenti, che contribuiscono inavvertitamente all'uso improprio della 
+natura. Questo articolo mira ad affrontare il paradosso della professione concettualizzando 
+un modello eco-sociale trasformativo che sia congruente nelle dimensioni ontologiche 
+(essere), epistemologiche (pensare) e metodologiche (agire) della pratica. È opinione comune 
+a livello mondiale che sia in atto una crisi ambientale caratterizzata da un aumento delle 
+emissioni di gas serra che sta causando un innalzamento senza precedenti delle temperature 
+e una maggiore variabilità climatica (IPCC, 2014). Altri fattori ambientali preoccupanti 
+includono: l'aumento dell'inquinamento, la perdita di habitat, l'estinzione di specie e la 
+crescita della popolazione mondiale (UNEP, 2014). Il Millennium Ecosystem Assessment 
+(2005) ha rilevato che circa il 60% degli ecosistemi mondiali è utilizzato in modo non 
+sostenibile, con conseguenze drastiche per il futuro e la qualità dell'esistenza umana, 
+l’approvvigionamento alimentare e idrico, la regolazione del clima, la qualità dell'aria e le 
+attività ricreative. La soluzione a questo problema mondiale risiede in un cambiamento 
+trasformativo (Gray e Coates, 2015; Peeters, 2012), che comporta un riorientamento 
+fondamentale delle percezioni antropocentriche del mondo verso una visione olistica e 
+interdipendente dell'uomo come parte del mondo naturale. Secondo Boetto e Bowles (2017), 
+il cambiamento trasformativo comporta anche un allontanamento dagli attuali stili di vita 
+consumistici, dannosi per l'ambiente naturale, verso stili di vita incentrati sulla sostenibilità e 
+sull'armonia con I‘ambiente naturale. Come molte discipline e professioni, anche il lavoro 
+sociale potrebbe essere parte di questa soluzione. 
+Verso una definizione di lavoro sociale ecologico 
+Il lavoro sociale che tiene conto dell'ambiente naturale è stato associato a vari termini per 
+distinguerlo dalla pratica convenzionale, tra cui lavoro sociale verde (Dominelli, 2012), lavoro 
+sociale ambientale (Gray ef al., 2013), lavoro socioecologico (Peeters, 2012) e prospettiva 
+ambientale olistica (Gray e Coates,2015). Sebbene gli autori abbiano opinioni diverse su 
+quale nome sia più appropriato, il loro incentivo comune complessivo è quello di identificare 
+una pratica che trascenda il tradizionale approccio socioambientale per porre l'ambiente 
+naturale al centro della professione. Ai fini del presente documento, per ambiente naturale si 
+intende un ambiente organico costituito dalle relazioni all'interno e tra gli organismi viventi, 
+compresi gli esseri umani e qualsiasi singolo elemento dell'ambiente naturale, come l'acqua, 
+l'aria, suolo, le piante o gli animali, nonché una serie di habitat collettivi ed ecosistemi 
+presenti nei parchi, nei giardini, nelle fattorie e nelle aree selvagge (Maller et al.,2005). 
+Sebbene l'ambiente naturale sia spesso idealizzato, persino romanticizzato, per la sua
+
+---
+
+bellezza, il presente documento riconosce anche gli aspetti più oscuri dell'ambiente naturale, 
+tra cui gli effetti delle malattie e delle catastrofi naturali su tutti gli organismi viventi. Molti 
+autori concordano sul fatto che il lavoro eco-sociale sia più di un semplice complemento o 
+ampliamento degli approcci esistenti nel campo del lavoro sociale (Gray e Coates, 2015). Si 
+sostiene che il semplice fatto di aggiungere l'ambiente naturale agli approcci esistenti nel 
+campo del lavoro sociale sostenga il paradigma modernista dominante, che contribuisce 
+inevitabilmente allo sfruttamento dell'ambiente naturale. Al contrario, il lavoro eco-sociale 
+comporta un cambiamento paradigmatico nella comprensione del posto dell'uomo nel 
+mondo naturale (Besthorn, 2002; Coates, 2003). Al centro di questo cambiamento o 
+trasformazione c'è la comprensione che la Terra è un'entità olistica costituita da 
+interconnessioni tra organismi viventi all'interno di un sistema molto più ampio (Coates et al., 
+2006). 
+Sebbene siano evidenti alcuni progressi nella definizione del lavoro eco-sociale, molti di essi 
+non hanno comportato un cambiamento paradigmatico che fornisca una chiara alternativa agli 
+attuali approcci modernisti nel lavoro sociale. Attingendo da diversi autori, il modello eco-
+sociale discusso in questo documento cerca di riflettere sulle caratteristiche che favoriscono 
+il cambiamento trasformativo, tra cui: 
+- 
+adozione di una visione olistica del mondo, che percepisce ogni aspetto della vita 
+come interconnesso all'interno di un sistema molto più ampio, come riflesso nelle 
+prospettive indigene; 
+- 
+promuovere la cittadinanza globale nell'ambito del lavoro sociale, che riflette 
+l'apprezzamento per la diversità culturale e i contributi apportati al lavoro sociale dal 
+Sud del mondo; 
+- 
+adottare valori ecologici fondamentali all'interno della professione in relazione alla 
+sostenibilità e alla decrescita;  
+- 
+riconsiderare la concezione di benessere per promuovere attributi olistici, ambientali e 
+relazionali;  
+- 
+ampliare le attività degli assistenti sociali, compreso il lavoro legato all'ambiente a 
+livello personale, individuale, collettivo, comunitario e politico. 
+Verso un modello di lavoro socio-ambientale 
+Il lavoro eco-sociale ha recentemente ottenuto una notevole attenzione all'interno della 
+professione e sono stati sviluppati vari approcci che enfatizzano degli aspetti del lavoro eco-
+sociale proposti da autori contemporanei. Questi approcci hanno esplorato aree specifiche 
+del lavoro eco-sociale, tra cui l'eco spiritualità indigena (Coates et al., 2006), lo sviluppo 
+sostenibile (Peeters, 2012), l’ecologia profonda (Besthorn, 2002), la giustizia ambientale 
+(Dominelli, 2013), la cittadinanza globale (Boetto e Bell, 2015) e il recupero post-catastrofe 
+(Dominelli, 2015; Ku e Ma, 2015). Le caratteristiche comuni tra questi approcci iniziano con il 
+riconoscimento della crisi ambientale e del legame interdipendente che questa ha con la 
+salute e il benessere umani e il futuro dell'esistenza umana (Boetto e Bowles, 2017; Gray et 
+al., 2013). È significativo che l'ideologia economica prevalente sotto forma di neoliberismo,
+
+---
+
+che promuove il libero mercato e le strategie di profitto, sia criticata per aver causato il 
+degrado ambientale attraverso l’uso insostenibile delle risorse naturali della Terra (Coates, 
+2003; Coates et al., 2006). Altre caratteristiche chiave di questi approcci includono: una 
+comprensione olistica del mondo naturale (Besthorn, 2002; Coates, 2003), approcci basati 
+sulla comunità e contestualizzati culturalmente (Dominelli, 2015; Ku e Ma, 2015), un 
+approccio teorico critico e anti-oppressivo (Dominelli, 2013, Nähri, 2004), una base di valori 
+ambientali/ecologici e di giustizia sociale (Dominelli, 2013; Peeters, 2012) e pratiche 
+emancipatorie e azioni sociali (Boetto e Bell, 2015; Nähri, 2004). Queste caratteristiche 
+forniscono una base da cui sviluppare un modello eco-sociale che tenga conto delle realtà 
+pratiche dell'interazione quotidiana con individui, gruppi e comunità. Un'altra caratteristica 
+degna di nota è la critica mossa da Coates (2003) sulle origini del lavoro sociale. Coates 
+(2003) non solo critica l'ideologia economica prevalente del neoliberismo come molti altri 
+autori, ma sostiene inoltre che la professione abbia sostenuto il neoliberismo e contribuito 
+allo sfruttamento della natura aiutando le persone ad adattarsi ed a partecipare a una società 
+in cui il modello economico dominante è incentrato sui valori neoliberisti dell'individualismo 
+e della competizione. Coates (2003) identifica la co-dipendenza tra il lavoro sociale e lo stato 
+sociale come un dilemma importante per la professione, la cui missione contemporanea è in 
+contrasto con gli obiettivi capitalisti industrialisti. Questa analisi corrisponde alle critiche 
+mosse da Bell (2012) riguardo all'incoerenza tra la base ontologica del lavoro sociale fondata 
+sul modernismo e molti dei concetti epistemologici del lavoro sociale. Questi autori 
+evidenziano un importante paradosso nella professione, che sfida il lavoro sociale a 
+considerare un cambiamento trasformativo e a conciliare i problemi intrinsechi associati ai 
+presupposti modernisti. 
+Un modello eco-sociale trasformativo 
+Il modello eco-sociale proposto (vedi Figura 1) descrive la base ontologica come elemento 
+centrale della pratica del lavoro sociale. Questa base ontologica rappresenta l'aspetto 
+"essere" del lavoro sociale e si riferisce agli aspetti relativi al "sé", tra cui la visione del mondo, 
+le convinzioni e gli atteggiamenti del professionista. Il cerchio centrale rappresenta la base 
+epistemologica del lavoro sociale, ovvero l’aspetto "pensare". Questo aspetto riguarda 
+l'applicazione delle conoscenze professionali, dei valori e dell'etica per informare un 
+approccio di pratica eco-sociale. Infine, il cerchio esterno rappresenta la base metodologica 
+o l'aspetto "fare" del lavoro sociale. Questo aspetto è forse meno articolato nella letteratura 
+sul lavoro eco-sociale e si riferisce alle azioni, agli interventi e alle strategie utilizzate 
+nell'interazione quotidiana con gli individui, le famiglie e le comunità.
+
+---
+
+Figura 1: Lavoro eco-sociale trasformativo 
+Essere: identità come interconnessione con la natura (cerchio interno) 
+La dimensione personale (vedi Figura 1) del modo in cui comprendiamo e ci relazioniamo con 
+l’ambiente naturale è fondamentale per un approccio eco-sociale trasformativo alla pratica. 
+Inevitabilmente, la nostra ontologia o "essere", costituita da morale, credenze e atteggiamenti 
+personali, influenza il nostro comportamento e il nostro approccio alla pratica professionale. 
+Il nostro atteggiamento nei confronti dell'ambiente naturale, compreso ciò in cui crediamo, 
+ciò che proviamo e la nostra esperienza con il mondo naturale, influenzerà la nostra 
+interazione con gli individui, le famiglie e le comunità, ovvero il nostro senso di appartenenza 
+o identità come esseri interconnessi con il mondo naturale sarà evidente nella pratica. Per 
+coloro che vivono in ambienti altamente urbanizzati o impoveriti, dove le opportunità di 
+entrare in contatto con gli aspetti positivi della natura possono essere limitate, un 
+apprezzamento critico fondamentale dell'interconnessione tra l'umanità e il mondo naturale 
+potrebbe essere sufficiente.  
+Se siamo consapevoli dell'interconnessione tra l'umanità e il mondo naturale, è più probabile 
+che l'ambiente naturale venga integrato nella pratica. Man mano che il nostro rapporto con 
+l'ambiente naturale si rafforza e la nostra comprensione matura, arriveremo a riconoscere noi 
+stessi come parte di un mondo olistico in cui il nostro benessere dipende dal benessere 
+collettivo degli altri. L'impatto che le nostre scelte di vita hanno sull'ambiente naturale e sulle 
+persone di tutto il mondo sarà messo in discussione, come ad esempio i nostri 
+comportamenti di acquisto e di consumo. Le nostre sfere personali e professionali 
+potrebbero quindi iniziare a fondersi e riflettere una nuova riverenza per l'ambiente naturale. 
+L’ecofemminismo fornisce una piattaforma per la costruzione di una nuova ontologia 
+nell'ambito del lavoro sociale. Le ecofemministe, come Plumwood (2002), contestano il
+
+---
+
+dualismo che si è creato tra le persone e l’ambiente naturale e sostengono la fusione del "sé" 
+con il mondo naturale. Plumwood sostiene inoltre che più giustifichiamo la nostra 
+separazione dalla natura per motivi economici e di altro tipo, meno siamo in grado di 
+rispondere alla crisi ambientale. Cioè, quando ci collochiamo al di fuori del mondo naturale, 
+perdiamo la nostra connessione e la nostra relazione reciproca con l'ambiente naturale 
+attraverso una cultura di dominio. Attingendo dall'ecofemminismo, è essenziale che la 
+professione elimini non solo il dominio sulla natura, ma anche la caratteristica gerarchica di 
+molte relazioni umane. Autori di lavoro sociale, come Bell (2013), Besthom e McMillen (2002) 
+e Norton (2012), sostengono l'integrazione di queste idee nel lavoro sociale. Influenzato 
+dall'ecologia profonda, Besthorn (2002) sostiene una visione olistica del sé, che si riferisce a 
+una connessione profondamente personalizzata e spirituale con l'ambiente naturale. Questo 
+approccio olistico presenta analogie con la visione del mondo indigena, che Baskin (2015) 
+descrive come una connessione tra le persone, le comunità, il creato, il Creatore e il mondo 
+spirituale. In Australia, una connessione olistica e spirituale con il mondo naturale era una 
+parte centrale di molti sistemi di credenze tradizionali (Green e Baldry, 2008). In qualità di 
+custodi della terra, le popolazioni indigene di tutto il mondo generalmente prendevano sul 
+serio la cura del territorio e utilizzavano pratiche relazionali, rinnovabili e sostenibili per tutti 
+gli organismi viventi. Questa visione olistica del mondo offre agli assistenti sociali 
+l’opportunità di adottare una base ontologica più ampia che coinvolge una 
+concettualizzazione del "sé" come parte relazionale di un sistema molto più grande. 
+Pensare/riflettere: conoscenze e valori professionali (cerchio centrale) 
+Costruire una base epistemologica congruente con la nostra base ontologica è essenziale per 
+un approccio trasformativo al lavoro eco-sociale.  
+Tabella 1. Elementi epistemologici per il lavoro eco-sociale 
+Elementi eco-sociali 
+Trasformazioni pratiche per gli assistenti 
+sociali 
+Giustizia ecologica 
+Concettualizzare la giustizia in una 
+prospettiva olistica e 
+riconoscerne l'importanza per tutti gli 
+organismi viventi; 
+Riconoscimento degli impatti sproporzionati 
+della crisi ambientale sui cittadini più poveri 
+del mondo 
+Alfabetizzazione ecologica 
+Conoscenza e comprensione dei sistemi 
+naturali, dell'ecologia e del posto dell'uomo 
+nel mondo naturale; 
+conoscenza di come 
+promuovere e sostenere ecosistemi sani 
+ecosistemi; 
+comprensione della crisi ambientale, 
+comprese le attività umane che hanno 
+contribuito a tale crisi.
+
+---
+
+Prospettive indigene 
+Imparare dalle culture indigene tradizionali a 
+vivere in armonia con Il mondo naturale, 
+basato su credenze spirituali, olismo, 
+collettivismo e connessione con la terra 
+Riconoscimento del fatto che le culture 
+indigene tradizionali hanno sviluppato una 
+conoscenza approfondita della terra e 
+hanno utilizzato molte pratiche sostenibili 
+dal punto di vista ambientale che sono 
+andate perdute a causa delle invasioni 
+europee. 
+Ecofemminismo 
+Comprensione delle connessioni tra il 
+dominio della 
+natura e lo sfruttamento delle donne, in gran 
+parte derivante 
+dalle strutture patriarcali della società; 
+riconoscimento dell’interazione tra 
+l'ambiente e | più ampi sistemi 
+sociali e politici che causano sfruttamento, 
+svantaggi e relazioni 
+di potere ineguali. 
+Prospettive globali e di cittadinanza 
+Riconoscimento dei contributi apportati al 
+lavoro sociale dal 
+Sud del mondo, comprese nuove 
+prospettive sulla pratica 
+micro e macro e sul rapporto tra di esse; 
+comprendere gli effetti sproporzionati della 
+crisi ambientale sui 
+più poveri del mondo, che si trovano 
+principalmente nel Sud 
+del mondo. 
+Riconoscere che i comportamenti delle 
+persone nel Nord del 
+mondo sono in gran parte responsabili delle 
+ingiustizie ambientali 
+nel Sud del mondo; 
+riconoscere che le attività e gli interventi di 
+assistenza sociale hanno un impatto locale 
+e globale sulla vita delle persone. 
+Sostenibilità e decrescita 
+Concettualizzare lo sviluppo sostenibile in 
+modo olistico per includere 
+giustizia ecologica; 
+riconoscimento che le risorse ecologiche 
+sono limitate; 
+riconoscimento che il consumo eccessivo e 
+la sovraproduzione
+
+---
+
+nelle economie industrializzate e in via di 
+industrializzazione stanno esaurendo le 
+risorse naturali della Terra. 
+ 
+La base epistemologica di un modello eco-sociale coinvolge la dimensione "pensante” della 
+pratica (vedi Figura 1). Essenzialmente, un modello eco-sociale richiede l'applicazione di 
+conoscenze e valori professionali che informano il nostro approccio e rendono la pratica 
+significativa, aiutando a comprendere e organizzare informazioni complesse. La Tabella 1 
+fornisce una sintesi di come la conoscenza e i valori possono essere utilizzati per informare 
+una base epistemologica per la pratica eco-sociale. 
+Conoscenze professionali  
+I gruppi indigeni forniscono una preziosa critica delle conoscenze moderniste e positiviste 
+contemporanee nel campo del lavoro sociale, che la professione farebbe bene ad accettare 
+con umiltà e ad applicare allo sviluppo di un modello eco-sociale. Gli autori indigeni di lavoro 
+sociale (Hart, 2015; Baike, 2015) affermano che il lavoro sociale non è riuscito a decostruire e 
+decolonizzare adeguatamente le sue radici moderniste basate sui valori dell'individualismo, 
+del dominio e dell'avidità. Sebbene molti assistenti sociali non indigeni siano sensibili alle 
+questioni legate alla colonizzazione e al modernismo all'interno della professione, molti non 
+hanno una visione approfondita dei sottili processi di colonizzazione istituzionale che 
+avvengono oggi all'interno della professione. A causa della preferenza per approcci 
+modernisti e antropocentrici alla pratica, tutto ciò che non è occidentale, come i modi 
+indigeni di conoscere e guarire, è spesso emarginato o considerato come fonte secondaria di 
+conoscenza (Coates et al., 2006: Hart, 2015). Si raccomanda agli assistenti sociali di 
+esaminare la funzione del privilegio bianco e della colonizzazione all'interno della professione 
+al fine di decolonizzarla attivamente (Bennett, 2015). Queste critiche forniscono una 
+validazione per lo sviluppo di un modello eco-sociale che sfida gli approcci positivisti 
+dominanti alla pratica e accetta una base di conoscenza distinta che include la valorizzazione 
+delle conoscenze indigene. Il concetto di benessere è messo in discussione anche dagli 
+scrittori indigeni, che dichiarano che le concezioni individualistiche e moderniste del 
+benessere umano sono carenti di elementi spirituali, comunitari e collettivi (Hart, 2010; 
+Sterling-Collins, 2015). Secondo Gamble (2012), il termine "benessere" è così radicato nel 
+lavoro sociale a livello di politiche globali e locali, come nella definizione globale di lavoro 
+sociale adottata dalla Federazione Internazionale degli Operatori Sociali (IFSW e IASSW, 
+2014), che è necessaria una comprensione più solida del benessere umano. Gamble (2012) 
+concettualizza un modello per migliorare il benessere nel lavoro sociale, che include 
+dimensioni ambientali, sociali, politiche ed economiche. Hirvilammi e Helne (2014) mettono 
+ulteriormente in discussione il paradigma dominante che associa il benessere al grado di 
+ricchezza di un individuo, sottolineando la contraddizione che ciò comporta con la 
+sostenibilità ambientale. Questi autori propongono un modello che associa la sostenibilità 
+agli elementi dell'avere, del fare, dell'amare e dell'essere. Questo modello sfida le 
+concettualizzazioni dominanti del benessere radicate nella prosperità economica individuale
+
+---
+
+e sostiene un cambiamento di paradigma che riconosca una forma di benessere relazionale 
+che sia sostenibile dal punto di vista ambientale. Inoltre, l'ecofemminismo consente anche al 
+lavoro sociale di esaminare le strutture politiche, sociali ed economiche oppressive che 
+causano lo sfruttamento delle donne e della natura come parte della base epistemologica 
+della professione (Besthorn e McMillan, 2002). L'ecofemminismo unisce i movimenti 
+ecologici e femminili identificando le connessioni tra il dominio sulla natura e lo sfruttamento 
+delle donne, in gran parte dovuto alle strutture patriarcali della società (Warren, 1996). Ad 
+esempio, Alston (2013) discute la ridotta capacità delle donne bangladesi di riprendersi dai 
+disastri a causa delle strutture patriarcali legate alla mancanza di diritti di proprietà, alle 
+opportunità decisionali e ai matrimoni precoci forzati. Più in generale, gli approcci critici e 
+anti-oppressivi mettono in discussione le disuguaglianze strutturali relative alla cultura, al 
+genere, alla povertà e alla distribuzione ineguale delle risorse per fornire spiegazioni 
+alternative alla crisi ambientale (Dominelli, 2012). Questo approccio critico e anti-oppressivo 
+considera la natura strutturale e politica delle questioni relative alla crisi ambientale, 
+compreso il dominio e il controllo esercitato dai gruppi potenti su quelli meno potenti. 
+Infine, la sfida per il lavoro sociale è quella di stare al passo con i nuovi sviluppi nel più ampio 
+ambito della ricerca relativa all'ecologia e alla crisi ambientale, integrando al contempo 
+queste informazioni nella pratica professionale del lavoro sociale. Jones (2013) sostiene che 
+un approccio veramente trasformativo al lavoro eco-sociale implica la conoscenza ecologica 
+o “eco-alfabetizzazione". L'eco-alfabetizzazione comprende la conoscenza delle relazioni 
+interdipendenti tra gli organismi viventi, la comprensione di come sostenere e promuovere 
+ecosistemi sani e la comprensione di come l'attività umana abbia contribuito alla crisi 
+ambientale. Questa comprensione olistica del mondo naturale favorisce la consapevolezza 
+ecologica, che considera gli esseri umani come parte del mondo naturale (Besthorn, 2002). 
+Insieme, questi elementi forniscono un punto di partenza, compresi alcuni principi, per la 
+formazione di un modello eco-sociale trasformativo. 
+Valori professionali 
+L'adozione di valori relativi alla sostenibilità nell'ambito del lavoro sociale è fondamentale per 
+un cambiamento trasformativo all'interno della professione (Gray e Coates, 2015). Lo 
+sviluppo sostenibile si riferisce allo "sviluppo che soddisfa i bisogni del presente senza 
+compromettere la capacità delle generazioni future di soddisfare i propri bisogni" (WCED, 
+1987, capitolo 2). Questa definizione ha incontrato molta resistenza da parte degli attivisti 
+che sostengono che i governi e i gruppi imprenditoriali del Nord del mondo enfatizzano 
+eccessivamente e sfruttano lo sviluppo economico a scapito di questioni più ampie relative 
+alla sostenibilità, come la povertà globale, la giustizia sociale e il depauperamento 
+dell'ambiente naturale (Blewitt, 2015). Ciononostante, Peeters (2012) fornisce un'analisi 
+approfondita dei principi dello sviluppo sostenibile, tra cui il rispetto dei limiti ecologici, la 
+priorità alle persone in situazione di povertà e il rispetto della diversità, che secondo lui sono 
+rilevanti per la missione del lavoro sociale. Il concetto di decrescita integra la sostenibilità 
+sottolineando la necessità di ridurre la sovrapproduzione e il consumo eccessivo di beni. La
+
+---
+
+decrescita riconosce che la crescita economica non può continuare all'infinito in un 
+ambiente finito (Ife, 2013). La decrescita sfida le strutture industriali e capitalistiche 
+internazionali e aiuta il lavoro sociale a correggere la sua codipendenza dall'industrialismo. I 
+valori del lavoro sociale che enfatizzano il collettivismo sono particolarmente importanti per 
+lo sviluppo di un modello eco-sociale. Il collettivismo è una filosofia che considera il gruppo 
+di appartenenza come di primaria importanza e i cui membri lavorano in modo cooperativo 
+per il bene comune del gruppo, invece che per soddisfare sé stessi (Ife, 2013). Questo 
+approccio riduce l'enfasi sulle aspirazioni individuali, sugli imperativi economici per il 
+successo e sulla competizione, che sono plasmati dalle strutture neoliberiste e capitaliste e 
+criticati poiché causano il degrado ambientale attraverso l'uso insostenibile delle risorse 
+naturali della Terra (Coates, 2003; Ife, 2013). Probabilmente, molti dei valori individualistici e 
+antropocentrici del lavoro sociale, come l'avidità personale e l'indipendenza, sono in 
+contrasto con una visione collettiva del mondo e rischiano di sfruttare i gruppi meno potenti e 
+gli organismi viventi (Gray e Coates, 2015). Tuttavia, se contrapposti a valori collettivi, come la 
+giustizia ecologica e la cittadinanza globale, il bisogno di benessere individuale e comunitario 
+può essere controbilanciato. 
+Il lavoro sociale opera in una comunità globale in cui molti dei cittadini più poveri del mondo 
+sopportano il peso degli impatti ambientali associati agli effetti dannosi delle società 
+industriali privilegiate. Ad esempio, la più grande compagnia mineraria del mondo, BHP 
+Billiton, ha causato una fuoriuscita di petrolio nel Golfo del Messico nel 2010, provocando 
+ingenti danni agli habitat marini e faunistici, alle industrie locali della pesca e del turismo e la 
+morte di undici persone (Lakhani, 2015). Come suggeriscono Hawkins e Knox (2014), 
+diventare cittadini globali significa spostare l'attenzione da una prospettiva individualista a 
+una prospettiva mondiale, il che richiede uno sforzo attivo per combattere il controllo delle 
+potenti corporazioni e rendere il mondo un luogo più giusto e umano. Dominelli (2010) 
+sostiene inoltre che le azioni locali intraprese dagli assistenti sociali nel Nord del mondo 
+possono avere effetti deleteri sulle persone che vivono nel Sud del mondo, il che significa che 
+i comportamenti e le decisioni degli assistenti sociali nella pratica quotidiana, come la 
+decisione di esternalizzare o acquistare risorse dai mercati internazionali, possono sfruttare i 
+gruppi emarginati nei paesi più poveri. Gli operatori sociali hanno quindi la responsabilità di 
+consultare i gruppi svantaggiati e garantire che incorporino un approccio collettivo alla pratica 
+attraverso prospettive di giustizia globale ed ecologica nella pratica eco-sociale. 
+Ciononostante, il lavoro sociale "globale" è stato criticato per il suo imperialismo 
+professionale, in base al quale le teorie e le pratiche originate nel Nord del mondo sono state 
+trasferite in modo inappropriato al Sud del mondo (Midgley, 1981). Il diverso contesto 
+culturale del lavoro sociale nel Nord del mondo, basato su nozioni individualizzate dei bisogni 
+umani, in molti casi si sono rivelati in contrasto con le conoscenze locali e le esigenze delle 
+comunità del Sud del mondo. Hugman (2010) sostiene che, per affrontare le sfide associate al 
+lavoro sociale internazionale, è importante che il lavoro sociale nel Nord del mondo 
+riconosca i contributi che il Sud del mondo apporta allo sviluppo del lavoro sociale, compreso 
+l'apprezzamento della diversità e delle nuove prospettive sul rapporto tra pratica micro e
+
+---
+
+macro. Negli ultimi anni, la giustizia ecologica nel lavoro sociale è emersa come estensione 
+del termine spesso utilizzato di giustizia ambientale. La giustizia ecologica descrive una 
+visione profondamente incentrata sull'ecologia della correttezza e dell'uguaglianza e 
+riconosce l'importanza della giustizia per tutti gli organismi viventi all'interno di un mondo 
+naturale olistico e interdipendente (Melekis e Woodhouse, 2015). La giustizia ambientale è 
+criticata perché rappresenta una visione più antropocentrica della giustizia che favorisce gli 
+esseri umani come centro delle risorse naturali e destinatari dei suoi servizi. Sebbene 
+entrambi i termini condividano alcuni elementi comuni, ad esempio la distribuzione equa e 
+giusta delle risorse naturali del mondo indipendentemente dal reddito, dal background 
+culturale e dalla nazionalità di una persona, la giustizia ecologica è più radicale e sfida la 
+cultura industrialista e consumistica contemporanea che sfrutta l'ambiente naturale 
+(Besthorn, 2013). Impegnarsi per la giustizia ecologica piuttosto che per la giustizia 
+ambientale segna la differenza tra attuare un cambiamento trasformativo all'interno della 
+professione o semplicemente aggiungere l'ambiente naturale alle teorie e metodologie di 
+riferimento esistenti.  
+Fare: metodologie pratiche (cerchio esterno) 
+La base metodologica del lavoro eco-sociale implica il "fare" della pratica e si riferisce alle 
+azioni, agli interventi e alle strategie utilizzate dagli operatori sociali nell'interazione quotidiana 
+con individui, famiglie e comunità. La base metodologica dovrebbe essere coerente con i 
+fondamenti ontologici ed epistemologici e coinvolge le dimensioni personali, individuali, di 
+gruppo, comunitarie e politiche della pratica (vedi Figura 2). Quando le convinzioni personali si 
+basano sulla ricerca e l’analisi sociale, come il femminismo e la sostenibilità, la fusione dei 
+valori personali e professionali può rafforzare la pratica del lavoro sociale. Attingendo alla 
+teoria femminista, Pennell e Allen (1984) contestano la tendenza del lavoro sociale a separare 
+l'io personale da quello professionale e sostengono una minore demarcazione tra le 
+convinzioni femministe personali e la pratica professionale. Essi sostengono che la 
+separazione deliberata o la mancata integrazione delle convinzioni femministe personali con 
+la pratica professionale può avere risultati disastrosi nell'affrontare I ‘oppressione delle donne. 
+Allo stesso modo, in uno studio incentrato sulla sostenibilità, McKinnon (2013) ha riscontrato 
+una divisione tra convinzioni personali e comportamenti professionali tra gli operatori sociali 
+australiani pro-ambientalisti, in parte dovuta a barriere organizzative e preoccupazioni relative 
+all'imposizione delle loro convinzioni. L'integrazione delle convinzioni personali pro-ambientali 
+con la pratica professionale è coerente con una base ontologica olistica che riflette la 
+consapevolezza personale della relazione interconnessa tra l'umanità e il mondo naturale.
+
+---
+
+Figura 2: Dimensioni della pratica eco-sociale 
+Una riconcettualizzazione del concetto di benessere come parte della base epistemologica 
+del lavoro eco-sociale ha implicazioni per la base metodologica, in particolare per quanto 
+riguarda la micropratica. Ad esempio, nel modello relazionale di benessere di Hirvilammi e 
+Helne (2014), "avere" non riguarda solo un tenore di vita equo, ma anche il bisogno di risorse 
+naturali come acqua pulita e aria fresca, e materiali sostenibili per l’abbigliamento. "Amare" si 
+riferisce alla condivisione delle risorse e al bisogno di relazioni interdipendenti con altre 
+persone, comunità e natura. "Essere" implica la crescita personale verso l'autorealizzazione, 
+compresa la salute fisica ed emotiva, e il vivere in armonia con il mondo naturale. Infine, 
+"fare" implica l'impegno in attività responsabili che promuovono la sostenibilità, tra cui 
+un'occupazione significativa, l’istruzione e le attività ricreative. Riconcependo il benessere in 
+modo da includere gli aspetti ambientali, la pratica può essere ampliata per promuovere la 
+sicurezza e il benessere degli individui e di tutte le comunità. Mentre nel Nord del mondo si 
+enfatizza la pratica a livello micro che riflette nozioni individualistiche di benessere, nel Sud 
+del mondo il lavoro sociale è spesso esemplificato nella pratica macro basata su visioni 
+culturali del mondo incentrate sulla coesione comunitaria e l'armonia sociale. Hugman 
+(2010) delinea le interconnessioni tra gli approcci micro e macro sviluppati nel Sud del 
+mondo, in particolare negli approcci allo sviluppo sociale, e si oppone alla divisione binaria 
+tra approcci micro e macro nel Nord del mondo. È fondamentale che il lavoro sociale nel Nord 
+del mondo apprenda e apprezzi le conoscenze e l'esperienza pratica degli approcci basati 
+sulla comunità e radicati nella cultura del Sud del mondo (Hugman, 2010). Esempi di pratiche 
+di lavoro eco-sociale nel Sud del mondo sono stati particolarmente evidenti nel recupero dai
+
+---
+
+disastri ambientali, come la ricostruzione delle comunità di base nelle zone rurali della Cina 
+(Ku e Ma, 2015) e lo sviluppo delle capacità delle comunità in Thailandia (Busapathumrong, 
+2013). Questi approcci comportano la mobilitazione delle conoscenze e delle risorse presenti 
+nelle reti locali e la partecipazione dei residenti e delle organizzazioni locali ai processi 
+decisionali. La considerazione dei sistemi più ampi della società che influiscono sulla pratica 
+eco-sociale, comprese le dimensioni sociali e politiche, è una parte essenziale del 
+cambiamento trasformativo. Attingendo dall'ecofemminismo, gli autori contemporanei di 
+lavoro sociale sostengono che la professione ha la responsabilità di lavorare per cambiare le 
+attuali strutture sociali, politiche ed economiche delle società moderne e industrializzate, 
+che contribuiscono inavvertitamente allo sfruttamento della natura (Bell, 2013; Norton, 2012; 
+Besthorn e McMillen, 2002). Al fine di promuovere la pratica ecosociale, Besthorn e McMillen 
+(2002) sostengono che la professione debba "ritornare alle sue radici progressiste e attiviste e 
+ampliarle in modo significativo" (p. 228). Sebbene le dimensioni politiche della pratica siano 
+spesso trascurate nella pratica a causa dei vincoli organizzativi, è proprio questo livello di 
+pratica che può avere effetti di vasta portata sul miglioramento degli impatti della crisi 
+ambientale. Ciò è particolarmente rilevante per il lavoro eco-sociale perché i disastri 
+ambientali e il declino hanno un impatto sproporzionato sui cittadini più svantaggiati della 
+società (Alston, 2013: Dominelli, 2010). Un approccio eco-sociale trasformativo implica 
+anche un'azione a livello di gruppo e organizzativo. Ad esempio, nell'esplorare le strategie 
+delle persone anziane verso una vita olistica e sostenibile, Boetto e Bowles (2017) hanno 
+identificato tre temi comuni che riflettono un approccio personale, collettivo e politico alla 
+vita sostenibile. La dimensione collettiva riguardava la creazione di reti e comunità di pratica. 
+Questo tema coinvolgeva gruppi di persone che si riunivano per condividere idee, imparare gli 
+uni dagli altri e sostenersi a vicenda nelle loro azioni verso la sostenibilità. Il lavoro sociale 
+viene svolto principalmente in un contesto organizzativo e le opportunità di mettere in 
+discussione le attività organizzative che compromettono la cura e l'attenzione per l'ambiente, 
+nonché di promuovere la sostenibilità ambientale sono necessari (Boetto, 2026).
+
+---
+
+Tabella 2 Strategie di pratica eco-sociale
+
+Strategie di pratica eco-sociale
+
+Crescita personale verso la
+connessione con
+l'ambiente naturale
+
+Approccio olistico al
+benessere umano
+
+Sviluppo di comunità di
+pratica e cambiamento
+organizzativo
+
+Approcci basati sulla
+comunità e radicati
+nella cultura
+
+Identificare strategie all'interno della propria famiglia e del proprio
+nucleo familiare per ridurre le emissioni di gas serra
+
+Utilizzare sistemi economici alternativi per l'acquisto dei beni di
+prima necessità, ad esempio i sistemi di scambio locale (LETS) e i
+mercati contadini locali
+
+Impegnarsi nel volontariato in progetti locali di piantumazione di
+
+alberi Coinvolgere i figli, i nipoti o i bambini del vicinato in
+abilità di vita sostenibile e attività ricreative all'aperto Diventa
+
+membro di un gruppo ambientalista nella tua comunità locale
+comunità
+
+Aumenta la conoscenza e la comprensione dei modi tradizionali
+di sapere degli indigeni nella tua comunità locale
+
+Aumentare la conoscenza delle ingiustizie ecologiche e dell'impatto
+sul gruppi vulnerabili
+
+Ridefinire con le persone le caratteristiche considerate importanti
+per il benessere e la qualità della vita
+
+Ampliare l'accesso agli spazi all'aperto per gli individui e le
+famiglie al fine di ridurre l'isolamento e migliorare la salute
+emotiva
+
+Effettuare controlli domestici per aggiungere qualità ambientali
+positive e rimuovere i rischi ambientali
+
+Adottare l'uso di eco-terapie per affrontare | problemi vissuti dagli
+individui e dalle famiglie
+
+Fornire orientamento e formazione sulle pratiche per una vita
+sostenibile
+
+Difendere le persone che subiscono gli effetti diretti dei disastri
+ambientali e del degrado ambientale
+
+Aumentare l'accesso agli animali e l'uso delle terapie assistite
+can animali
+
+Collaborare con assistenti sociali che condividono gli stessi ideali e
+altri gruppi all'interno della propria comunità locale per sviluppare
+una task force per la pratica eco-sociale
+
+Organizza o unisciti a un gruppo femminile locale per creare una
+rete sociale e condividere pratiche di sostenibilità
+
+Partecipare al gruppo locale di permacultura o ecologista per
+scambiare conoscenze e idee
+
+Sviluppare partnership tra organizzazioni datrici di lavoro e
+organizzazioni amblentaliste per facilitare Il passaggio a
+pratiche sostenibili
+
+Sviluppare partnership con | servizi per le donne per
+sensibilizzare sull'impatto del cambiamento climatico sulle
+questioni di genere
+
+Sviluppa partnership con progetti locali di sicurezza alimentare
+nel quartieri urbani
+
+Costruisci alleanze con gruppi interprofessionali, tra cui scienziati
+ambientali, agricoltori e pianificatori ambientali
+
+Partecipare alle usanze e alle attività della comunità per
+sviluppare conoscenze locali e apprendimento Interculturale
+sulle pratiche e le prospettive di sostenibilità
+
+Identificare le esigenze della comunità e le priorità di sostenibilità
+coinvolgendo in modo paritario | residenti, le organizzazioni e |
+gruppi locali
+
+---
+
+Insieme, gli approcci multidimensionali discussi, che coinvolgono le dimensioni personale, 
+individuale, di gruppo, comunitaria e strutturale della pratica, rappresentano una via da 
+seguire per concettualizzare il "fare" della pratica eco-sociale. La figura 2 illustra la relazione 
+interconnessa tra queste dimensioni. Riconoscere l'interdipendenza tra le dimensioni 
+personale, individuale, collettiva, comunitaria e politica della pratica eco-sociale offre agli 
+assistenti sociali l'opportunità di identificare una serie di strategie che favoriscono il 
+cambiamento trasformativo all'interno della professione e della società in generale. Sebbene 
+siano già evidenti alcuni progressi nello sviluppo di strategie (cfr. ad esempio Gray et al., 2013; 
+Norton, 2012), l'integrazione dell'essere, del pensare e del fare, insieme ad esempi di buone 
+pratiche, è ancora necessario. La tabella 2 fornisce una raccolta di esempi che illustrano 
+come gli operatori sociali possano impegnarsi in attività personali, individuali, collettive, 
+comunitarie e politiche volte a un cambiamento eco-sociale trasformativo. Gli esempi 
+possono sovrapporsi su più dimensioni, riflettendo la relazione interconnessa tra i diversi 
+livelli di pratica.
+
+---
+
+Discussione 
+Una delle sfide più impegnative per il lavoro sociale nel promuovere un cambiamento eco-
+sociale trasformativo è riconoscere che i fondamenti ontologici della professione, basati su 
+presupposti modernisti, sono incongruenti con un approccio eco-sociale che mira a 
+proteggere l'ambiente naturale. Un approccio eco-sociale riconosce che la professione del 
+lavoro sociale è nata da radici industrialiste e capitaliste, ad esempio crescendo insieme agli 
+Stati sociali nazionalisti che sostengono le iniziative capitalistiche (Coates, 2005: Ife, 2013). 
+Ciò ha portato all'assunto intrinseco nel lavoro sociale che gli esseri umani governano il 
+mondo naturale, piuttosto che essere interdipendenti con esso (Coates, 2005), e presenta 
+un'incongruenza con il cambiamento trasformativo professionale in atto. L'istruzione è il 
+canale attraverso cui promuovere un cambiamento trasformativo nel lavoro sociale e richiede 
+un riorientamento fondamentale della base filosofica, compresi gli aspetti ontologici, 
+epistemologici e metodologici. Sebbene questo cambiamento paradigmatico rappresenti una 
+sfida sia per gli studenti che per gli insegnanti, l’apprendimento trasformativo e la 
+trasformazione della prospettiva (Mezirow, 1978) offrono una via da seguire per sviluppare un 
+quadro di riferimento diverso per comprendere la Terra come entità olistica e per agire a 
+favore di un ambiente più sostenibile. Tuttavia, anche un'integrazione di base dell'ambiente 
+naturale nell'educazione al lavoro sociale è ancora in fase di sviluppo. Secondo l’analisi dei 
+contenuti dei programmi di studio online di ventisette corsi di lavoro sociale australiani 
+condotta da Jones (2013), vi sono poche prove dell'inclusione dell'ambiente naturale o della 
+sostenibilità nei contenuti dei programmi di studio, ad eccezione di quattro università che 
+offrono una materia con riferimento specifico alla sostenibilità ambientale. Ciò indica la 
+necessita di un approccio sistemico allo sviluppo della formazione nel lavoro sociale al fine di 
+riconcettualizzare l’ambiente naturale con le aree di conoscenza fondamentali del lavoro 
+sociale. Pur riconoscendo il progresso compiuto dal lavoro sociale verso il riconoscimento 
+dell'ambiente naturale sia a livello internazionale che nazionale (cfr. ad esempio IFSW. IASSW 
+e ICSW, 2012), vale la pena sottolineare alcune lacune che si riscontrano anche all'interno 
+della professione. Un esempio di trascuratezza dell'ambiente naturale come questione 
+centrale per il lavoro sociale è la nuova definizione internazionale di lavoro sociale. Questa 
+nuova definizione essenzialmente ha eliminato il riferimento all' "ambiente" e sostituito con 
+"strutture" (IFSW e IASSW, 2014). Mentre il termine "ambiente" può essere interpretato come 
+riferito sia all'ambiente naturale che a quello sociale, il termine "struttura" non è altrettanto 
+adattabile a tale interpretazione. Questo cambiamento può essere visto come un passo 
+indietro dal punto di vista degli operatori sociali preoccupati per l'impatto iniquo della crisi 
+ambientale sui cittadini più poveri del mondo (Bowles et al., 2016). Il lavoro sociale nel Nord 
+del mondo viene svolto principalmente in un contesto organizzativo, in cui gli operatori sociali 
+dipendono dalle organizzazioni di servizi per l'occupazione, le risorse e la clientela (Healy, 
+2014). Il contesto organizzativo della pratica del lavoro sociale, radicato in concezioni 
+neoliberiste e manageriali del welfare, può creare ostacoli agli operatori sociali interessati a 
+modificare la loro pratica convenzionale. Le organizzazioni assistenziali sono sempre più 
+limitate dalla riduzione delle risorse e dei finanziamenti, il che può in ultima analisi ridurre la
+
+---
+
+capacità degli operatori sociali di esercitare la loro professione in modo ecologicamente 
+consapevole. Tuttavia, questa realtà pratica non è dissimile da altre sfide pratiche incontrate 
+dagli operatori sociali che riguardano l'adempimento degli impegni etici della professione. 
+Comprendendo l'influenza dell'ideologia economica conservatrice sulle organizzazioni di 
+servizi umani, gli operatori sociali possono iniziare a sviluppare strategie pratiche che 
+affrontino le sfide e creino opportunità per una pratica eco-sociale. 
+Conclusione 
+Questo articolo cerca di sovvertire il paradigma modernista dominante attraverso la 
+costruzione di un modello eco-sociale trasformativo per la pratica che enfatizza una base 
+ontologica, epistemologica e metodologica coerente. Sebbene sia riconosciuto che un 
+cambiamento di paradigma come questo richieda lo sforzo collettivo di studiosi e 
+professionisti del lavoro sociale, questo modello per la pratica rappresenta un punto di 
+partenza per contribuire al cambiamento trasformativo e affrontare il paradosso della 
+professione, le cui radici moderniste intrinseche contraddicono la base filosofica della 
+pratica. Adottando una base filosofica distinta che incorpora sostenibilità, olismo e 
+interdipendenza, un modello eco-sociale trasformativo rispetta le prospettive indigene e del 
+Sud del mondo e riconosce che le risorse ecologiche sono limitate. Il significato di benessere 
+viene riconcettualizzato per includere attributi sostenibili e relazionali. Infine, il "fare" del 
+lavoro eco-sociale richiede un'enfasi sull'attivismo all'interno della professione e 
+un'attenzione alle dimensioni personali, individuali, collettive, comunitarie e politiche della 
+pratica. Un tale cambiamento paradigmatico offre concettualizzazioni alternative agli 
+approcci modernisti e antropocentrici esistenti nel lavoro sociale, che incoraggiano un 
+cambiamento trasformativo verso un mondo più sostenibile. 
+ 
+Bibliografia 
+Vedi riferimenti bibliografici riportati nel testo originale in lingua inglese.
