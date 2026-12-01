@@ -46,15 +46,19 @@ Società e economia · Sessione 02
 - **Credito** → presente costruito a spese del futuro
 - **Premoderno** → torta fissa → poco credito → stagnazione
 - **Moderno** → progresso → fiducia → credito → sviluppo → fiducia
-- **Banche** → 10 prestati per 1 posseduto
-- **Capitale** → denaro e beni investiti nella produzione
-- **Smith** → egoismo = altruismo, win-win
-- **Bolle** → Mississippi, subprime
+- **Banche** → esempio di Harari: 10 prestati per 1 in cassa
+- **Capitale** → risorse investite nella produzione
+- **Smith** → reinvestimento → produzione e assunzioni → beneficio collettivo
+- **Bolle** → Mississippi (1719), immobiliare USA (2007)
 
 ## Capitale e Stato
 
-- <span class="c-tesi">Niente capitalismo senza Stato</span> → proprietà, crediti
+- <span class="c-tesi">Stato</span> → protegge proprietà e credito con sanzioni e tribunali
 - **Olanda > Spagna** → fiducia, rimborsi, tribunali
+- **Compagnie coloniali → Stato** → Indonesia (1800), India (1858)
+- **Calzolaio** → più profitti con paghe inferiori e orari più lunghi
+  - monopoli e cartelli → meno alternative per chi lavora
+  <!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 7, 13, 15 e 17. -->
 - **Rating di credito** → probabilità di ripagare
 - **Tasse dirette** → proporzionali
 - **Tasse indirette** → IVA, pesano di più sui poveri
@@ -82,7 +86,7 @@ Società e economia · Sessione 02
 | <span class="c-dato">Polanyi</span> | *La grande trasformazione* | 1944 |
 | Chang | *Kicking Away the Ladder* | — |
 | Kenny | *Getting Better* | — |
-| Harari | *Sapiens*, cap. 16 "Il credo capitalista" | 2017 (ed. Bompiani) |
+| Harari | *Sapiens*, cap. 16, *Il credo capitalista* | 2017 (ed. Bompiani) |
 | Weber | *L'etica protestante e lo spirito del capitalismo* | — |
 | Egoli / Johannesburg | Fondazione | 1886 |
 | VOC | Fondazione | 1602 |

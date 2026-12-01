@@ -43,28 +43,32 @@ Società e economia · Sessione 02
 - Inghilterra: rivoluzione agraria (XVII-XVIII sec.), terra e lavoro come fattori di produzione.
 - Problema iniziale: **mancanza di manodopera**.
 - <span class="c-tesi">"La forza è la levatrice di ogni vecchia società incinta di una nuova."</span>
-- Harari: circa 10 milioni di africani deportati, circa il 70% nello zucchero; "fredda indifferenza unita all'avidità".
+- Harari stima circa 10 milioni di africani deportati, di cui circa il 70% impiegato nelle piantagioni di zucchero. Parla di «fredda indifferenza unita all’avidità».
 - **Africa australe**: Egoli (<span class="c-dato">1886</span>), oro, indentured workers insufficienti → <span class="c-def">forcible commodification</span>: Bantustan, tassa sui neonati, esercito.
 
 ## Credito, fiducia, crescita (Harari)
 
-- Crescita: produzione pro capite da 550 (1500) a 8800 dollari.
-- Le banche prestano 10 dollari per ognuno posseduto: <span class="c-dato">90%</span> del denaro senza copertura.
+- Crescita secondo i dati citati da Harari: da 550 dollari annui pro capite nel 1500 a 8.800 all'epoca in cui scrive.
+- Esempio di Harari: 10 dollari prestati per uno in cassa, pari al <span class="c-dato">90%</span> dei depositi senza copertura in contanti.
 - <span class="c-tesi">Il credito costruisce il presente a spese del futuro: si regge sulla fiducia.</span>
 - Prima: torta fissa, gioco a somma zero, poco credito, stagnazione.
 - Cerchio: progresso → fiducia → credito → sviluppo → più fiducia.
-- **Adam Smith** (<span class="c-dato">1776</span>): egoismo è altruismo, *win-win*.
-- <span class="c-def">Capitale</span>: denaro e beni investiti nella produzione.
-- Bolle: Mississippi (1719) → perdita di credibilità francese → Stati Generali 1789; subprime; rischio debito studentesco USA (docente).
+- Per **Smith** (<span class="c-dato">1776</span>) il profitto privato può portare un vantaggio collettivo (*win-win*) se viene reinvestito e crea lavoro.
+- <span class="c-def">Capitale</span>: denaro, beni e risorse investiti nella produzione.
+- Bolle: Harari accosta Mississippi (1719) e immobiliare USA (2007). Il docente discute i subprime e cita il rischio legato al debito studentesco.
+<!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 7 e 17. trascrizione_02.txt, righe 87–100. -->
 
 ## Capitale e Stato
 
-- <span class="c-tesi">Non c'è capitalismo senza Stato</span>: garantisce proprietà e crediti; più un paese è sviluppato, più il legame è nascosto.
-- Olanda batte Spagna grazie alla fiducia (rimborsi, tribunali indipendenti); VOC (1602), azioni e borse.
-- Guerre per gli investitori: oppio (1840, HSBC), Egitto (1881), Grecia (Navarino, 1827).
+- La dottrina del libero mercato punta a ridurre imposte e regole. Per Harari, <span class="c-tesi">proprietà, crediti e fiducia dipendono dallo Stato</span>, anche attraverso sanzioni e tribunali.
+- L'Olanda batte la Spagna grazie a rimborsi puntuali e tribunali relativamente indipendenti. La VOC (1602) finanzia le conquiste vendendo azioni.
+- Gli Stati subentrano alle compagnie private in Indonesia (1800) e India (1858). Difendono gli interessi degli investitori anche nella prima guerra dell'oppio (1840), in Egitto dopo il rifiuto dei debiti esteri (1881) e a Navarino (1827).
+- Nel seminario si collega al commercio dell'oppio l'origine della banca HSBC [?].
+- Harari mette alla prova il *win-win*: il calzolaio può aumentare i profitti con paghe più basse e orari più lunghi. Monopoli e cartelli possono togliere ai lavoratori la possibilità di cambiare datore.
+<!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 12–13 e 15–17. trascrizione_02.txt, righe 11–41: HBC/HSDC. -->
 - **Rating di credito**: probabilità che un paese ripaghi.
 - Sogno americano come ideologia (docente): raro, spesso c'è eredità.
-- **Tasse dirette** proporzionali; **indirette** (IVA) pesano di più su chi guadagna meno; cassa malati svizzera quasi unica. "Il diavolo è nei dettagli."
+- **Tasse dirette** proporzionali. Le **indirette** (IVA) pesano di più su chi guadagna meno. Il docente cita la cassa malati svizzera e invita a leggere i dettagli delle proposte al voto.
 
 ## Progressista e distruttivo
 

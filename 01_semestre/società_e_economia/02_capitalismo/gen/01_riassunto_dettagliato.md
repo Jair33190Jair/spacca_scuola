@@ -10,11 +10,11 @@
 # Le contraddizioni del capitalismo
 Società e economia · Sessione 02 · 22 settembre 2025
 
-> Il capitalismo ci sembra il clima: c'è e basta. Questa lezione ti mostra che invece ha una data di nascita, una storia violenta e una forza produttiva enorme. Capirlo serve a chi farà lavoro sociale, perché è il terreno in cui crescono povertà, lavoro e cura.
+> Il capitalismo ha una storia violenta e una forza produttiva enorme. Capirlo aiuta a leggere tre temi del lavoro sociale: povertà, lavoro e cura.
 
 ## 1. Capitalismo o economia di mercato? Già la parola è una scelta
 
-La maggior parte degli economisti è **neoclassica** (la dominante, la vedrai meglio la settimana prossima) e non parla quasi mai di capitalismo: parla di <span class="c-def">economia di mercato</span>. La differenza non è di stile: "capitalismo" è un concetto legato all'analisi marxista. Il docente ricorda che ogni definizione dipende da chi la dà: sul capitalismo c'è anche <span class="c-dato">Max Weber</span>, *L'etica protestante e lo spirito del capitalismo*.
+I **neoclassici**, che rappresentano l'approccio dominante, parlano di <span class="c-def">economia di mercato</span>. Il concetto di capitalismo è legato all'analisi marxista. Il docente ricorda che ogni definizione dipende da chi la formula e cita anche <span class="c-dato">Max Weber</span>, autore di *L'etica protestante e lo spirito del capitalismo*.
 
 Per i neoclassici il mercato è uno stato quasi naturale, anche se va promosso:
 
@@ -23,11 +23,12 @@ Per i neoclassici il mercato è uno stato quasi naturale, anche se va promosso:
 
 Il docente smonta l'idea con tre esempi.
 
-<span class="c-es">Ruanda e Burundi.</span> La Banca mondiale lega i conflitti degli anni '90 alla mancanza di un mercato della terra e fa disegnare un catasto: "questo è tuo, questo è tuo". Il docente, chiamato a valutare il programma, obietta che l'analisi è contestabile. Soprattutto: una volta data la proprietà individuale, non si torna indietro senza scatenare un'altra guerra. <span class="c-tesi">Il mercato non è uno stato originario: viene creato, spesso in modo attivo.</span>
+<span class="c-es">Ruanda e Burundi.</span> La Banca mondiale lega i conflitti degli anni '90 alla mancanza di un mercato della terra e fa disegnare un catasto per assegnare le proprietà. Il docente contesta l'analisi: revocare le nuove proprietà individuali rischia di scatenare un'altra guerra. <span class="c-tesi">Il mercato viene creato, spesso in modo attivo.</span>
 
 <span class="c-es">Gran Bretagna e India.</span> Tra il 1600 e il 1850 l'economia britannica si è sviluppata con aiuti di Stato ed esercito. A fine Settecento il paese industrialmente più sviluppato era l'India, con tessuti di altissima qualità. I britannici ne hanno distrutto l'industria per far crescere Manchester e ridurre l'India a produttrice di materie prime. <span class="c-dato">Ha-Joon Chang</span> lo chiama *Kicking Away the Ladder*: abbiamo usato questa scala per salire, ora la togliamo a voi.
 
-<span class="c-es">La tassa sui super-ricchi in Francia.</span> Davanti al forte debito pubblico, l'economista Zucman [?: nome storpiato nella trascrizione], specialista di evasione fiscale, propone di tassare redditi e capitale dei più ricchi. Il proprietario del gruppo LVMH reagisce con un attacco mediatico durissimo: la sua ricchezza sarebbe meritata. Ecco l'ideologia del merito in azione.
+<span class="c-es">La tassa sui super-ricchi in Francia.</span> Con il debito pubblico elevato, l'economista Zucman [?], specialista di evasione fiscale, propone di tassare redditi e capitale dei più ricchi. Il proprietario del gruppo LVMH [?] reagisce con un attacco mediatico: la sua ricchezza sarebbe meritata.
+<!-- fonte: trascrizione_02.txt, righe 310–324 e 661–674: Zumman/Zuman ed El Vima/Elvima. -->
 
 ## 2. La definizione di Marx: cinque ingredienti
 
@@ -66,7 +67,7 @@ Pensala da giardiniere: il contadino è una pianta in piena terra. Il capitalism
 
 ### Concorrenza e conflitto
 
-"Accumulare, accumulare! Questo è Mosè e i profeti!" La concorrenza **costringe** i capitalisti ad accumulare: chi resta indietro viene eliminato. <span class="c-impl">I marxisti vedono una compulsione, i neoclassici solo un incentivo.</span> <span class="c-es">Oggi si vede nella corsa all'intelligenza artificiale; nel Novecento con le "Sette Sorelle" del petrolio.</span> Questa concorrenza la riconoscono tutte le scuole di pensiero.
+"Accumulare, accumulare! Questo è Mosè e i profeti!" La concorrenza **costringe** i capitalisti ad accumulare: chi resta indietro viene eliminato. <span class="c-impl">I marxisti vedono una compulsione, i neoclassici solo un incentivo.</span> <span class="c-es">Oggi si vede nella corsa all'intelligenza artificiale e nel Novecento tra le sette grandi imprese petrolifere.</span> Tutte le scuole di pensiero riconoscono questa concorrenza.
 
 Marx, nota il docente, non ragiona in termini di giusto o ingiusto: vuole capire perché le cose sono come sono. E aggiunge il conflitto che i neoclassici non vedono: **capitale contro lavoro**. Chi lavora cerca di preservare la salute, il datore l'intensità massima per aumentare la <span class="c-def">produttività</span> (produzione divisa per numero di lavoratori). <span class="c-es">Il docente confronta la schiavitù domestica in Africa orientale, che non puntava a estrarre il massimo lavoro, con le piantagioni di cotone del film di Tarantino.</span>
 
@@ -74,7 +75,7 @@ Marx, nota il docente, non ragiona in termini di giusto o ingiusto: vuole capire
 
 ## 3. Le origini: l'accumulazione originaria
 
-Risposta storica a "chi è ricco se lo è meritato": secondo Marx l'inizio dell'accumulazione è violento. L'<span class="c-def">accumulazione originaria</span> è il processo storico che **separa il produttore dai mezzi di produzione**: terra e strumenti diventano capitale, i contadini diventano salariati.
+Secondo Marx, l'accumulazione nasce dalla violenza, il che mette in discussione l'idea della ricchezza meritata. L'<span class="c-def">accumulazione originaria</span> è il processo storico che **separa il produttore dai mezzi di produzione**: terra e strumenti diventano capitale, i contadini diventano salariati.
 
 Ha tre facce. Tag bizzarro: **E = mc²**.
 
@@ -92,7 +93,7 @@ Il filo storico va **dal commercio di lusso a quello di base**, col commercio tr
 
 <span class="c-es">Liverpool cresce col commercio degli schiavi.</span> Per Marx la "schiavitù velata" del salariato europeo aveva come piedistallo quella del Nuovo Mondo. <span class="c-es">Nell'Ottocento, mentre un movimento in parte religioso chiede l'abolizione, gli schiavi verso Cuba, Brasile e Nord America aumentano, perché cresce la domanda di zucchero, tabacco e cotone.</span>
 
-Harari conferma con i numeri: tra XVI e XIX secolo <span class="c-dato">circa 10 milioni di africani</span> deportati in America, circa il 70% nelle piantagioni di zucchero, con rendimenti di circa il 6% annuo nel Settecento. Per lui più che re o ideologi razzisti furono responsabili le forze incontrollate del mercato. Non odio, ma "fredda indifferenza unita all'avidità".
+Secondo Harari, tra XVI e XIX secolo furono deportati in America <span class="c-dato">circa 10 milioni di africani</span>. Circa il 70% fu impiegato nelle piantagioni di zucchero. Nel Settecento gli investimenti nella tratta rendevano circa il 6% all'anno. Harari attribuisce la responsabilità soprattutto alle forze incontrollate del mercato e parla di «fredda indifferenza unita all’avidità».
 
 ### Il caso dell'Africa australe
 
@@ -102,40 +103,53 @@ Si passa alla <span class="c-def">forcible commodification</span>: distruzione s
 
 ## 4. Credito e fiducia: il motore (con Harari)
 
-Harari riassume l'economia moderna in una parola: **crescita**. Per gran parte della storia la produzione pro capite resta ferma; poi passa da <span class="c-dato">circa 550 dollari annui nel 1500 a 8800 oggi</span>.
+Harari riassume l'economia moderna in una parola: **crescita**. Dopo secoli di stagnazione, la produzione annua pro capite passa da <span class="c-dato">circa 550 dollari nel 1500 a 8.800 all'epoca in cui scrive</span>.
 
-<span class="c-es">La pasticceria di El Dorado.</span> Un costruttore deposita 1 milione nella banca. La banca lo presta alla cuoca Jane Sweet, che paga il costruttore, che lo rideposita. Sul conto ora ci sono 2 milioni, in cassa sempre 1. Le banche possono prestare 10 dollari per ogni dollaro posseduto: il <span class="c-dato">90%</span> del denaro nei conti non ha copertura monetaria.
+<span class="c-es">La pasticceria di El Dorado.</span> Un costruttore deposita un milione. La banca lo presta alla cuoca Jane Sweet, che paga il costruttore. Lui rideposita la somma e sul conto ha due milioni. In cassa ce n'è sempre uno. Nell'esempio di Harari il rapporto può arrivare a 10 dollari prestati per ogni dollaro in cassa, pari al <span class="c-dato">90%</span> dei depositi senza copertura in contanti.
 
-"Sembra un gigantesco schema Ponzi, non è vero?", chiede Harari, ma il garante è la <span class="c-tesi">fiducia nel futuro</span>. Il <span class="c-def">credito</span> è la differenza tra la torta di oggi e quella di domani: permette di costruire il presente a spese del futuro. Prima dell'età moderna gli affari erano un **gioco a somma zero** (la torta è fissa: se io mi arricchisco, tu ti impoverisci): nessuno prestava e l'economia restava bloccata.
+"Sembra un gigantesco schema Ponzi, non è vero?", chiede Harari. Il <span class="c-def">credito</span> si regge sulla <span class="c-tesi">fiducia nel futuro</span> e permette di finanziare oggi un'attività con i ricavi attesi domani. Nel mondo premoderno si pensava all'economia come a un **gioco a somma zero**: con una torta fissa ci si arricchisce a spese di altri. Chi prestava era quindi prudente e il credito scarso frenava la crescita.
 
 **Il cerchio virtuoso:** idea di progresso → fiducia → credito → sviluppo → più fiducia. Sembra una talea: oggi hai solo un rametto, ma investi perché sai cosa diventerà.
 
-<span class="c-dato">Adam Smith (*La ricchezza delle nazioni*, 1776)</span> dà la cornice morale: chi fa profitti assume altri aiutanti, quindi i profitti privati arricchiscono tutti. Egoismo è altruismo, in un gioco *win-win*. Harari aggiunge il comandamento capitalista: reinvesti i profitti nella produzione. Il <span class="c-def">capitale</span> è denaro e beni investiti nella produzione; la ricchezza sepolta o sprecata non lo è. Il faraone con la piramide non è un capitalista, chi investe in borsa parte dei suoi risparmi sì.
+Per <span class="c-dato">Adam Smith (*La ricchezza delle nazioni*, 1776)</span>, il profitto privato può diventare un vantaggio collettivo (*win-win*) se viene reinvestito per produrre di più e assumere nuovi lavoratori. Harari chiama questo reinvestimento il primo comandamento del credo capitalista. Fabbriche, ricerca e nuovi prodotti alimentano altri profitti, che possono essere reinvestiti a loro volta.
 
-La scienza c'entra: un'economia che cresce sempre va contro ciò che sappiamo dell'universo (un branco di lupi non conta su pecore infinite). La crescita regge solo perché la ricerca sforna continuamente novità.
+Il <span class="c-def">capitale</span> comprende denaro, beni e risorse investiti nella produzione. Harari lo distingue dalla ricchezza destinata ad attività improduttive, come una piramide o i banchetti e i tornei dei nobili medievali, che si aspettavano una produzione pressoché stabile.
+<!-- fonte: Harari_2018credo capitalista.txt, pagina OCR 7, righe 552–636. -->
+
+Per Harari, le scoperte scientifiche e le invenzioni spiegano come l'economia moderna abbia potuto continuare a crescere.
 
 ### Il lato oscuro: le bolle
 
-<span class="c-es">Bolla del Mississippi.</span> Azioni della Compagnie du Mississippi da <span class="c-dato">500 livres a oltre 10.000 nel dicembre 1719</span>, grazie a voci di ricchezze favolose. Poi il panico e il crollo fino a zero. I grossi speculatori si salvano, i piccoli perdono tutto. La Francia perde credibilità, paga interessi altissimi, Luigi XVI si ritrova metà del budget in interessi e nel 1789 convoca gli Stati Generali: comincia la Rivoluzione.
+<span class="c-es">Bolla del Mississippi.</span> Le azioni salgono da <span class="c-dato">500 livres a oltre 10.000 nel dicembre 1719</span> sulla promessa di ricchezze coloniali. John Law dirige la compagnia e la banca centrale, che tenta invano di sostenere il prezzo. I grandi speculatori vendono in tempo, i piccoli perdono tutto. Per Harari, la perdita di fiducia rincara i prestiti alla Francia. Luigi XVI spende metà del bilancio in interessi e nel 1789 convoca gli Stati Generali, dando inizio alla Rivoluzione.
+<!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 13–14, righe 1138–1227. -->
 
 <span class="c-es">Subprime, secondo il docente.</span> Si vendevano prodotti finanziari basati su case popolari americane, sopravvalutate. Chi lavorava in finanza lo sapeva, ma <span class="c-impl">più la bolla è grossa, più è nel tuo interesse farla crescere</span>. Molti economisti, riferisce, vedono la prossima bolla nel debito studentesco nordamericano.
 
-## 5. Capitale e Stato: "un abbraccio stretto e soffocante"
+## 5. Capitale, Stato e imperi
 
-Il docente lo dice chiaro: un grande mito è che Stato ed economia siano separati. <span class="c-tesi">Non si può fare capitalismo senza Stato</span>: serve a garantire la proprietà e a farti rimborsare se chi ha ricevuto credito non paga. Più un paese è sviluppato, più questi legami sono nascosti. <span class="c-es">In Francia gli appalti di autostrade e parcheggi finiscono tra le stesse tre o quattro imprese.</span>
+Nel seminario si sottolinea che <span class="c-tesi">il capitalismo dipende dallo Stato</span> per garantire proprietà e rimborsi. Più un paese è sviluppato, meno il legame è visibile. <span class="c-es">In Francia poche imprese si contendono gli appalti di autostrade e parcheggi.</span>
+<!-- fonte: trascrizione_02.txt, righe 11–37. -->
 
 Harari lo mostra coi casi storici:
 
-- **Olanda contro Spagna.** Dal 1568 una piccola palude batte l'impero spagnolo perché gode di fiducia: paga puntuale e ha tribunali indipendenti che proteggono la proprietà. Il re di Spagna non paga i debiti e i capitali scappano.
-- **Imprese private.** La <span class="c-dato">VOC (1602)</span> vende azioni e conquista l'Indonesia: le borse nascono da qui.
-- **Colombo come start-up.** Dopo molti "no", Isabella investe. Da lì il cerchio credito → scoperte → colonie → profitti → fiducia.
-- **Guerra e debiti.** La Gran Bretagna entra in guerra con la Cina nel <span class="c-dato">1840</span> in nome del libero mercato, per difendere il commercio dell'oppio: <span class="c-es">HSBC, ricorda il docente, nasce da questi traffici.</span> Nel <span class="c-dato">1881</span> i nazionalisti egiziani abrogano i debiti esteri; l'anno dopo arriva la flotta britannica. In Grecia i finanzieri londinesi comprano la causa con le obbligazioni: <span class="c-es">Navarino, 1827</span>, e il paese nasce ipotecato.
+- **Olanda contro Spagna.** Nella rivolta iniziata nel 1568, gli olandesi ottengono credito grazie a rimborsi puntuali e tribunali relativamente indipendenti. Quando il re spagnolo non paga, i capitali fuggono.
+- **Imprese private e imperi.** La vendita di azioni alimenta le borse e finanzia le conquiste della <span class="c-dato">Compagnia olandese delle Indie orientali (VOC, 1602)</span> in Indonesia. VOC e Compagnia britannica delle Indie orientali usano eserciti mercenari. Lo Stato olandese subentra nel 1800 e la Corona britannica nel 1858, mentre gli azionisti possono ormai contare sui governi per difendere i propri interessi.
+  <!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 12–13 e 15. -->
+- **Colombo in cerca di investitori.** Isabella finanzia il viaggio. Il circuito imperiale è credito → scoperte → colonie → profitti → fiducia.
+- **Guerra e debiti.** Nel <span class="c-dato">1840</span> la Gran Bretagna muove guerra alla Cina a difesa del commercio dell'oppio, dopo le pressioni di chi vi investiva. Nel seminario si collega a questi traffici l'origine della banca HSBC [?]. I prestiti per Suez e altri progetti accrescono il debito estero egiziano. I nazionalisti lo disconoscono nel <span class="c-dato">1881</span>, la flotta britannica interviene l'anno seguente. A <span class="c-es">Navarino (1827)</span> l'intervento britannico tutela anche gli investitori nelle obbligazioni greche. La Grecia ottiene l'indipendenza con un pesante debito.
+  <!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 15–16. trascrizione_02.txt, righe 38–41: HBC/HSDC. -->
 
-Oggi questo vale il <span class="c-def">rating di credito</span>, la probabilità che un paese ripaghi: pace e giustizia contano quanto il petrolio. E il mercato non si regge da solo: la risorsa chiave è la fiducia, e solo la politica la protegge da truffe e violenza. Credere in un mercato libero da ogni condizionamento, dice Harari, è ingenuo come credere a Babbo Natale [?: passaggio illeggibile nella scansione, non verificabile].
+Il <span class="c-def">rating di credito</span> esprime la probabilità che un paese ripaghi i debiti. Contano anche pace e giustizia.
+
+La **dottrina del libero mercato** propone di ridurre imposte e regole, confidando che gli investimenti privati producano crescita per tutti. Harari paragona la fede in un mercato del tutto autonomo dalla politica alla fede in Babbo Natale. Sanzioni, polizia e tribunali proteggono la fiducia da frodi, furti e violenza. Harari accosta la bolla del Mississippi del 1719 a quella immobiliare statunitense del 2007 per mostrare come una regolazione inadeguata possa compromettere fiducia e credito.
+<!-- fonte: Harari_2018credo capitalista.txt, pagina OCR 17, righe 1416–1462. -->
+
+Nel seminario ci si chiede se la formula «egoismo è altruismo» regga davvero. Harari propone il caso del **calzolaio**, che può aumentare i profitti riducendo i salari e allungando gli orari. La concorrenza dovrebbe permettere agli operai di andarsene, ma un monopolio o un accordo tra datori può togliere loro alternative. È un caso concreto del conflitto tra capitale e lavoro discusso con Marx.
+<!-- fonte: Harari_2018credo capitalista.txt, pagina OCR 17, righe 1464–1494. Sem_220925.txt, righe 35–43. trascrizione_02.txt, righe 464–489 e 596–602. -->
 
 ### Il prezzo dell'ideologia
 
-La torta cresce, ma per Harari molti contadini africani hanno meno cibo dei loro antenati. Nel seminario emerge l'obiezione: chi parte con una fetta grande finisce con una torta grande. <span class="c-es">Il Congo di Leopoldo II (1885-1908) costa almeno 6 milioni di vite per la gomma; la carestia del Bengala 10 milioni.</span> Il capitalismo risponde in due modi: non c'è alternativa praticabile; abbiate pazienza, la torta crescerà.
+Per Harari, la crescita complessiva convive con perdite concrete: molti contadini africani tornano a casa con meno cibo dei loro antenati. Nel seminario emerge il peso delle disuguaglianze di partenza anche quando la torta cresce. <span class="c-es">Harari stima almeno 6 milioni di morti nel Congo di Leopoldo II (1885–1908), dove lo sfruttamento per la gomma è centrale, e 10 milioni nella carestia del Bengala.</span> Le risposte riportate da Harari invocano l'assenza di alternative praticabili e promettono che la crescita arriverà a tutti.
 
 Secondo il docente, la propaganda più forte è il **sogno americano**: se ti impegni diventi imprenditore. La sociologia mostra che è raro e che molti ai vertici hanno ereditato. Questo spiega perché tante persone votano partiti che abbassano le tasse ai ricchi.
 
@@ -143,7 +157,7 @@ Secondo il docente, la propaganda più forte è il **sogno americano**: se ti im
 - <span class="c-def">Tasse indirette</span>: uguali per tutti, come l'IVA. Chi guadagna meno paga una quota più alta del reddito.
 - <span class="c-es">La cassa malati svizzera</span>, che non dipende dal reddito, sorprende il docente: è quasi unica.
 
-Il suo consiglio, vale per ogni votazione: <span class="c-tesi">"il diavolo è nei dettagli"</span>. Leggi cosa significa in pratica una proposta.
+Per valutare una proposta al voto, il docente invita a leggerne i dettagli e le conseguenze pratiche.
 
 ## 6. Progressista e distruttivo: Polanyi
 
@@ -151,9 +165,11 @@ Il docente tiene molto a questo punto: il <span class="c-def">carattere progress
 
 Ricordiamo da dove veniamo: nel Ticino del 1820 <span class="c-es">bambini spazzacamini mandati a Milano e Zurigo</span> erano una fonte di reddito per tante famiglie. <span class="c-dato">Charles Kenny (*Getting Better*)</span> documenta il calo della mortalità infantile e l'aumento della speranza di vita. Il PIL pro capite resta piatto per secoli, poi sale così tanto che serve una scala logaritmica.
 
-Dietro non c'è una tecnologia "come la pioggia": <span class="c-es">la ferrovia nasce in Inghilterra (1815-20) per trasportare carbone</span>. Il progresso segue dove si può accumulare. Un antropologo peruviano, ospite di una collega, vede i tunnel svizzeri e ne mette in dubbio il senso: perché bisogna andare più veloci? [?: nella trascrizione non è chiaro chi dica cosa] Da dentro il sistema non vediamo il sistema.
+Il docente lega il progresso tecnologico alla possibilità di accumulare. <span class="c-es">La ferrovia nasce in Inghilterra (1815–20) per trasportare carbone.</span> In un dialogo con un antropologo peruviano, i tunnel svizzeri fanno emergere una domanda: perché bisogna andare più veloci? [?] L'esempio invita a guardare il sistema da fuori.
+<!-- fonte: trascrizione_02.txt, righe 535–563 e 875–905: attribuzione incerta della domanda sui tunnel. -->
 
-Ma il costo è enorme: il docente cita una stima di 50 milioni di morti per il genocidio dei nativi americani [?: numero poco chiaro nella trascrizione].
+Tra i costi della conquista, il docente cita una stima di 50 milioni [?] di morti per il genocidio dei nativi americani.
+<!-- fonte: trascrizione_02.txt, righe 365–367 e 714–717: cifra e contesto poco chiari. -->
 
 <span class="c-dato">Karl Polanyi, *La grande trasformazione* (1944 sulla slide; a voce 1943)</span>. Scrive durante la Seconda guerra mondiale. Vede un'oscillazione: il mercato si scatena, poi va troppo lontano e arrivano regimi estremi e regolazione, come il **New Deal** di Roosevelt dopo la crisi del 1929. Il capitalismo, dice, trasforma in merce tre cose che non lo sono (tag: **L-D-N**, tre anelli della catena).
 
@@ -164,8 +180,6 @@ Ma il costo è enorme: il docente cita una stima di 50 milioni di morti per il g
 | **Natura** | Gli economisti parlano di <span class="c-def">esternalità</span>: costi scaricati su altri, fino al riscaldamento climatico |
 
 <span class="c-es">Johannesburg ha fornito circa il 70% dell'oro venduto nel XX secolo. I prodotti chimici usati per l'estrazione hanno inquinato l'acqua, milioni di persone rischiano gravi malattie, le imprese se ne sono andate senza pagare il risanamento.</span>
-
-Fin qui è tanto, e questo è il cuore: se capisci la coppia coercizione extra-economica/economica, hai in mano la chiave di mezzo modulo.
 
 ---
 
@@ -183,7 +197,7 @@ Fin qui è tanto, e questo è il cuore: se capisci la coppia coercizione extra-e
 | Enclosures / commons | Recinzione delle terre d'uso comune |
 | Forcible commodification | Distruzione forzata delle economie contadine |
 | Credito | Costruire il presente a spese del futuro, grazie alla fiducia |
-| Capitale | Denaro e beni investiti nella produzione |
+| Capitale | Denaro, beni e risorse investiti nella produzione |
 | Carattere progressista | Il capitalismo crea le condizioni del proprio superamento |
 | Esternalità | Effetti e costi non considerati dal mercato |
 
