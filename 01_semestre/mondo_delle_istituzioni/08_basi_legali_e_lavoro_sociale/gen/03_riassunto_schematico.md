@@ -28,7 +28,7 @@ Il mondo delle istituzioni · Sessione 08
 
 - **Ricorso** → autorità → tribunale cantonale → Tribunale federale
 - **Polizia comunale** → esegue, in certi casi decide
-- **ARP** → in Ticino rimasta comunale
+- **ARP** → in Ticino rimasta comunale [?] <!-- fonte: risorse/trascrizione_08.txt, righe 75–81; 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275 -->
 
 ## Diritto
 

@@ -139,7 +139,7 @@ Semestre 01 · 14 lezioni
 
 - **Costituzione** → **contratto sociale moderno** · **Stato di diritto** → **anche lo Stato sottostà alla legge** · (Lez. 07, 08)
 - **Separazione dei poteri** (Montesquieu) → federale: Assemblea federale, Consiglio federale, Tribunali federali · Ticino: Gran Consiglio, Consiglio di Stato, tribunali cantonali · Comuni: Consiglio comunale, Municipio, **nessun giudiziario** · (Lez. 07, 08)
-  - **ARP** → per la Lez. 07 è giudiziario cantonale, per la Lez. 08 è **rimasta comunale in Ticino** [?]
+  - **ARP** → per la Lez. 07 è giudiziario cantonale, per la Lez. 08 è **rimasta comunale in Ticino** [?] <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 -->
 - **Federalismo** → Confederazione, Cantoni, Comuni: diversità + unità + potere vicino ai cittadini · (Lez. 07)
 - **Democrazia diretta** · (Lez. 07, 12)
   - **iniziativa popolare** → Costituzione, 100'000 firme in 18 mesi, **popolo + Cantoni**
@@ -170,6 +170,7 @@ Semestre 01 · 14 lezioni
 - **Scopi** → **benessere** · **libertà positiva** · **sicurezza** · (Lez. 09)
 - **Fasi** → leggi per i poveri → **Bismarck** (tutela + controllo del conflitto) → **sperimentazione** (1880-1914) → **consolidamento** → **espansione** (universalismo, "trentennio glorioso") → **crisi** (metà anni '70) → **ricalibratura** · (Lez. 09)
 - **Beveridge** → universalismo, copertura completa; **5 mali**: miseria, malattia, ignoranza, squallore, inattività · (Lez. 09)
+- **Esping-Andersen (1990)** → tre regimi (liberale, socialdemocratico e conservatore-corporativo). Le slide presentano anche il modello mediterraneo e quello dell'Europa dell'Est post-socialista · (Lez. 10) <!-- fonte: 10_i_nuovi_welfare/risorse/I modelli di Welfare state in Europa_27.11.25.txt, righe 13, 38, 63, 88, 114–122, 138–140 e 201–202 -->
 
 | Modello (Lez. 10) | Principio | Effetto |
 |---|---|---|

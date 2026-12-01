@@ -10,6 +10,8 @@
 # Il sistema di premesse e gli approcci teorici — Schema
 Processi Comunicativi e Relazionali · Sessione 01
 
+- **Letture d'esame** → rosso = *Vento scomposto*, obbligatorio per il finale · bianco = estratti consigliati e facoltativi <!-- fonte: risorse/trascrizione_01.txt, righe 309–325; 03_sistrema_di_premesse_e_comunicazione_spontanea_e_professionale/risorse/trascrizione_03.txt, riga 42 -->
+
 ## 1. Percezione
 
 - **Stimoli/informazioni** → **filtri** (selezione) → **significato** → risposta

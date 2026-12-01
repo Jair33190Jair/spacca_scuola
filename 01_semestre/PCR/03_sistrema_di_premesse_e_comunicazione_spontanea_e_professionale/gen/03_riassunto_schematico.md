@@ -10,6 +10,8 @@
 # Sistema di premesse, comunicazione spontanea e professionale — Schema
 Processi Comunicativi e Relazionali · Sessione 03
 
+- **Letture d'esame** → *Vento scomposto* obbligatorio per il finale · altri testi evidenziati («rosso» o «rosa» in aula) obbligatori, possibili domande su questi testi <!-- fonte: risorse/trascrizione_03.txt, righe 40–50 -->
+
 ## Sguardo sistemico (ripresa)
 
 - **Sistema / contesto** → li definisce l'osservatore

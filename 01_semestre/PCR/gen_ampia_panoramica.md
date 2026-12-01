@@ -10,6 +10,8 @@ Semestre 01 · 7 lezioni
 > - **Lez. 04 (assiomi 1-2)** → nelle domande dell'**esame intermedio**
 > - **Lez. 05 (assiomi 3-5)** → **esclusa dall'intermedio**, ma entra nell'**esame finale**
 > - **Psicoanalisi (Freud)** → presentata nella Lez. 01 ma **non d'esame**
+> - ***Vento scomposto*** → romanzo a sfondo rosso, **obbligatorio per il finale** · (Lez. 01, 03) <!-- fonte: 01_sistema_di_premesse_e_approcci/risorse/trascrizione_01.txt, righe 318–325; 03_sistrema_di_premesse_e_comunicazione_spontanea_e_professionale/risorse/trascrizione_03.txt, riga 42 -->
+> - **Altre letture** → testi evidenziati («rosso» o «rosa» in aula) **obbligatori**, possibili domande su questi testi. Estratti a sfondo bianco **consigliati e facoltativi** · (Lez. 01, 03) <!-- fonte: 01_sistema_di_premesse_e_approcci/risorse/trascrizione_01.txt, righe 309–314; 03_sistrema_di_premesse_e_comunicazione_spontanea_e_professionale/risorse/trascrizione_03.txt, righe 40–50 -->
 
 ---
 

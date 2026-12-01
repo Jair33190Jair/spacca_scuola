@@ -12,7 +12,9 @@ Il mondo delle istituzioni · Sessione 10
 
 > Dopo la crisi ogni Paese ha trovato la sua ricetta: la Svizzera ne mescola diverse, e il Ticino ci aggiunge la sua.
 
-## I cinque modelli (Esping-Andersen, 1990)
+## I cinque modelli presentati a lezione
+
+I tre regimi di **Esping-Andersen (1990)** sono il liberale, il socialdemocratico e il conservatore-corporativo. Le slide presentano anche il mediterraneo e quello dell'Europa dell'Est post-socialista. <!-- fonte: risorse/I modelli di Welfare state in Europa_27.11.25.txt, righe 13, 38, 63, 88, 114–122, 138–140 e 201–202 -->
 
 Sono riferimenti, non fotocopie: ogni Stato sviluppa un proprio regime.
 

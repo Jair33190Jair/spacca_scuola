@@ -10,7 +10,10 @@
 # I nuovi Welfare: modelli europei, Svizzera e Ticino — Schema
 Il mondo delle istituzioni · Sessione 10
 
-## Cinque modelli
+## Cinque modelli presentati a lezione
+
+- **Esping-Andersen (1990)** → liberale · socialdemocratico · conservatore-corporativo
+- **Altri modelli nelle slide** → mediterraneo · Europa dell'Est post-socialista <!-- fonte: risorse/I modelli di Welfare state in Europa_27.11.25.txt, righe 13, 38, 63, 88, 114–122, 138–140 e 201–202 -->
 
 | Modello | Principio | Effetto |
 |---|---|---|

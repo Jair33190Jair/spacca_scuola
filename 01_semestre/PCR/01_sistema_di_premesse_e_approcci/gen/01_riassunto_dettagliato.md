@@ -290,6 +290,6 @@ Ne condivide la mente come black box, ma rifiuta la causalità lineare e adotta 
 
 ## Collegamenti
 
-- **Indicazioni d'esame (trascrizione)**: su Freud nessuna domanda ("non vi interrogheremo su Freud non ci saranno chiaramente esami su Freud"). Il romanzo obbligatorio (libro "rosso" in piattaforma, titolo non indicato) è per l'esame finale, non per l'intermedio. I testi "bianchi", tratti da due libri, sono consigliati ma non obbligatori [?: non è detto se la lettura di Gergen sia tra questi].
+- **Indicazioni d'esame (trascrizione)**: su Freud nessuna domanda ("non vi interrogheremo su Freud non ci saranno chiaramente esami su Freud"). Il romanzo a sfondo rosso, *Vento scomposto*, è obbligatorio per l'esame finale, non per l'intermedio. Gli estratti a sfondo bianco, tratti da due libri, sono consigliati e facoltativi [?: non è detto se la lettura di Gergen sia tra questi]. <!-- fonte: risorse/trascrizione_01.txt, righe 309–325; 03_sistrema_di_premesse_e_comunicazione_spontanea_e_professionale/risorse/trascrizione_03.txt, riga 42 -->
 - **Prossime lezioni**: sistemica e causalità circolare dalla prossima; profezia che si autoavvera, Pigmalione e Golem nella **Pragmatica della comunicazione**.
 - **Temi aperti**: dove passa il confine tra primo e secondo ordine nella pratica; come "valutare" professionalmente senza giudicare.

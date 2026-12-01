@@ -10,14 +10,16 @@
 # Convenzioni internazionali, diritti umani e lavoro sociale — Sintesi
 Il mondo delle istituzioni · Sessione 12
 
-> Molti riferimenti, un solo filo: ci sono diritti che esistono prima dello Stato e che neanche il voto popolare può toccare. Sintesi basata solo sulle slide.
+> I diritti umani precedono lo Stato. La Costituzione, le convenzioni internazionali e il lavoro sociale contribuiscono a farli valere.
+
+<!-- fonte: 01_riassunto_dettagliato.md, basato sulle slide della lezione 12 e sui richiami alla lezione 08. -->
 
 ## Diritti umani
 
 - <span class="c-def">**Diritti fondamentali e universali**, propri di ogni essere umano per il solo fatto di esistere.</span>
 - **Inalienabili:** non revocabili né negabili.
 - **Precostituiti allo Stato:** non dipendono da una costituzione nazionale.
-- Lo Stato non può negarli; il singolo non può rinunciarvi, né volontariamente né sotto costrizione.
+- Lo Stato deve riconoscerli e tutelarli. Il singolo ne resta titolare in ogni caso.
 
 ## Contratto sociale
 
@@ -37,36 +39,39 @@ Il mondo delle istituzioni · Sessione 12
 ## Svizzera
 
 - **Costituzione federale del 1999, art. 7-36:** i diritti umani sono diritti fondamentali.
-  - Art. 7 dignità · art. 8 uguaglianza e non discriminazione · art. 15 credo e coscienza · art. 16 espressione e stampa · art. 19 istruzione gratuita.
-- **Diritto internazionale:** art. 5 e 190; secondo le slide prevale in caso di conflitto con le leggi nazionali.
-- **Trattati ratificati:** CEDU e trattati ONU sui diritti umani.
+  - Art. 7 dignità · art. 8 uguaglianza e non discriminazione · art. 15 credo e coscienza · art. 16 espressione · art. 19 istruzione gratuita.
+- **Art. 36:** eventuali restrizioni devono rispettare, tra le altre condizioni, la proporzionalità e l'essenza del diritto.
+- **Diritto internazionale:** l'art. 5 ne impone il rispetto. Per l'art. 190 è vincolante per le autorità che applicano il diritto. In caso di conflitto con una legge nazionale può prevalere.
+- **Trattati ratificati:** CEDU e trattati ONU sui diritti umani. La Corte europea controlla il rispetto della CEDU.
 - <span class="c-tesi">La democrazia diretta ha limiti precisi a tutela dei diritti umani.</span>
-  - Iniziative contrarie al diritto internazionale vincolante possono essere invalidate (es. divieto di tortura, dignità umana).
-  - **Norme imperative** (divieto di genocidio e schiavitù) superiori a ogni decisione democratica interna.
-  - La Corte europea garantisce che le decisioni nazionali rispettino la CEDU.
+  - I divieti di genocidio, schiavitù e tortura sono **norme imperative** e vincolano anche la maggioranza.
+  - Le iniziative che violano queste norme possono essere invalidate.
 
 ## Agenda 2030
 
 - Piano d'azione ONU del <span class="c-dato">2015</span>, a cui la Svizzera ha aderito: **17 SDGs, 169 traguardi**, diritti umani al centro.
 - SDG citati: povertà (1), salute (3), istruzione (4), genere (5), disuguaglianze (10), clima e pianeta (13, 14, 15).
+- Gli obiettivi si fondano su uguaglianza e non discriminazione.
 - <span class="c-warn">Non giuridicamente vincolante: impegno politico e morale.</span>
 - Si collega però a obblighi vincolanti (**CDF**, **CEDAW**) e a rapporti regolari in sede ONU.
-- **Obiettivo 16:** società pacifiche e inclusive, giustizia per tutti, istituzioni efficaci e responsabili. Traguardi citati: 16.2, 16.3, 16.6, 16.7, 16.10.
+- **Obiettivo 16:** società pacifiche e inclusive, giustizia per tutti, istituzioni efficaci e responsabili.
+  - **16.2** tutela dei bambini da violenza e sfruttamento · **16.3** Stato di diritto e accesso alla giustizia.
+  - **16.6** istituzioni trasparenti · **16.7** decisioni partecipative · **16.10** accesso all'informazione e tutela delle libertà fondamentali.
 
 ## Criticità in Svizzera
 
-- **Migranti e rifugiati:** marginalizzati secondo Amnesty; Corte europea critica sul ricongiungimento familiare negato a rifugiati dipendenti dall'assistenza sociale.
+- **Migranti e rifugiati:** marginalizzazione segnalata da Amnesty. La Corte europea ha criticato il rifiuto di domande di ricongiungimento familiare di rifugiati che dipendevano dall'assistenza sociale.
 - **Impronta ecologica:** elevata, soprattutto per le importazioni.
-- **Genere:** disparità salariale <span class="c-dato">18%</span>, donne in posizioni di leadership <span class="c-dato">26%</span>.
+- **Genere:** i dati citati indicano un divario salariale del <span class="c-dato">18%</span> e una quota femminile del <span class="c-dato">26%</span> nei ruoli di leadership.
 - **Precarietà:** aumento dei **working poor**.
 
 ## Ruoli
 
-- **Stato:** adatta le norme, accetta gli organi di controllo internazionali.
-- **Ricerca e insegnamento:** Child's Rights MOOC, Child friendly guide, schede per il collocamento extrafamiliare.
+- **Stato e politica:** adeguano le norme e accettano il lavoro degli organi di controllo internazionali.
+- **Ricerca e insegnamento:** corso online sui diritti dei bambini, guida a misura di bambino e schede per il collocamento extrafamiliare.
 - **Società civile:** Amnesty International, Integras (quality4children).
-- **Operatore sociale:** <span class="c-impl">il benessere dei bambini si concretizza nella formazione di chi lavora con loro.</span>
+- **Operatore sociale:** <span class="c-impl">la formazione di chi lavora con i bambini contribuisce al loro benessere.</span>
 
 ---
 
-**Da ricordare:** i diritti umani sono **universali, inalienabili e precedono lo Stato**. In Svizzera **la democrazia diretta si ferma davanti ai diritti fondamentali**. L'**Agenda 2030 non è vincolante**, ma si appoggia a trattati che lo sono.
+**Da ricordare** — I diritti umani sono **universali, inalienabili e precedono lo Stato**. Le **norme imperative** limitano la democrazia diretta. L'**Agenda 2030** impegna sul piano politico e morale. Gli **obblighi giuridici** derivano dai trattati.

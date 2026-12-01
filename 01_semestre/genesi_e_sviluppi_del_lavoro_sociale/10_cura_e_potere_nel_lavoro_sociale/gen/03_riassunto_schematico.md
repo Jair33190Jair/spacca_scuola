@@ -27,11 +27,18 @@ Genesi e sviluppi del lavoro sociale · Sessione 10
 - **Malattia dei costi** → produttività dei servizi alla persona cresce più lentamente.
 - **New Public Management** → standardizzare compiti e tempi per contenere la spesa.
 - **Indicatori tecnico-medici** → rendono visibili alcuni esiti, trascurano il tempo relazionale.
-- **Turnover nelle case per anziani** → <span class="c-dato">24% (2021) → 28% (2022)</span>.
+- **Turnover netto nelle case per anziani** → <span class="c-dato">24% (2021) → 28% (2022)</span>.
 - **Conricerca e ricerca partecipativa** → domande e discussioni costruite con il personale.
 - **Manifesto del Care** → diagnosi → visione 2035 → strategia collettiva.
 - **Finanziamento** → finanziatori → vincoli alle direzioni → effetti sul lavoro del personale.
-- **Partecipazione** → <span class="c-warn">autonomia con tempo, organico e riconoscimento</span>.
+- **Partecipazione** → <span class="c-warn">tempo per la relazione, riconoscimento del lavoro, autonomia con risorse</span>.
+<!-- fonte: 11_Iride16_articolo_Pons-Vignon_Schneck.txt, rr. 89–99; FinalGutePflege Report.txt, rr. 271–288 -->
+
+## Cura e interdipendenza
+
+<!-- fonte: LePoliticheDellaCura_ManifestoDellaCura.txt, rr. 27–51; ComunitaDiCura_ManifestoDellaCura.txt, rr. 27–62; Moise_Stronger Peripheries_Politics and practices of care.txt, rr. 809–866 -->
+- **Comunità di cura** → mutuo soccorso, spazi pubblici, risorse condivise, democrazia di prossimità.
+- **Prendersi cura con** → agire insieme sulle condizioni che rendono possibile la cura.
 
 ## Gruppo 2 · Dominelli e Vandenbroeck
 
@@ -40,11 +47,13 @@ Genesi e sviluppi del lavoro sociale · Sessione 10
   - **Fondamenti** → cittadinanza, solidarietà, giustizia sociale.
   - **Workfare** → prestazioni legate all'attivazione lavorativa.
 - **Incontro** → pari posizione, obiettivi comuni, decategorizzazione, rifiuto degli stereotipi, norme condivise.
+  - **Contatto personale** → conoscersi anche oltre il ruolo, nel capitolo di Vandenbroeck.
 - **Cecità al colore** → rende invisibili differenze e disuguaglianze.
-- **Razzismo per omissione** → si alimenta anche trascurando le disuguaglianze.
+- **Razzismo per omissione** → rendere invisibili gruppi e persone nelle rappresentazioni del servizio.
 - **Going meta** → riflettere sulle proprie categorie, parole e azioni.
 - **Asimmetrie tra colleghi** → verificare le cause, chiarire obiettivi, confrontarsi in supervisione.
 - **Asimmetrie con gli utenti** → linguaggio accessibile, interpretariato, verifica reciproca della comprensione.
+<!-- fonte: ../../02_aiuto_controllo_e_diritti/risorse/IncontroVandenbroeck-Cap4_propostaDT.txt, rr. 390–416, 575–596 -->
 
 ---
 
@@ -61,4 +70,4 @@ Genesi e sviluppi del lavoro sociale · Sessione 10
 
 ### Parole chiave
 
-`dignità` · `razionamento` · `Baumol` · `conricerca` · `empowerment` · `decategorizzazione` · `going meta`
+`dignità` · `razionamento` · `Baumol` · `conricerca` · `interdipendenza` · `empowerment` · `decategorizzazione` · `going meta`

@@ -301,4 +301,4 @@ Anteponendo al no un riconoscimento (legittimazione o apprezzamento) e aggiungen
 - **Lezioni 04–05 (assiomi):** 2° assioma → metacomunicazione; 4° → congruenza analogico/digitale; 5° → flessibilità contro l'escalation. Via d'uscita da 4 orecchie e doppio legame: metacomunicare.
 - **Lezione 06 (errori):** il governo è il "negativo" degli errori. Disconferma → ascolto attivo e conferme; etichette → rifiuti non giudicanti; indagare → esplorare; aiuto imposto → condivisione.
 - **Diario finale ("diario dei diari"):** consapevolezza (le proprie caratteristiche comunicative) + strategie (cosa mettere in atto). Scadenza: <span class="c-dato">2 gennaio</span>.
-- **Letture consigliate:** Gordon, *Genitori efficaci*; Sclavi, *Arte di ascoltare e mondi possibili*. Citato di passaggio anche, forse, *Le parole sono finestre (oppure muri)* di Rosenberg [?].
+- **Letture consigliate:** Gordon, *Genitori efficaci*; Sclavi, *Arte di ascoltare e mondi possibili*. Citato di passaggio anche Rosenberg [?], trascritto come «Ros». <!-- fonte: risorse/trascrizione_07.txt, righe 1845–1847 -->

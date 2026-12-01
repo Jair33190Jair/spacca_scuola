@@ -10,27 +10,27 @@
 # Sintesi dei contenuti: come ripassare per l'esame — Sintesi
 Il mondo delle istituzioni · Sessione 13
 
-> Solo istruzioni per il ripasso a gruppi: i contenuti stanno nei riassunti delle singole lezioni.
+> Si ripassa trasformando i temi delle lezioni in domande da discutere insieme.
 
 ## Il lavoro
 
-- Quattro gruppi, ciascuno con alcune lezioni del calendario.
+- **Quattro gruppi**, ciascuno con alcune lezioni del calendario in piattaforma.
 - Si riguardano slide, appunti e testi.
-- Ogni gruppo prepara un paio di domande pensate per l'esame.
-- Poi discussione in plenaria, anche con le altre classi, su cosa conviene focalizzarsi.
+- Ogni gruppo prepara **un paio di domande** per esercitarsi in vista dell'esame.
+- In **plenaria**, anche con le altre classi, si discute su quali temi concentrarsi.
 
 ## Le domande
 
-- <span class="c-tesi">Generali e riflessive, non definizioni.</span>
-- La risposta è ciò che dovresti saper sviluppare sul tema.
-- Esempio: che cos'è l'**immaginazione sociologica**, perché vale la pena acquisirla, come aiuta a mettere in discussione gli stereotipi.
+- <span class="c-tesi">Domande **generali e riflessive** che aiutano a sviluppare il tema.</span>
+- Esercitati a spiegare che cos'è l'**immaginazione sociologica**, a cosa serve e come aiuta a mettere in discussione gli stereotipi.
 
-## Dubbi da verificare
+## Film e letture
 
-- <span class="c-warn">Il formato dell'esame non viene indicato.</span>
-- Film: sembra niente domande dirette sul contenuto [?], ma aiuta a riflettere su potere, Stato e socializzazione.
-- Testi obbligatori: controlla il calendario sulla piattaforma.
+- **Film.** Offre spunti su potere, ruolo dello Stato e socializzazione. Le domande dirette sul contenuto sembrano escluse [?].
+- **Letture obbligatorie.** Controlla il calendario sulla piattaforma.
+
+<!-- fonte: trascrizione_13.txt, righe 38–43, sul calendario e sul film. Le righe 13–17 trattano il ripasso. Il formato scritto è indicato nelle slide 01_introduzione/risorse/1-Introduzione 180925.txt, righe 68–71. -->
 
 ---
 
-**Da ricordare:** per l'esame allenati su **domande riflessive**, non sulle **definizioni**.
+**Da ricordare.** Parti dalle **definizioni** e usa le **domande riflessive** per sviluppare i temi.

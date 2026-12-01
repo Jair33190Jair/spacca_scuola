@@ -12,6 +12,8 @@ Processi Comunicativi e Relazionali · Sessione 03
 
 > Ogni cosa che dici "fa succedere" qualcosa: il professionista lo sa e lo governa.
 
+- **Letture d'esame**. *Vento scomposto* è obbligatorio per il finale. Gli altri testi evidenziati, chiamati «rossi» o «rosa» in aula, sono obbligatori e possono essere oggetto di domande. <!-- fonte: risorse/trascrizione_03.txt, righe 40–50 -->
+
 ## Ripresa sistemica
 
 - Cosa è **sistema** e cosa è **contesto** lo decide l'osservatore. Quindi quello che vedo non è la realtà oggettiva e serve uno **sguardo meta** (guardare come guardo).

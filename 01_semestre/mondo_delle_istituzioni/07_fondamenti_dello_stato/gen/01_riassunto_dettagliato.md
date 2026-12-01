@@ -117,7 +117,7 @@ Contesto: prima dell'**Illuminismo** il **potere assoluto** (tutto in mano a una
 <span class="c-dato">Thomas Hobbes, 1588–1679</span>
 
 - **Stato di natura**: anarchia e guerra perenne per sopravvivere. <span class="c-dato">*Homo homini lupus*</span>, "l'uomo è lupo per l'altro uomo". La vita è "solitaria, povera, brutta, brutale e breve": massima libertà, massima instabilità.
-- **Contratto**: gli individui cedono la libertà al <span class="c-def">**Leviatano**</span>, un sovrano con **potere assoluto** che in cambio garantisce la pace. Non si diventa schiavi, ma il potere decisionale passa a lui. <span class="c-warn">Le slide dicono "una parte della libertà"; in aula il docente parla di cedere "tutte" le libertà.</span>
+- **Contratto**: gli individui cedono la libertà al <span class="c-def">**Leviatano**</span>, un sovrano con **potere assoluto** che in cambio garantisce la pace. Non si diventa schiavi, ma il potere decisionale passa a lui. <span class="c-warn">Le slide dicono "una parte della libertà"; in aula il docente parla di cedere "tutte" le libertà [?].</span> <!-- fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 141–145; risorse/trascrizione_07.txt, righe 322–336 -->
 - **Legittimità**: il potere è giusto perché **protegge gli individui da se stessi**.
 
 <span class="c-es">Come si sceglie il sovrano? Come col bullo della scuola: se gli vai contro le prendi, se stai dalla sua parte ti protegge. Vince il più forte, come ancora nelle dittature.</span>
@@ -201,7 +201,7 @@ I livelli seguono il <span class="c-def">**principio di sussidiarietà**</span>;
 |---|---|---|---|
 | **Legislativo** | Assemblea federale: Consiglio degli Stati (<span class="c-dato">46</span>, rappresenta i Cantoni) + Consiglio nazionale (<span class="c-dato">200</span>, rappresenta il popolo) | Gran Consiglio (<span class="c-dato">90</span> in TI) | Consiglio comunale (n° variabile) |
 | **Esecutivo** | Consiglio federale (<span class="c-dato">7</span> ministri) | Consiglio di Stato (<span class="c-dato">5</span> in TI) | Municipio (n° variabile) |
-| **Giudiziario** | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP [?: sigla non spiegata] | <span class="c-warn">Non esiste</span> |
+| **Giudiziario** | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP [?] (sigla non spiegata nelle slide) <!-- fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 --> | <span class="c-warn">Non esiste</span> |
 
 Il docente insiste: lavorando nel pubblico e parapubblico sentirete parlare di continuo di Consiglio di Stato e Gran Consiglio.
 

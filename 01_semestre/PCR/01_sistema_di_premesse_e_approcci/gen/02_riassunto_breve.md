@@ -12,6 +12,8 @@ Processi Comunicativi e Relazionali · Sessione 01
 
 > Tutti guardiamo il mondo con delle lenti: <span class="c-tesi">le stesse cose non sono le stesse cose</span>. Il lavoro dell'operatore è esserne consapevole.
 
+- **Letture d'esame**. *Vento scomposto* è il romanzo a sfondo rosso, obbligatorio per il finale. Gli estratti a sfondo bianco sono consigliati e facoltativi. <!-- fonte: risorse/trascrizione_01.txt, righe 309–325; 03_sistrema_di_premesse_e_comunicazione_spontanea_e_professionale/risorse/trascrizione_03.txt, riga 42 -->
+
 ## Percezione e significato
 
 - Siamo sempre esposti a **stimoli e informazioni**, che vengono **selezionati dai filtri** ed **elaborati** per attribuire significato e dare una risposta.

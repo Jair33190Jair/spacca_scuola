@@ -1,4 +1,6 @@
 # Indice delle risorse
 
 ## Diritti umani e lavoro sociale
-Slide della lezione su diritti umani e loro declinazione nel lavoro sociale: definizione, contratto sociale, tappe storiche, tutela in Svizzera, Agenda 2030, criticità e ruolo degli attori. Il nome del file riporta 12.12.2024, la copertina delle slide 11 dicembre 2025.
+Slide sui diritti umani e sulla loro applicazione nel lavoro sociale, dal contratto sociale e dalle tappe storiche alla tutela in Svizzera, all'Agenda 2030 e ai compiti dei diversi attori.
+
+<!-- fonte: Diritti umani e lavoro sociale_12.12.2024_OG_EG.pdf, slide 1. La copertina riporta 11 dicembre 2025. Il nome del file riporta 12.12.2024. -->

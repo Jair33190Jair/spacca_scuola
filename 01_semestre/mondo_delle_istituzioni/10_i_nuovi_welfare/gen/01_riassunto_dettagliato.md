@@ -20,9 +20,9 @@ Il docente chiede una panoramica dall'alto, non il dettaglio Paese per Paese.
 
 <span class="c-warn">Attenzione: i modelli sono riferimenti, non fotocopie.</span> Ogni Stato sviluppa un proprio **regime** con regole specifiche.
 
-La classificazione si appoggia al sociologo <span class="c-dato">G. Esping-Andersen</span> (<span class="c-dato">The Three Worlds of Welfare Capitalism, 1990</span>), da cui è tratta la tabella comparativa delle slide.
+Le slide citano <span class="c-dato">G. Esping-Andersen</span> (<span class="c-dato">The Three Worlds of Welfare Capitalism, 1990</span>) per la tabella comparativa. La sua tipologia comprende i tre regimi **liberale**, **socialdemocratico** e **conservatore-corporativo**. La lezione presenta anche il modello **mediterraneo** e quello **dell'Europa dell'Est post-socialista**. <!-- fonte: risorse/I modelli di Welfare state in Europa_27.11.25.txt, righe 13, 38, 63, 88, 114–122, 138–140 e 201–202 -->
 
-## 2. I cinque modelli di welfare
+## 2. I cinque modelli di welfare presentati a lezione
 
 Tag mentale per l'ordine: **L**o **S**coiattolo **C**erca **M**ore **E**stive (Liberale, Socialdemocratico, Conservatore, Mediterraneo, Est).
 

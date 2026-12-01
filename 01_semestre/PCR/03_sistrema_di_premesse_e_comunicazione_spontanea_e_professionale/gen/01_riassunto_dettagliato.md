@@ -263,4 +263,4 @@ Perché la tendenza naturale è dare subito risposte, spesso a un problema che n
 - **Lezione 02 (approccio sistemico):** fattori del sistema, omeostasi, retroazioni e circolarità vengono applicati nei casi della nonna e della coppia anziana.
 - **Lezioni successive:** **assiomi della comunicazione**, **non verbale** ed **errori di comunicazione**.
 - **Esercitazioni:** il naufragio va confrontato con la "donna sul ponte" (premesse contro competenze).
-- **Bibliografia:** i testi evidenziati (sfondo rosa/rosso [?]) sono obbligatori e possono prevedere domande d'esame; la lista si aggiorna a ogni lezione.
+- **Bibliografia**. *Vento scomposto* è obbligatorio per l'esame finale. Gli altri testi evidenziati (sfondo chiamato sia «rosso» sia «rosa» in aula) sono obbligatori e possono essere oggetto di domande. La bibliografia si aggiorna a ogni lezione. <!-- fonte: risorse/trascrizione_03.txt, righe 40–50 -->

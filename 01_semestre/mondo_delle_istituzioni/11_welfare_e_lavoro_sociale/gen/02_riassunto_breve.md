@@ -10,34 +10,36 @@
 # Welfare e lavoro sociale: il secondo welfare — Sintesi
 Il mondo delle istituzioni · Sessione 11
 
-> Dove lo Stato non basta, altri attori si affiancano: pochi concetti, chiari, e li hai in tasca.
+<!-- fonte: risorse/Il secondo welfare_04.12.25.txt, righe 10–101 e 135–141. Titolo della lezione da 01_introduzione/risorse/1-Introduzione 180925.txt, righe 131–132. -->
+
+> Il secondo welfare affianca la protezione statale con interventi di imprese, organizzazioni e comunità locali.
 
 ## Definizione
 
-- **Primo welfare:** protezione sociale tradizionale, finanziata e gestita principalmente dallo Stato (pensioni, sanità pubblica, sussidi di disoccupazione).
-- **<span class="c-def">Secondo welfare</span>:** iniziative, programmi e interventi che affiancano e integrano il primo. Lo promuovono privati, no-profit, aziende e comunità locali, spesso con le istituzioni pubbliche.
+- **Primo welfare** · Protezione sociale tradizionale, finanziata e gestita principalmente dallo Stato (pensioni, sanità pubblica, sussidi di disoccupazione).
+- **<span class="c-def">Secondo welfare</span>** · Iniziative che integrano il primo. Le promuovono privati, no-profit, aziende e comunità locali, spesso con le istituzioni pubbliche.
 
 ## Perché nasce
 
-- **Crisi del primo welfare:** meno risorse pubbliche, più diseguaglianze, invecchiamento della popolazione.
-- **Cambiamenti sociali:** nuovi bisogni (flessibilità lavorativa, famiglie, fragilità socio-economiche).
-- **Innovazione sociale:** più attori non statali, risposte più personalizzate ed efficaci.
+- **Crisi del primo welfare** · Meno risorse pubbliche, più diseguaglianze, invecchiamento della popolazione.
+- **Cambiamenti sociali** · Nuovi bisogni legati alla flessibilità lavorativa, al sostegno alle famiglie e alle fragilità socio-economiche.
+- **Innovazione sociale** · Più attori non statali, risposte più personalizzate ed efficaci.
 
 ## Caratteristiche
 
-- **Multi-attorialità:** aziende, fondazioni bancarie, no-profit, cooperative, volontariato.
-- **Sostenibilità:** risorse private o miste.
-- **Flessibilità e personalizzazione:** risposte innovative a bisogni specifici.
-- **Complementarità:** <span class="c-warn">non sostituisce del tutto il primo welfare, lo integra</span>, soprattutto dove è insufficiente.
+- **Multi-attorialità** · Aziende, fondazioni bancarie, no-profit, cooperative, volontariato.
+- **Sostenibilità** · Risorse private o miste per la tenuta economica del modello.
+- **Flessibilità e personalizzazione** · Risposte innovative a bisogni specifici.
+- **Complementarità** · Integra il primo welfare dove la copertura è insufficiente.
 
 ## Strumenti
 
-- **Welfare aziendale:** benefit per i dipendenti.
-- **Fondazioni ed enti filantropici:** progetti su povertà educativa o anziani.
-- **Partenariati pubblico-privato:** programmi locali co-finanziati.
-- **Assicurazioni e mutue integrative:** coprono ciò che il pubblico non garantisce.
+- **Welfare aziendale** · Benefit per i dipendenti, come servizi per la famiglia.
+- **Fondazioni ed enti filantropici** · Progetti contro la povertà educativa o a sostegno degli anziani.
+- **Partenariati pubblico-privato** · Programmi locali di assistenza sociale cofinanziati.
+- **Assicurazioni e mutue integrative** · Copertura di servizi sanitari o previdenziali che restano fuori dal sistema pubblico.
 
-## Prospettive: cosa richiede
+## Prospettive
 
 - **Coordinamento** con il primo welfare → evitare diseguaglianze.
 - **Monitoraggio e valutazione** → inclusività ed efficacia.
@@ -45,4 +47,4 @@ Il mondo delle istituzioni · Sessione 11
 
 ---
 
-**Da ricordare:** il secondo welfare è **<span class="c-tesi">complementare, non una semplice alternativa</span>** al welfare statale; le sue caratteristiche sono **MU-SO FLE-CO**; le sue condizioni sono **COMPost** (coordinamento, monitoraggio, partecipazione).
+**Da ricordare** · **<span class="c-tesi">Complementarità</span>** con il primo welfare, **pluralità degli attori** e **coordinamento** per evitare diseguaglianze.

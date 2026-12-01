@@ -60,7 +60,7 @@ Il mondo delle istituzioni · Sessione 07
 |---|---|---|---|
 | Legislativo | Assemblea federale: Consiglio degli Stati (46) + Consiglio nazionale (200) | Gran Consiglio (90 TI) | Consiglio comunale |
 | Esecutivo | Consiglio federale (7) | Consiglio di Stato (5 TI) | Municipio |
-| Giudiziario | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP | <span class="c-warn">Nessuno</span> |
+| Giudiziario | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP [?] <!-- fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 --> | <span class="c-warn">Nessuno</span> |
 
 ## Democrazia diretta
 
