@@ -65,7 +65,7 @@ Il mondo delle istituzioni · Sessione 09
 
 - **3 pilastri** → prestazioni monetarie; servizi sociali e sanitari; agevolazioni fiscali
 - **Elementi** → universalismo, contributo collettivo, copertura completa, prevenzione della povertà
-- **5 mali** → miseria, malattia, ignoranza, squallore [?], inattività
+- **5 mali** → miseria, malattia, ignoranza, squallore, inattività <!-- fonte: risorse/trascrizione_09.txt, righe 535–539; squallore indica le condizioni abitative inadeguate -->
 
 ## Crisi
 
@@ -86,8 +86,8 @@ Il mondo delle istituzioni · Sessione 09
 | Chi | Cosa | Quando |
 |-----|------|--------|
 | **Leggi per i poveri** | Inghilterra | <span class="c-dato">XVII-XVIII sec.</span> |
-| **Bismarck** [?] | prime leggi sociali | <span class="c-dato">anni '80 Ottocento</span> |
-| **Beveridge** [?] | rapporto, 3 pilastri, 5 mali | <span class="c-dato">anni '40</span> |
+| **Otto von Bismarck** | prime leggi sociali | <span class="c-dato">anni '80 Ottocento</span> <!-- fonte: risorse/trascrizione_09.txt, righe 408–425; carica, periodo e leggi sociali identificano il cancelliere --> |
+| **Sir William Beveridge** | rapporto, 3 pilastri, 5 mali | <span class="c-dato">anni '40, durante la guerra</span> <!-- fonte: 10_i_nuovi_welfare/risorse/Il WS Svizzero_27.11.25.txt, righe 89–91 e risorse/trascrizione_09.txt, righe 507–538; la slide conferma il nome e il filmato d'epoca colloca il rapporto durante la guerra --> |
 | **Ferrera** | ricalibratura; *Le politiche sociali*; *The Boundaries of Welfare* | 2006; 2005 |
 | **Saraceno** | *Il welfare. Tra vecchie e nuove disuguaglianze* | 2021 |
 

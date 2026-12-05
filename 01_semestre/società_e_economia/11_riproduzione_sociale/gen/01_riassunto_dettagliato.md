@@ -119,7 +119,8 @@ Fraser aggiunge una quarta D: **destabilizzazione**. L'economia usa la cura da <
 
 Le trasformazioni nascono anche dalle <span class="c-def">lotte di confine</span>, sulla linea tra produzione e riproduzione. <span class="c-dato">Karl Polanyi</span> vedeva un **duplice movimento** (mercato contro protezione sociale); Fraser ne fa un **triplice movimento**, aggiungendo l'emancipazione. Il salario familiare era alleanza mercato + protezione a spese dell'emancipazione; oggi emancipazione + mercato contro la protezione.
 
-La conclusione dell'autrice: non bastano ritocchi alle politiche sociali, serve una trasformazione strutturale. <span class="c-warn">La docente precisa che quella di Fraser è una visione marxista e che un superamento del capitalismo le pare, oggi, molto difficile da intravedere.</span> Accenna anche al rischio che la crisi attuale riproduca lo schema industriale, riportando le donne a casa [?].
+La conclusione dell'autrice: non bastano ritocchi alle politiche sociali, serve una trasformazione strutturale. <span class="c-warn">La docente precisa che quella di Fraser è una visione marxista e che un superamento del capitalismo le pare, oggi, molto difficile da intravedere.</span> Accenna anche al rischio che la crisi attuale riproduca lo schema industriale, riportando le donne a casa.
+<!-- fonte: trascrizione_11.txt, righe 341–357; la docente esplicita il parallelo con la crisi della riproduzione sociale nell'era industriale -->
 
 ## Dove si fa oggi la riproduzione sociale, e cosa riproduce
 
@@ -130,7 +131,8 @@ Secondo Fraser, <span class="c-dato">Arruzza e Bhattacharya</span>, oggi esce in
 3. **Lavoro femminile pagato nelle case** altrui, con forte razzializzazione.
 4. **Comunità curante**: ad esempio chi si occupa dell'anziana vicina di casa.
 
-<span class="c-tesi">Anche fuori casa, la cura mantiene i tratti del lavoro domestico: pagata poco, poco valorizzata, precaria e logorante.</span> <span class="c-es">Esempio della docente: a parità di età, formazione e ore, tra un apprendista muratore e uno del settore cura/domestico [?] ballano due-trecento [?] al mese.</span> Per lei l'unica ragione è il disconoscimento: se le donne lo fanno gratis a casa, fuori si può pagare poco.
+<span class="c-tesi">Anche fuori casa, la cura mantiene i tratti del lavoro domestico: pagata poco, poco valorizzata, precaria e logorante.</span> <span class="c-es">Esempio della docente: a parità di età, formazione e ore, tra un apprendista muratore e uno nel lavoro domestico ballano due-trecento [?] al mese.</span> Per lei l'unica ragione è il disconoscimento: se le donne lo fanno gratis a casa, fuori si può pagare poco.
+<!-- fonte: trascrizione_11.txt, righe 424–436, e lezione donne e economia def.txt, righe 399–404; la docente esemplifica la svalorizzazione confrontando l'edilizia con il lavoro domestico -->
 
 ### Non si riproducono solo i corpi
 
@@ -140,7 +142,8 @@ Paradosso: chi dovrebbe ribellarsi (le donne) è spesso chi, senza colpa, traman
 
 ### E il Nord Europa?
 
-In aula qualcuno cita i paesi scandinavi. La docente concorda che lì la redistribuzione sia migliore (congedi parentali divisi, uomini più coinvolti; cita l'Islanda [?]) ma invita alla prudenza. Politiche positive, ma:
+In aula qualcuno cita i paesi scandinavi. La docente concorda che lì la redistribuzione sia migliore (congedi parentali divisi, uomini più coinvolti; cita l'Islanda) ma invita alla prudenza. Politiche positive, ma:
+<!-- fonte: trascrizione_11.txt, righe 361–381; la docente nomina esplicitamente l'Islanda -->
 
 - servono anche a **garantirsi manodopera**, dove ce n'è meno di riserva;
 - il peso resta più sulle donne;
@@ -196,7 +199,8 @@ La docente riassume: agli uomini soldi e riparazioni, il resto prevalentemente a
 
 E "svolto da entrambi"? Non sappiamo in che proporzione. Spesso gli uomini fanno la parte visibile (asilo, parco giochi); pulire, nutrire e restare a casa col bimbo malato tocca a lei. E c'è il <span class="c-def">carico mentale</span>: anche se dividi i compiti, chi pensa a cosa va fatto, al regalo per il compleanno dell'amica? È come in un gioco di ruolo: uno combatte, ma chi tiene l'inventario e la mappa è sempre la stessa persona.
 
-<span class="c-es">Da qui il libro di una vignettista, *Bastava chiedere*, con la frase classica "ma se me dicevi lo facevo".</span> <span class="c-warn">La docente precisa: non è un'accusa ai singoli uomini, ma il risultato di una socializzazione funzionale al sistema.</span> Conclude segnalando un video di Michela Murgia [?] (dal minuto 5).
+<span class="c-es">Da qui il libro di una vignettista, *Bastava chiedere*, con la frase classica "ma se me dicevi lo facevo".</span> <span class="c-warn">La docente precisa: non è un'accusa ai singoli uomini, ma il risultato di una socializzazione funzionale al sistema.</span> Conclude segnalando un video di Michela Murgia (dal minuto 5).
+<!-- fonte: trascrizione_11.txt, righe 545–555, e lezione donne e economia def.txt, riga 377; il cognome e il tema del carico mentale identificano Michela Murgia, la slide conferma il minuto -->
 
 ### Discriminazioni e parità "verso il basso"
 

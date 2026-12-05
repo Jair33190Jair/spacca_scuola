@@ -81,7 +81,7 @@ Sostenibilità e Benessere · Sessione 01
 
 ## QCPR 2012 — Riforma del sistema ONU
 
-- <span class="c-def">**Risoluzione 67/226**</span> adottata per consenso, dicembre 2012
+- <span class="c-def">**Risoluzione 67/226**</span> adottata per consenso, dicembre 2012 · 189 paragrafi operativi <!-- fonte: trascrizione_01.txt, righe 64–75, e a resolution for a quiet revolution.txt, riga 674; la risoluzione A/RES/67/226 citata nella lettura termina al paragrafo 189 (p. 30) -->
 - <span class="c-dato">Facilitata da **Pio Wennubst** (docente)</span>
 - Problemi affrontati:
   - **Frammentazione** → agenzie ONU come feudi separati, 17.000 report/anno

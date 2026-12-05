@@ -16,7 +16,8 @@ Società e economia · Sessione 03 · 28 settembre 2025 (data delle slide)
 
 Il docente lo dice subito: non è una lezione di economia né di curve di domanda e offerta. Vuole darti **punti di ancoraggio** per capire da dove vengono le idee che orientano, controllano e valutano il lavoro sociale.
 
-Secondo il docente queste idee suonano a volte balzane e sono spesso intrise di ideologia. Il settore sociale e quello sanitario ne sono molto esposti, e non sempre in senso positivo. Fino a qualche decennio fa il ruolo dominante spettava ai giuristi; oggi pesa soprattutto il linguaggio degli economisti [?]. È un linguaggio opaco, a volte volutamente: dietro passano decisioni che ti toccano da vicino.
+Secondo il docente queste idee suonano a volte balzane e sono spesso intrise di ideologia. Il settore sociale e quello sanitario ne sono molto esposti, e non sempre in senso positivo. Fino a qualche decennio fa il ruolo dominante spettava ai giuristi, dice il docente. Oggi pesa soprattutto il linguaggio degli economisti. È un linguaggio opaco, a volte volutamente: dietro passano decisioni che ti toccano da vicino.
+<!-- fonte: trascrizione_03.txt, righe 80–101, e Lezione 3 Classici e neoclassici.txt, righe 255–261; a voce il docente esplicita il confronto con i giuristi -->
 
 La domanda di partenza, nelle slide, è provocatoria:
 
@@ -40,9 +41,10 @@ Il pensiero classico si consolida nel <span class="c-dato">XVIII secolo</span> e
 Si passa da una società agricola, che seguiva i ritmi lenti delle stagioni, a una società industriale. Miniere e opifici esistevano già, ma la novità è la scala: compaiono in modo netto due **classi sociali**.
 
 - **Capitalisti**: possiedono fabbriche e macchinari.
-- **Lavoratori salariati**: vendono la propria forza lavoro in cambio di un salario. Spesso sono bambini, anche dai 6-7 anni [?].
+- **Lavoratori salariati**: vendono la propria forza lavoro in cambio di un salario. Il lavoro minorile è diffuso e coinvolge anche bambini di 6–7 anni. <!-- fonte: trascrizione_03.txt, righe 225–230, e trascrizione_04.txt, righe 215–218; entrambe le lezioni precisano l'età dei bambini -->
 
-Il salario serve alla **sussistenza**, cioè a riprodursi come forza lavoro: mangiare, mantenere la famiglia, crescere figli che prenderanno il tuo posto in fabbrica. Da qui il termine **proletariato**: la cui ricchezza sta nei figli, nella prole [?].
+Il salario serve alla **sussistenza**, cioè a riprodursi come forza lavoro: mangiare, mantenere la famiglia, crescere figli che prenderanno il tuo posto in fabbrica. Il docente collega il termine **proletariato** alla prole, i figli che rappresentano la ricchezza dei lavoratori.
+<!-- fonte: trascrizione_03.txt, righe 232–242; il docente collega il nome della classe ai figli e alla riproduzione della manodopera -->
 
 I pensatori di riferimento sono <span class="c-dato">Adam Smith</span> e <span class="c-dato">David Ricardo</span>, il fulcro della scuola, più <span class="c-dato">Malthus</span> (citato nelle slide). Hanno assistito al cambiamento "in diretta", come noi oggi con digitalizzazione e intelligenza artificiale. Il titolo dell'opera di Smith dice già tutto: <span class="c-dato">*Indagine sulla natura e le cause della ricchezza delle nazioni*</span>.
 
@@ -145,7 +147,8 @@ Il protagonista è l'<span class="c-def">homo oeconomicus</span>, un agente che:
 - possiede un **sistema completo e ordinato di preferenze**;
 - sceglie gli strumenti migliori per il proprio interesse, massimizzando il proprio benessere.
 
-È come giocare a Fallout con la mappa già svelata e la guida aperta sul finale. <span class="c-es">Se preferisce le mele alle pere e le pere alle ciliegie, preferirà le mele alle ciliegie</span>: un individuo perfettamente prevedibile (a lezione si parla di principio di transitività [?]).
+È come giocare a Fallout con la mappa già svelata e la guida aperta sul finale. <span class="c-es">Se preferisce le mele alle pere e le pere alle ciliegie, preferirà le mele alle ciliegie</span>: un individuo perfettamente prevedibile (principio di transitività delle preferenze).
+<!-- fonte: trascrizione_03.txt, righe 635–639; l'esempio con i tre frutti identifica la transitività -->
 
 <span class="c-warn">Il docente sottolinea che un simile individuo non esiste nella realtà. Eppure gli economisti ragionano come se esistesse.</span>
 
@@ -191,8 +194,8 @@ Secondo il docente è una trappola in cui non devi cadere. Esiste una forma di d
 
 Lo trovi anche nelle norme che orientano il lavoro sociosanitario in Ticino:
 
-- <span class="c-dato">Legge sull'assistenza e cura a domicilio (LACD), 30 novembre 2010</span>: i servizi devono rispondere a criteri di economicità [?].
-- <span class="c-dato">Legge sull'Ente ospedaliero cantonale (EOC), 19 dicembre 2000</span>: gestione secondo il principio di economicità, in maniera efficiente, promuovendo la qualità e l'accesso alle cure.
+- <span class="c-dato">Legge sull'assistenza e cura a domicilio (LACD), 30 novembre 2010</span>: per essere riconosciuti, i servizi devono rispettare il principio di economicità. <!-- fonte: Lezione 3 Classici e neoclassici.pdf, p. 8, slide 15, e trascrizione_03.txt, righe 706–710; l'art. 11 cita l'economicità tra i requisiti per il riconoscimento -->
+- <span class="c-dato">Legge sull'Ente ospedaliero cantonale (EOC), 19 dicembre 2000</span>: gestione secondo criteri di efficienza ed economicità, promuovendo la qualità e l'equità di accesso alle cure. <!-- fonte: Lezione 3 Classici e neoclassici.pdf, p. 8, slide 16, e trascrizione_03.txt, righe 712–716; l'art. 2 precisa che va promossa l'equità di accesso -->
 
 Secondo il docente è un **ossimoro**: da un lato si chiede efficienza e contenimento dei costi, dall'altro di mantenere e possibilmente migliorare la qualità.
 

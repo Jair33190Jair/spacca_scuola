@@ -147,7 +147,7 @@ A lungo questa svolta è stata letta come un passaggio dalla crudeltà all'**uma
 
 ### La critica: l'antipsichiatria
 
-Negli anni '70 l'**antipsichiatria** (in Italia soprattutto <span class="c-dato">Franco Basaglia</span>; a Londra uno psichiatra che la trascrizione chiama "Ronaldo" [?]) vede nell'ospedale psichiatrico un luogo di coercizione violenta: niente catene, ma camicie di forza, elettroshock, lobotomia (pensa al film <span class="c-es">*Qualcuno volò sul nido del cuculo*</span>). E contesta il principio stesso della **separazione** dei malati mentali. Oggi molte comunità terapeutiche fanno invece circolare sani e malati.
+Negli anni '70 l'**antipsichiatria** (in Italia soprattutto <span class="c-dato">Franco Basaglia</span>; a Londra <span class="c-dato">Ronald Laing</span>) vede nell'ospedale psichiatrico un luogo di coercizione violenta: niente catene, ma camicie di forza, elettroshock, lobotomia (pensa al film <span class="c-es">*Qualcuno volò sul nido del cuculo*</span>). E contesta il principio stesso della **separazione** dei malati mentali. Oggi molte comunità terapeutiche fanno invece circolare sani e malati. <!-- fonte: risorse/trascrizione_02.txt, righe 310-317; 03_interazione_sociale/risorse/Goffman Asylums pp 9-101.txt, righe 259-260; la lettura identifica Ronald Laing come antipsichiatra -->
 
 Il manuale lo chiama <span class="c-def">**de-istituzionalizzazione**</span>: dopo gli anni '70 sono stati in parte smantellati ospedali psichiatrici, brefotrofi, istituti per minori e disabili.
 
@@ -263,7 +263,7 @@ Come un giardino: non è "natura", è il risultato di scelte umane. Proprio per 
 | Continuum di istituzionalizzazione | Gradi diversi di controllo sociale, dalle carceri alle buone maniere |
 | De-istituzionalizzazione | Perdita di forza o smantellamento di istituzioni (es. ospedali psichiatrici dopo gli anni '70) |
 | Eso-istruzione | Educazione affidata a un ente esterno alla famiglia |
-| Antipsichiatria | Movimento anni '70 (Basaglia) contro coercizione e separazione dei malati mentali |
+| Antipsichiatria | Movimento anni '70 (Basaglia e Ronald Laing) contro coercizione e separazione dei malati mentali <!-- fonte: 03_interazione_sociale/risorse/Goffman Asylums pp 9-101.txt, righe 259-260; la lettura identifica Laing come antipsichiatra --> |
 | Panopticon | Carcere di Bentham: un sorvegliante vede tutti senza essere visto |
 | Istituzione totale | Per Goffman: luogo chiuso che controlla tutta la vita e spoglia l'identità |
 | Normalizzazione | Distinguere normale da deviante e spingere verso la norma |

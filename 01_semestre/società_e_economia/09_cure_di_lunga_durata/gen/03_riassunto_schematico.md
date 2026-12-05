@@ -51,7 +51,7 @@ Società e economia · Sessione 09
 
 ## Risposte
 
-- **Immigrazione** → condizioni pessime → imperialismo della cura
+- **Immigrazione** → condizioni pessime · **imperialismo della cura** → i Paesi più ricchi reclutano personale dai Paesi più poveri, dove spostano il vuoto di cura <!-- fonte: SE_lezione_aa_2025-2026 lavoro cure lunga durata.txt, righe 93–105, e Fraser Ingordo di cura.txt, righe 781–793; la lettura spiega il meccanismo -->
 - **Robot** (Pepper, Paro, Hug) → più lavoro, meno relazione
 
 ## Personale e qualità
@@ -96,7 +96,7 @@ Società e economia · Sessione 09
 | Merçay et al. | Turnover | 2021 |
 | V. Castanet | *Les fossoyeurs* (Orpéa) | n.d. |
 | Chang | *Economia. Istruzioni per l'uso*, cap. 10 | 2015 |
-| SCOHPICA | Intenzione di restare | 2024 |
+| SCOHPICA | Intenzione di restare | Dati 2023, circa 4.000 risposte; riferimento 2024 <!-- fonte: trascrizione_09.txt, righe 636–642, e SE_lezione_aa_2025-2026 lavoro cure lunga durata.txt, riga 170; il docente precisa anno dei dati e campione --> |
 
 ### Parole chiave
 

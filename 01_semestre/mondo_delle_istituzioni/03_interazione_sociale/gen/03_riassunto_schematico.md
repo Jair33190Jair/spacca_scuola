@@ -39,7 +39,7 @@ Il mondo delle istituzioni · Sessione 03
 | | Primari | Secondari |
 |---|---|---|
 | Legami | Affettivi, faccia a faccia | Strumentali, impersonali |
-| Membri | Si conoscono [?] | Non tutti |
+| Membri | Si frequentano direttamente | Non tutti si conoscono e si frequentano <!-- fonte: risorse/interazione sociale 2.10.25.txt, righe 66-71; faccia a faccia nei primari e conoscenza non generale nei secondari --> |
 
 - **Istituzione** → risposta stabile e preordinata; **gruppo** → più flessibile
 

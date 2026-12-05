@@ -147,7 +147,7 @@ Dal gioco organizzato nasce l'<span class="c-def">**altro generalizzato**: l'att
 
 <span class="c-es">In biblioteca non alzi la voce anche se nessuno ti ha detto niente.</span> Qualcuno te l'ha dovuto insegnare, magari con qualche sanzione.
 
-Il contrario è quando l'altro generalizzato ci manca: <span class="c-es">invitati a un ballo a Vienna [?], ci presentiamo in jeans</span>. Brutta figura: di quel contesto non abbiamo interiorizzato le regole.
+Il contrario è quando l'altro generalizzato ci manca: <span class="c-es">invitati a un ballo a Vienna, ci presentiamo in jeans</span>. Brutta figura: di quel contesto non abbiamo interiorizzato le regole. <!-- fonte: risorse/trascrizione_04.txt, righe 379-387; l'esempio orale precisa il luogo e l'abbigliamento -->
 
 ## 6. Ruoli e conoscenza: cosa aggiunge la lettura
 

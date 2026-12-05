@@ -48,7 +48,7 @@ Il mondo delle istituzioni · Sessione 02
 - XX secolo: **diritto alla salute**, cure gratuite per tutti.
 - <span class="c-dato">Narrenturm, Vienna 1784</span>: primo manicomio.
 - <span class="c-dato">Pinel</span>: fondatore della psichiatria moderna, libera gli alienati dalle catene; cura in ambiente strutturato con un medico.
-- Lettura umanitaria (la docente la condivide in buona parte) vs **antipsichiatria** anni '70 (<span class="c-dato">Basaglia</span>): coercizione e **separazione** messe in discussione.
+- Lettura umanitaria (la docente la condivide in buona parte) vs **antipsichiatria** anni '70 (<span class="c-dato">Basaglia e Ronald Laing</span>): coercizione e **separazione** messe in discussione. <!-- fonte: 03_interazione_sociale/risorse/Goffman Asylums pp 9-101.txt, righe 259-260; la lettura identifica Laing come antipsichiatra -->
 - **De-istituzionalizzazione**: chiusura parziale di manicomi e istituti. <span class="c-es">Internamenti amministrativi in Svizzera fino al 1981.</span>
 - Opinione della docente: il valore della medicina e dell'assistenza pubblica non si discute; ma oggi i farmaci rischiano di "contenere" disagi che sono anche sociali.
 

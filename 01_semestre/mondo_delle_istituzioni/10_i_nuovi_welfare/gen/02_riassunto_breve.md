@@ -72,7 +72,7 @@ Sono riferimenti, non fotocopie: ogni Stato sviluppa un proprio regime.
 - Sicurezza sociale federale, nessuna variante cantonale.
 - Ambiti: politiche familiari, sanità, assistenza sociale, anziani (Spitex), formazione e occupazione, integrazione.
 - Politiche familiari: per il docente, punto di forza innovativo.
-- <span class="c-warn">Sussidi ai premi di cassa malati: competenza cantonale.</span>
+- <span class="c-warn">Sussidi ai premi di cassa malati (RIPAM in Ticino): competenza cantonale.</span> <!-- fonte: risorse/trascrizione_10.txt, righe 508–511 e risorse/Il welfare ticinese_27.11.25.txt, righe 36–38; la spiegazione sulla riduzione del premio di cassa malati identifica la sigla ticinese -->
 - **Assistenza:** gestita dal Cantone in Ticino, dai Comuni altrove; i Comuni ticinesi rimborsano una quota in base ai beneficiari.
 
 ---

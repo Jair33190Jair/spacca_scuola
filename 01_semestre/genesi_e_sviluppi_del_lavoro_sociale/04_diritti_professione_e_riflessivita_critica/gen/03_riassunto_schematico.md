@@ -40,7 +40,7 @@ Genesi e sviluppi del lavoro sociale · Sessione 04
 
 - **Settlements** → vivere nelle aree povere; ridurre distanze sociali e diseguaglianze.
 - **Stato** → intervento diretto sostenuto dai settlements; diffidenza prevalente nelle COS, con eccezioni.
-- **Addams** → vicini, comunità, bisogni collettivi, indagini di quartiere e interlocuzione politica.
+- **Addams (Chicago, 1889)** → vicini, comunità, bisogni collettivi, indagini di quartiere e interlocuzione politica. <!-- fonte: Biffi e PASINI 2018 capp 6 e 7 Principi e fondamenti del lavoro sociale.txt (lezione 02), riga 841; la lettura conferma luogo e data della Hull House. -->
 - **Attività** → <span class="c-es">sostegno bambini, mense, musica, feste, incontri.</span>
 - **Salomon** → povertà legata all'economia capitalistica; necessaria regolazione dello Stato.
 - **Due pilastri** → <span class="c-impl">sostenere la persona ↔ trasformare l'ambiente.</span>

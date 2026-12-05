@@ -38,9 +38,9 @@ Il potere statale è diviso in tre, a ogni livello:
 
 | Potere | Federale | Cantonale / comunale |
 |---|---|---|
-| **Legislativo** (fa le leggi) | Assemblea federale: le due Camere insieme, tra cui il Consiglio nazionale | [?] passaggio disturbato nella trascrizione |
+| **Legislativo** (fa le leggi) | Assemblea federale (Consiglio nazionale e Consiglio degli Stati) | Gran Consiglio (Ticino), Consiglio comunale <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 241–257; la tabella nomina le due Camere e gli organi cantonale e comunale --> |
 | **Esecutivo** (governa) | Consiglio federale | Consiglio di Stato (cantonale) |
-| **Giudiziario** (giudica) | Tribunale federale, Tribunale penale federale [?] | tribunali cantonali; **nessun tribunale a livello comunale** |
+| **Giudiziario** (giudica) | Tribunale federale, Tribunale penale federale <!-- fonte: risorse/trascrizione_08.txt, righe 67–69; la docente distingue il tribunale penale, la slide della lezione 07 raggruppa i tribunali federali --> | tribunali cantonali; **nessun tribunale a livello comunale** |
 
 Decidono ad esempio i giudici di pace, le autorità penali, il magistrato dei minorenni. <span class="c-impl">Contro le loro decisioni si può ricorrere al tribunale cantonale e poi al Tribunale federale.</span>
 
@@ -136,7 +136,7 @@ Come scorre la linfa, nel campo della disabilità:
 
 ## 6. La Costituzione federale
 
-Per la docente la Costituzione è la **colonna vertebrale** dello Stato, il patto comune [?] della società. Lo si vede nel **preambolo**: il popolo e i Cantoni danno il potere allo Stato, e ognuno è libero solo usando la sua libertà in questo quadro. E soprattutto:
+Per la docente la Costituzione è la **colonna vertebrale** dello Stato, il patto comune della società. <!-- fonte: risorse/trascrizione_08.txt, righe 227–236; 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 189–190; la slide la presenta come evoluzione del contratto sociale --> Lo si vede nel **preambolo**: il popolo e i Cantoni danno il potere allo Stato, e ognuno è libero solo usando la sua libertà in questo quadro. E soprattutto:
 
 > <span class="c-tesi">La forza di un popolo si commisura al benessere dei più deboli dei suoi membri.</span>
 
@@ -187,11 +187,11 @@ Mnemotecnica botanica: pensa a una **potatura**. Ti serve un'autorizzazione (bas
 
 ### L'esempio che abbiamo vissuto tutti: il COVID
 
-Durante il confinamento siamo stati limitati in molti diritti: **libertà di movimento**, libertà religiosa, lavoro, sport, relazioni personali (<span class="c-es">bambini con genitori separati che per mesi non hanno visto l'altro genitore</span>), libertà civica [?]. Rileggiamolo con l'art. 36:
+Durante il confinamento siamo stati limitati in molti diritti: **libertà di movimento**, libertà religiosa, lavoro, sport, relazioni personali (<span class="c-es">bambini con genitori separati che per mesi non hanno visto l'altro genitore</span>), libertà civica. <!-- fonte: risorse/trascrizione_08.txt, righe 328–330 e 335–339; la docente cita espressamente la libertà civica e fa l'esempio del voto --> Rileggiamolo con l'art. 36:
 
 - **Base legale?** Sì, la **legge sulle epidemie** permetteva queste limitazioni.
 - **Nucleo intangibile?** Rispettato: le limitazioni erano temporanee, nessuno ha detto "non si voterà mai più".
-- **Interesse pubblico?** Sì, la salute pubblica, accanto a interessi privati di ciascuno di noi (passaggio disturbato [?]).
+- **Interesse pubblico?** Sì, la salute pubblica, accanto a interessi privati di ciascuno di noi. <!-- fonte: risorse/trascrizione_08.txt, righe 339–344; nell'esempio la docente menziona sia la salute pubblica sia gli interessi individuali -->
 - **Proporzionalità?** Qui, osserva la docente, <span class="c-warn">si può discutere</span>.
 
 La docente accenna a un precedente (passaggio disturbato, data [?]): nel <span class="c-dato">1951</span> un'iniziativa chiese di restituire al Parlamento i poteri presi dal Consiglio federale per la Seconda guerra mondiale.

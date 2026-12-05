@@ -22,7 +22,8 @@ Il punto di partenza riprende la lezione 03. Per i classici la disuguaglianza è
 
 Da qui la frase forte delle slide: Marx spiega perché voi assistenti sociali avete sempre lavoro. Il vostro campo d'azione non è un'eccezione, ma *la prova vivente delle contraddizioni del capitalismo*. Il docente aggiunge subito che avere sempre lavoro non significa avere un lavoro riconosciuto e sostenuto. Chi lavora nel sociale subisce gli stessi fenomeni di chi aiuta: ritmi a volte insostenibili, salari sempre meno adeguati, soprattutto per chi entra oggi nel mercato del lavoro.
 
-Il docente porta alcuni esempi sui giovani di <span class="c-dato">15-24 anni</span>. Esclusi gli apprendisti [?], circa <span class="c-dato">un terzo</span> ha un contratto a tempo determinato, spesso breve, e di questi circa il <span class="c-dato">40%</span> sono stage [?]. Il tema pesa perché in Svizzera i **diritti sociali** (disoccupazione, infortuni, malattia, pensione) dipendono dalla posizione sul mercato del lavoro. <span class="c-impl">Se il lavoro manca o è pagato poco, si indeboliscono anche i diritti.</span>
+Il docente porta alcuni esempi sui giovani attivi di <span class="c-dato">15-24 anni</span>. Esclusi gli apprendisti, circa <span class="c-dato">un terzo</span> ha un contratto a tempo determinato, spesso breve. Di questi contratti, secondo il docente circa il <span class="c-dato">40%</span> sono stage. Il tema pesa perché in Svizzera i **diritti sociali** (disoccupazione, infortuni, malattia, pensione) dipendono dalla posizione sul mercato del lavoro. <span class="c-impl">Se il lavoro manca o è pagato poco, si indeboliscono anche i diritti.</span>
+<!-- fonte: trascrizione_04.txt, righe 87–97; il docente distingue gli apprendisti dagli altri giovani attivi e precisa la quota di stage tra i contratti a termine -->
 
 ## 2. Marx: la critica radicale
 
@@ -45,7 +46,8 @@ Per i classici il profitto è il carburante: senza prospettiva di guadagno nessu
 
 Ecco la distinzione cruciale. <span class="c-def">Il lavoratore non vende il suo lavoro, ma la sua forza-lavoro: una merce, venduta sul mercato.</span> Non siamo in un'economia schiavista: viene comprata la capacità di lavorare, non la persona.
 
-Come ogni merce, la forza-lavoro vale il tempo di lavoro necessario a riprodurla. Questo valore è il <span class="c-def">salario di sussistenza</span>: quanto serve per vivere, mantenere la famiglia e tornare in fabbrica il giorno dopo. Nell'Ottocento coincideva in pratica con il prezzo del pane, su cui si calibravano anche gli aiuti ai poveri; più avanti si aggiunge qualche bevanda come il caffè [?].
+Come ogni merce, la forza-lavoro vale il tempo di lavoro necessario a riprodurla. Questo valore è il <span class="c-def">salario di sussistenza</span>: quanto serve per vivere, mantenere la famiglia e tornare in fabbrica il giorno dopo. Il prezzo del pane serviva a misurare il costo della vita e a calibrare gli aiuti ai poveri. Tra i beni di sussistenza dell'Ottocento, il docente cita anche il caffè.
+<!-- fonte: trascrizione_04.txt, righe 202–211, e Lezione 4 Marx e Keynes.txt, righe 88–95; a voce il docente aggiunge gli esempi del pane e del caffè -->
 
 ### Il plusvalore in un esempio
 
@@ -55,7 +57,8 @@ Quel valore non pagato è il <span class="c-def">plusvalore</span>. Immaginati i
 
 <span class="c-warn">Occhio ai conti: le slide indicano il plusvalore in 10 Fr., anche se 4 ore valgono 5 Fr. I 10 Fr. riprendono il sovrappiù della maglietta della lezione 03. L'esempio, dichiaratamente schematico, illustra il meccanismo, non una proporzione.</span>
 
-E la realtà era peggio dello schema: giornate fino a <span class="c-dato">16-18 ore</span>, anche per bambini di 6-7 anni [?]. Le prime leggi sulle fabbriche arrivano verso fine Ottocento (in Svizzera, stando alla trascrizione poco chiara, negli anni Settanta [?]).
+E la realtà era peggio dello schema: giornate fino a <span class="c-dato">16-18 ore</span>, anche per bambini di 6–7 anni. Le prime leggi sulle fabbriche arrivano verso fine Ottocento (in Svizzera, stando alla trascrizione poco chiara, negli anni Settanta [?]).
+<!-- fonte: trascrizione_04.txt, righe 213–218, e trascrizione_03.txt, righe 225–230; le due lezioni indicano la stessa età per il lavoro minorile -->
 
 Perché il capitalista può farlo? Non per merito produttivo. Prende molto di più di quanto gli spetterebbe come interesse sul capitale o come compenso per organizzare il lavoro. <span class="c-tesi">Può farlo grazie al monopolio dei mezzi di produzione, mentre il lavoratore non ha alternative: "non per merito, ma per potere".</span>
 
@@ -72,7 +75,8 @@ Marx non ha mai parlato di lavoro sociale. Ai suoi tempi esistevano filantropia,
 | **Effetto** | controllo sociale, intervento "a valle" che preserva il sistema | da "ho fallito io" a "il sistema è strutturalmente ingiusto" |
 | **Orizzonte** | i danni vengono attenuati, le cause restano | rivendicazione collettiva dei diritti |
 
-La parola chiave della seconda è <span class="c-def">coscientizzazione</span>: acquisire consapevolezza delle origini delle disuguaglianze. A questo punto il docente cita un autore il cui nome la trascrizione storpia, forse Paulo Freire [?].
+La parola chiave della seconda è <span class="c-def">coscientizzazione</span>: acquisire consapevolezza delle origini delle disuguaglianze. A questo punto il docente cita Paulo Freire.
+<!-- fonte: trascrizione_04.txt, righe 282–292, e Lezione 3 e 4 Complemento.txt, righe 72–77; il nome e il riferimento alla coscientizzazione identificano Paulo Freire -->
 
 Il docente invita a non fermarsi alla prima chiave di lettura: entrambe sono legittime e non esiste una risposta unica. Ricorda anche che voi stessi, come lavoratori, siete dentro gli stessi meccanismi di chi seguite.
 
@@ -92,15 +96,18 @@ Secondo le slide, l'analisi di Marx dà il vocabolario per denunciare l'ingiusti
 
 ## 4. Keynes: salvare il capitalismo da sé stesso
 
-<span class="c-dato">John Maynard Keynes (1883-1946)</span> nasce l'anno in cui muore Marx. Hanno alcune analogie, ma la meta è diversa: Marx vuole superare il capitalismo verso una società socialista. Keynes, approccio egualitario sotto molti aspetti pur restando un liberale [?], vede il capitalismo lasciato libero come una specie di giungla e nello Stato l'occasione per salvarlo dalle sue contraddizioni. <span class="c-dato">*Teoria generale dell'occupazione, dell'interesse e della moneta* (1936)</span> è l'opera principale.
+<span class="c-dato">John Maynard Keynes (1883-1946)</span> nasce l'anno in cui muore Marx. Hanno alcune analogie, ma la meta è diversa: Marx vuole superare il capitalismo verso una società socialista. Keynes, liberale con un approccio per molti aspetti egualitario, vede il capitalismo lasciato libero come una specie di giungla e nello Stato l'occasione per salvarlo dalle sue contraddizioni. <span class="c-dato">*Teoria generale dell'occupazione, dell'interesse e della moneta* (1936)</span> è l'opera principale.
+<!-- fonte: trascrizione_04.txt, righe 357–365, e Lezione 4 Marx e Keynes.txt, righe 163–167; il docente chiarisce il profilo liberale ed egualitario -->
 
 <span class="c-tesi">Keynes legittima l'intervento dello Stato per due ragioni: giustizia sociale, ma anche efficienza tecnica dell'economia.</span> Lo Stato sociale nasce così come investimento per tutti.
 
 ### Il contesto: la Grande Depressione
 
-I neoclassici dicevano che il mercato si autoregola. Ma negli anni Trenta dalla crisi non si usciva: peggiorava di anno in anno, con una disoccupazione altissima in alcuni paesi (la trascrizione riporta 50-60% [?]) e un decennio tragico, sfociato nella Seconda guerra mondiale.
+I neoclassici dicevano che il mercato si autoregola. Ma negli anni Trenta dalla crisi non si usciva: peggiorava di anno in anno, con una disoccupazione altissima (il docente cita il 50–60% in alcuni Paesi) e un decennio tragico, sfociato nella Seconda guerra mondiale.
+<!-- fonte: trascrizione_04.txt, righe 406–414, e Lezione 4 Marx e Keynes.txt, righe 171–178; la slide parla di disoccupazione di massa e a voce viene indicato l'ordine di grandezza -->
 
-Il docente, per farti sentire quell'epoca, consiglia alcuni romanzi (la slide li intitola "Tre romanzi", ma nella trascrizione i titoli sono quattro): *Furore* (Steinbeck), *La via del tabacco* (Caldwell [?]), *Cielo di sabbia* (autore non chiaro [?]) e *La famiglia Karnowski* di I. J. Singer. Consiglia anche le foto di <span class="c-dato">Dorothea Lange (1895-1965)</span>, autrice di *Migrant Mother*.
+Il docente, per farti sentire quell'epoca, consiglia quattro romanzi: *Furore* (Steinbeck), *La via del tabacco* (Erskine Caldwell), *Cielo di sabbia* (Joe R. Lansdale) e *La famiglia Karnowski* di I. J. Singer. Consiglia anche le foto di <span class="c-dato">Dorothea Lange (1895-1965)</span>, autrice di *Migrant Mother*.
+<!-- fonte: Lezione 4 Marx e Keynes.pdf, p. 7, slide 13, e trascrizione_04.txt, righe 427–442; le quattro copertine confermano titoli e autori -->
 
 ### La rivoluzione: il problema è la domanda
 
@@ -134,7 +141,8 @@ Per Keynes il lavoro sociale è **tre volte produttivo**:
 
 Secondo le slide, siete i beneficiari diretti della rivoluzione keynesiana e la vostra battaglia quotidiana per le risorse è anche una battaglia tra queste due visioni.
 
-<span class="c-es">Il docente chiude con un caso attuale: con i tagli previsti dal preventivo 2026 ai servizi per richiedenti l'asilo si passerebbe da 4 persone per educatore a 13-14, con circa 20 educatori a rischio licenziamento [?].</span>
+<span class="c-es">Il docente chiude con un caso attuale: con i tagli previsti dal preventivo 2026 ai servizi per richiedenti l'asilo si passerebbe da 4 persone per educatore a 13–14 e si parla di circa 20 educatori a rischio di licenziamento.</span>
+<!-- fonte: trascrizione_04.txt, righe 526–535, e Lezione 4 Marx e Keynes.txt, righe 260–272; a voce il docente quantifica l'esempio dei tagli sociali -->
 
 ## 5. Le quattro scuole a colpo d'occhio
 

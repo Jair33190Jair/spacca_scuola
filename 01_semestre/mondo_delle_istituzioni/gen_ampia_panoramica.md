@@ -9,12 +9,12 @@ Semestre 01 · 14 lezioni
 
 > **Note d'esame**
 > - **Certificazione** → **doppia sufficienza**: esame + seminario · (Lez. 01)
-> - **Formato indicato al seminario** → **4-5 domande [?], sceglierne 2**, **1 pagina fronte-retro** ciascuna · (Lez. 14)
+> - **Formato indicato al seminario** → **circa 4-5 domande, sceglierne 2**, **1 pagina fronte-retro** ciascuna · (Lez. 14) <!-- fonte: 14_seminario_devianza/risorse/trascrizione_14.txt, righe 1439–1444, 3092–3096 e 3146; 01_introduzione/risorse/1-Introduzione 180925.txt, righe 68–71; la slide indica solo l'esame scritto, il docente specifica numero, scelta e spazio -->
 >   - da verificare se vale solo per il seminario o per tutto il modulo: la Lez. 13 dice **formato non indicato**
 > - **Domande** → **generali e riflessive, non definizioni**; i testi servono **come esempi** · (Lez. 13, 14)
 > - **Base del seminario** → **4 testi** + **presentazioni** + **capitolo devianza** di *Progetto Sociologia* · (Lez. 14)
 > - **Ripasso** → **un paio di domande per gruppo**: (1) introduzione, interazione sociale, socializzazione · (2) film, disuguaglianze, potere · (3) lezione due e altre [?] · (4) welfare · (Lez. 13)
-> - **Film** → domande dirette escluse [?], utile per potere, Stato, socializzazione · **Testi obbligatori** → calendario sulla piattaforma · (Lez. 13)
+> - **Film** → domande dirette improbabili, utile per potere, Stato, socializzazione · **Testi obbligatori** → calendario sulla piattaforma · (Lez. 13)
 
 ---
 
@@ -52,7 +52,7 @@ Semestre 01 · 14 lezioni
   - **apertura al mondo** → pochi istinti, l'uomo produce se stesso
   - **abitualizzazione** → **tipizzazione reciproca** (azioni X da attori X) → **trasmissione** ("così si fanno queste cose") → **oggettività**
   - **legittimazione** → giustifica l'ordine ai nuovi · **sedimentazione** → esperienza → linguaggio → tradizione
-- **Ciclo** → **esteriorizzazione** (società = prodotto umano) → **oggettivazione** (società = realtà oggettiva) → **interiorizzazione** (uomo = prodotto sociale) · (Lez. 01, 04)
+- **Ciclo** → **esteriorizzazione** (società = prodotto umano) → **oggettivazione** (società = realtà oggettiva) → **interiorizzazione** (uomo = prodotto sociale) · (Lez. 01, 04) <!-- fonte: 01_introduzione/risorse/Berger  Luckmann, cap 2, 67-95.txt, righe 904–913; il testo conferma i termini del ciclo -->
 - **Reificazione** → grado estremo dell'oggettivazione: prodotti umani visti come cose naturali («non ho scelta») · (Lez. 01, 04)
 - **Inerzia istituzionale** → resistenza alle novità + deresponsabilizzazione; rischio di **utenti anonimi** · (Lez. 01)
 - **Immaginazione sociologica** (Mills) → **problemi personali = questioni sociali**; smonta "naturale", stereotipi, senso comune · (Lez. 01)
@@ -83,7 +83,7 @@ Semestre 01 · 14 lezioni
 | | Prima | Dopo | Voci chiave (Lez. 02) |
 |---|---|---|---|
 | **Scuola** | privata, religiosa, élite | pubblica, obbligatoria, gratuita, laica | **Condorcet** · **Gellner**: **eso-istruzione** |
-| **Ospedale** | religioso, per bisognosi | civile, solo malati | **assistenza ≠ cura** · **Pinel** · **Basaglia** |
+| **Ospedale** | religioso, per bisognosi | civile, solo malati | **assistenza ≠ cura** · **Pinel** · **Basaglia e Ronald Laing** <!-- fonte: 02_lo_stato_moderno-e_le_istituzioni/risorse/trascrizione_02.txt, righe 310–317 e 03_interazione_sociale/risorse/Goffman Asylums pp 9-101.txt, righe 259–260; la lettura identifica l'antipsichiatra citato a lezione --> |
 | **Carcere** | attesa della pena | pena principale, chiuso, recupero | **Beccaria** · **Howard** · **Bentham** · **Foucault**: dal corpo all'anima |
 
 - **De-istituzionalizzazione** → chiusura di manicomi e istituti; Svizzera: fine internamenti amministrativi **1981** · (Lez. 02)
@@ -98,7 +98,7 @@ Semestre 01 · 14 lezioni
 
 - **Costruttivismo strutturale genetico** → realtà **costruita** dall'agire, entro regole **oggettive**, **storicamente** modificabili; **il reale è relazionale** · (Lez. 05)
 - **Habitus** → **società iscritta nel corpo**: schemi incorporati di percezione, pensiero, azione · (Lez. 05)
-  - **riproduzione** → chi nasce povero tende a restarlo, anche in Svizzera
+  - **riproduzione** → chi nasce povero tende a restarlo, anche in Svizzera <!-- fonte: 05_disuguaglianze_e_differenze/risorse/trascrizione_05.txt, righe 224–231; per la Svizzera la docente richiama il comunicato dell'Ufficio federale di statistica -->
   - si nota al cambio di contesto: **pesce fuori dall'acqua**
 - **Campo** → microcosmo con regole proprie, **autonomia relativa**; **campo di forze + campo di battaglia** · (Lez. 05)
 - **Capitale** → **accumulabile, trasmissibile, convertibile**, solo se **riconosciuto** nel contesto · (Lez. 05)
@@ -137,8 +137,8 @@ Semestre 01 · 14 lezioni
 | **Locke** | pace, diritti naturali | protegge vita, libertà, proprietà; **altrimenti diritto di opporsi** |
 | **Rousseau** | purezza corrotta | **volontà generale** = bene comune |
 
-- **Costituzione** → **contratto sociale moderno** · **Stato di diritto** → **anche lo Stato sottostà alla legge** · (Lez. 07, 08)
-- **Separazione dei poteri** (Montesquieu) → federale: Assemblea federale, Consiglio federale, Tribunali federali · Ticino: Gran Consiglio, Consiglio di Stato, tribunali cantonali · Comuni: Consiglio comunale, Municipio, **nessun giudiziario** · (Lez. 07, 08)
+- **Costituzione** → **contratto sociale moderno** · **Stato di diritto** → **anche lo Stato sottostà alla legge** · (Lez. 07, 08) <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 189–190; la Costituzione è l'evoluzione del contratto sociale -->
+- **Separazione dei poteri** (Montesquieu) → federale: Assemblea federale, Consiglio federale, tribunali federali (tra cui il Tribunale penale federale) · Ticino: Gran Consiglio, Consiglio di Stato, tribunali cantonali · Comuni: Consiglio comunale, Municipio, **nessun giudiziario** · (Lez. 07, 08) <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 241–275; organi dei tre livelli. 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 67–69; distinzione del tribunale penale -->
   - **ARP** → **rimasta comunale in Ticino**: l'unica autorità che decide a livello comunale, dove non ci sono tribunali <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 -->
 - **Federalismo** → Confederazione, Cantoni, Comuni: diversità + unità + potere vicino ai cittadini · (Lez. 07)
 - **Democrazia diretta** · (Lez. 07, 12)
@@ -168,8 +168,8 @@ Semestre 01 · 14 lezioni
 - **Welfare state** → politiche pubbliche che correggono la distribuzione del mercato; **istituzione non intrinsecamente buona** · (Lez. 09)
 - **Termini** → **Stato assistenziale** (dei critici) · **sicurezza sociale** (misure contro i rischi sociali) · (Lez. 09, 10)
 - **Scopi** → **benessere** · **libertà positiva** · **sicurezza** · (Lez. 09)
-- **Fasi** → leggi per i poveri → **Bismarck** (tutela + controllo del conflitto) → **sperimentazione** (1880-1914) → **consolidamento** → **espansione** (universalismo, "trentennio glorioso") → **crisi** (metà anni '70) → **ricalibratura** · (Lez. 09)
-- **Beveridge** → universalismo, copertura completa; **5 mali**: miseria, malattia, ignoranza, squallore, inattività · (Lez. 09)
+- **Fasi** → leggi per i poveri → **Bismarck** (tutela + controllo del conflitto) → **sperimentazione** (1880-1914) → **consolidamento** → **espansione** (universalismo, "trentennio glorioso") → **crisi** (metà anni '70) → **ricalibratura** · (Lez. 09) <!-- fonte: 09_nascita_ed_evoluzione_del_welfare/risorse/trascrizione_09.txt, righe 408–425; carica, periodo e leggi sociali identificano Otto von Bismarck -->
+- **Rapporto Beveridge** (anni '40, durante la guerra) → universalismo, copertura completa; **5 mali**: miseria, malattia, ignoranza, squallore, inattività · (Lez. 09) <!-- fonte: 10_i_nuovi_welfare/risorse/Il WS Svizzero_27.11.25.txt, righe 89–91 e 09_nascita_ed_evoluzione_del_welfare/risorse/trascrizione_09.txt, righe 522–539; la slide nomina il rapporto, il filmato lo colloca durante la guerra e il docente spiega i cinque mali -->
 - **Esping-Andersen (1990)** → tre regimi (liberale, socialdemocratico e conservatore-corporativo). Le slide presentano anche il modello mediterraneo e quello dell'Europa dell'Est post-socialista · (Lez. 10) <!-- fonte: 10_i_nuovi_welfare/risorse/I modelli di Welfare state in Europa_27.11.25.txt, righe 13, 38, 63, 88, 114–122, 138–140 e 201–202 -->
 
 | Modello (Lez. 10) | Principio | Effetto |
@@ -228,7 +228,7 @@ Semestre 01 · 14 lezioni
 | Lukes | tre dimensioni del potere (1974) | 06 |
 | Weber | tipi di legittimità | 07 |
 | Hobbes · Locke · Rousseau | contratto sociale | 07, 12 |
-| Bismarck · Beveridge | assicurazioni · 5 mali | 09 |
+| Otto von Bismarck · Sir William Beveridge | assicurazioni · 5 mali | 09 <!-- fonte: 09_nascita_ed_evoluzione_del_welfare/risorse/trascrizione_09.txt, righe 408–425 e 507–523; le leggi sociali tedesche e il rapporto inglese identificano i due autori --> |
 | Ferrera | ricalibratura, diamante, secondo welfare | 09, 10, 11 |
 | Esping-Andersen | *The Three Worlds of Welfare Capitalism* (1990) | 10 |
 | Becker · Lemert | *Outsiders* (1963) · devianza primaria/secondaria (1951) | 14 |

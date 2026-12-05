@@ -47,8 +47,8 @@ Mondi del Lavoro · Sessione 03
 
 ## Silicon Valley e il digitale
 
-- **Internet** nasce da un'esigenza militare USA (Guerra Fredda): rete distribuita resistente all'attacco atomico
-- Diffusa dalle **università** negli anni '70-'80
+- Secondo il docente, nella Guerra Fredda la minaccia atomica stimola lo sviluppo di reti distribuite capaci di funzionare anche se un nodo cade <!-- fonte: trascrizione_03.txt, righe 449-463; spiegazione orale delle origini delle reti distribuite -->
+- Le **università** contribuiscono poi alla diffusione di **Internet** dagli anni '70 <!-- fonte: trascrizione_03.txt, righe 463-469; il docente colloca negli anni Settanta la prima diffusione universitaria -->
 - Esplode con i **personal computer** (anni '80) e la caduta del muro di Berlino
 - <span class="c-es">Anni '90: boom finanziario → **bolla dot-com** → crollo nel <span class="c-dato">**2000**</span> → sopravvivono le <span class="c-dato">**GAFAM**</span> (Google, Apple, Facebook/Meta, Amazon, Microsoft)</span>
 - Secondo il prof: il "genio nel garage" è un mito — le grandi trasformazioni digitali sono state possibili grazie a **enormi investimenti pubblici** (università, Stato, militare)

@@ -85,13 +85,13 @@ Uno studio condotto dalla stessa prof.ssa Larenza analizza l'impatto della trans
 
 | Gruppo | Caratteristiche pre-transizione | Traiettoria post-transizione |
 |--------|--------------------------------|------------------------------|
-| Out of employment [?%] | Età 18-24, basso titolo di studio | Rimangono fuori dal mercato del lavoro |
-| Returners [?%] | Titolo post-obbligatorio (<terziario) | Rientrano gradualmente nel mercato |
-| Part-timers [?%] | Età 25+, titolo terziario | Rimangono stabili sul part-time |
-| Strengtheners [?%] | Età 25+, titolo terziario | Rafforzano la presenza (passano al full-time) |
-| Full-timers [?%] | Età 18-24, basso titolo di studio | Rimangono a tempo pieno |
+| Out of employment (16,9%) | Età 18-24, basso titolo di studio | Rimangono fuori dal mercato del lavoro |
+| Returners (12,1%) | Titolo post-obbligatorio (<terziario) | Rientrano gradualmente nel mercato |
+| Part-timers (29,5%) | Età 25+, titolo terziario | Rimangono stabili sul part-time |
+| Strengtheners (11,5%) | Età 25+ | Rafforzano la presenza (passano al full-time) |
+| Full-timers (29,9%) | Età 18-24, basso titolo di studio | Rimangono a tempo pieno |
 
-_[?] Le percentuali esatte dei 5 gruppi non sono leggibili dal testo delle risorse — erano riportate in un grafico. I nomi dei gruppi e le caratteristiche pre-transizione sono verificati dalle slide (Struffolino, Bernardi & Larenza, 2020)._
+<!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 12 (slide 12, titoli e didascalie dei cinque pannelli), e omonimo .txt, righe 189-208; percentuali del campione lette dal grafico e titolo terziario indicato per i Part-timers -->
 
 <span class="c-tesi">La monoparentalità non ha lo stesso impatto per tutte. Come ci si arriva — con quale lavoro, con quale titolo di studio, in quale momento della vita — determina le conseguenze di quell'evento.</span>
 
@@ -133,7 +133,7 @@ Il modello classico del percorso professionale era lineare:
 
 **Evoluzione delle opinioni sulla divisione del lavoro (Ticino, 2023):**
 
-Alla domanda "chi dovrebbe guadagnare per mantenere la famiglia?", risponde "indubbiamente o piuttosto gli uomini" circa il <span class="c-dato">31% [?31,6% — dato da grafico]</span> dei 65+ anni, contro circa il <span class="c-dato">14% [?14,2% — dato da grafico]</span> dei 15-29 anni. <span class="c-impl">Le generazioni più giovani sono socializzate in un contesto culturale con norme di genere più paritarie. Le opinioni cambiano con il tempo storico — anche se i comportamenti reali cambiano più lentamente.</span>
+Alla domanda "chi dovrebbe guadagnare per mantenere la famiglia?", risponde "indubbiamente o piuttosto gli uomini" il <span class="c-dato">31,6%</span> delle persone di 65 anni e più, contro il <span class="c-dato">14,2%</span> delle persone di 15-29 anni. <!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 19 (slide 20, barre gialle del grafico a sinistra), e omonimo .txt, righe 293-303; valori esatti indicati sulle barre --> <span class="c-impl">Le generazioni più giovani sono socializzate in un contesto culturale con norme di genere più paritarie. Le opinioni cambiano con il tempo storico — anche se i comportamenti reali cambiano più lentamente.</span>
 
 ---
 

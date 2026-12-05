@@ -56,7 +56,7 @@ Fin qui ci sei? Il prossimo concetto è il più spendibile per il tuo futuro lav
 
 Le **teorie neoliberiste** mettono in crisi l'impalcatura del welfare. Il docente lo collega all'attualità: i patrimoni di pochissime persone raggiungono ormai cifre paragonabili al prodotto di interi Paesi.
 
-<span class="c-es">Esempio del docente: il compenso approvato per Elon Musk, nell'ordine dei 1000 miliardi [?], contro un PIL svizzero poco sotto i 900 miliardi [?].</span>
+<span class="c-es">Esempio del docente: un compenso nell'ordine dei 1000 miliardi di dollari per Elon Musk, a fronte di un PIL svizzero che il docente stima poco sotto i 900 miliardi.</span> <!-- fonte: risorse/trascrizione_10.txt, righe 181–186 e 09_nascita_ed_evoluzione_del_welfare/risorse/trascrizione_09.txt, righe 584–588; la lezione 09 conferma l'ordine di grandezza del compenso, la 10 esplicita il confronto con il PIL -->
 
 La risposta è il <span class="c-def">welfare mix</span>: combinare pubblico e privato, con «collaborazioni e sinergie tra diversi attori, enti locali, imprese, non profit, associazioni, volontariato» (<span class="c-dato">Saraceno 2003</span>).
 
@@ -179,7 +179,7 @@ Il sistema bilancia autosufficienza e solidarietà, ma ha una <span class="c-war
 
 ### L'inverno demografico
 
-Il docente segnala un articolo sull'effetto dell'immigrazione sulle assicurazioni sociali. La Svizzera vive un <span class="c-def">inverno demografico</span>: non c'è più ricambio generazionale. Servirebbe un tasso di natalità superiore a 2, ma i dati recenti indicano un valore quasi dimezzato [?].
+Il docente segnala un articolo sull'effetto dell'immigrazione sulle assicurazioni sociali. La Svizzera vive un <span class="c-def">inverno demografico</span>: non c'è più ricambio generazionale. Secondo il docente, il tasso di fecondità è quasi la metà della soglia di ricambio, che supera i 2 figli per donna. <!-- fonte: risorse/trascrizione_10.txt, righe 445–455; il docente confronta il dato con la soglia di sostituzione delle generazioni -->
 
 <span class="c-impl">Senza ricambio, la tenuta di tutti questi dispositivi è seriamente a rischio.</span> Secondo l'articolo citato, l'immigrazione può essere un supporto, soprattutto a lungo termine, per non smantellare il sistema.
 
@@ -202,7 +202,7 @@ Il Ticino si inserisce nel quadro svizzero: <span class="c-def">sistema corporat
 Dove il docente si sofferma:
 
 - **Politiche familiari:** secondo lui mettono il Ticino in luce a livello svizzero per proattività e innovazione. Ulteriori sussidi sono stati possibili grazie a un voto popolare legato al <span class="c-dato">2017</span> [?].
-- **Sussidi ai premi (RIPAM [?], nella trascrizione «attivi PAM»):** <span class="c-warn">sono cantonali, quindi non sono garantiti allo stesso modo in ogni Cantone.</span>
+- **Sussidi ai premi (RIPAM):** <span class="c-warn">sono cantonali, quindi non sono garantiti allo stesso modo in ogni Cantone.</span> <!-- fonte: risorse/trascrizione_10.txt, righe 508–511 e risorse/Il welfare ticinese_27.11.25.txt, righe 36–38; la spiegazione sulla riduzione del premio di cassa malati identifica la sigla ticinese -->
 - **Spitex:** realtà ben radicata e organizzata in Ticino.
 
 **L'assistenza sociale** mostra bene il federalismo. In Ticino la gestisce il **Cantone**, che raccoglie le domande tramite sportelli sul territorio (la trascrizione dice «sportelli laVS» [?], nome incerto). In altri Cantoni sono i **Comuni** a rilevare, valutare, decidere ed erogare.

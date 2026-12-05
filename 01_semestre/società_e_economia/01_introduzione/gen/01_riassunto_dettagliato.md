@@ -107,16 +107,16 @@ La parte meno poetica, ma quella che decide il voto.
 
 *Analogia:* due boss nello stesso livello. Se ne batti uno solo, il livello non è finito.
 
-Le slide non dicono se le "letture obbligatorie" dell'esame coincidano con i quattro testi dei seminari [?].
+Le "letture obbligatorie" dell'esame non sono elencate a parte: gli unici testi indicati nelle slide sono i quattro dei seminari (Harari, Chang, Fraser, Di Meglio e Van Vuuren), quindi sono quelli da conoscere. <!-- fonte: 00 SE lezione presentazione aa 2025-2026.txt, righe 134-150 e 170-172; la coincidenza non è detta in modo esplicito, ma non esiste nessun altro elenco di testi -->
 
 ## Capire la povertà: un quadro analitico
 
 L'ultima slide introduce il tema "Capire la povertà e le risposte che suscita" e nomina due approcci:
 
-- <span class="c-def">approccio residuale</span>;
-- <span class="c-def">approccio relazionale</span>.
+- <span class="c-def">approccio residuale</span>: mette l'accento sulle risorse e sulle scelte individuali per farcela sul mercato <!-- fonte: trascrizione_02.txt, righe 301–309, e trascrizione_05.txt, righe 614–621; mercato ritenuto equo e investimento individuale -->;
+- <span class="c-def">approccio relazionale</span>: mette l'accento sui rapporti di forza che creano o mantengono la povertà <!-- fonte: trascrizione_08.txt, righe 591–607, e trascrizione_07.txt, righe 211–223; rapporti di forza e produzione della povertà -->.
 
-<span class="c-warn">Le slide riportano solo questi due nomi, senza definirli [?].</span> Anche il titolo "Contenuti: uno sguardo sociale ai fenomeni economici" compare soltanto nel sommario. Niente panico: i due approcci tornano nelle lezioni successive del modulo (vedi Collegamenti).
+Il titolo "Contenuti: uno sguardo sociale ai fenomeni economici" compare soltanto nel sommario. I due approcci tornano nelle lezioni successive del modulo (vedi Collegamenti).
 
 ---
 
@@ -128,7 +128,7 @@ L'ultima slide introduce il tema "Capire la povertà e le risposte che suscita" 
 | Sguardo critico | Ciò che dovrebbe restare sui fenomeni economici e sociali a fine corso |
 | Metodo di lavoro | Leggere, analizzare e sintetizzare problematiche economiche e sociali |
 | Seminario di lettura | Lettura e discussione di testi in piccoli gruppi, con frequenza obbligatoria |
-| Approccio residuale / relazionale | Due approcci per capire la povertà e le risposte che suscita; definizione assente nelle slide [?] |
+| Approccio residuale / relazionale | Risorse e scelte individuali / rapporti di forza che creano o mantengono la povertà <!-- fonte: trascrizione_08.txt, righe 591–607; confronto tra i due approcci --> |
 
 ---
 
@@ -153,4 +153,4 @@ Il voto finale è composto per il 70% dall'esame individuale scritto finale, sui
 
 - Lezioni precedenti collegate: nessuna, questa è la presentazione iniziale del modulo.
 - Lezioni successive: approccio residuale e approccio relazionale alla povertà ricompaiono nelle risorse delle lezioni 02 (capitalismo), 05 (neoliberismo) e 08 (mercati del lavoro); il capitolo di Harari viene discusso nella lezione 04.
-- Da approfondire: definizione di approccio residuale e approccio relazionale [?]; contenuto del capitolo di Harari, da leggere per il seminario.
+- Da approfondire: contenuto del capitolo di Harari, da leggere per il seminario.

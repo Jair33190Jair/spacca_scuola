@@ -20,7 +20,7 @@ Il docente annuncia due prove:
 
 | Prova | Quando | Come funziona |
 |---|---|---|
-| **"Esamino" del seminario** | Il <span class="c-dato">22</span> [? mese non chiaro nella trascrizione]; orario invertito, seminario alle <span class="c-dato">8:45</span> e poi plenaria | Quattro citazioni tratte dai testi letti: ne scegli una e la commenti alla luce delle discussioni fatte |
+| **"Esamino" del seminario** | Il <span class="c-dato">15 dicembre alle 8:45</span>, prima della lezione plenaria <!-- fonte: trascrizione_09.txt, righe 26–35, e Impresa sociale_1.12.2025.txt, righe 12–21; il docente aggiorna data e orario e la slide conferma la data dell'ultima lezione --> | Quattro citazioni tratte dai testi letti: ne scegli una e la commenti alla luce delle discussioni fatte |
 | **Valutazione finale** | <span class="c-dato">Gennaio</span> | Un testo di circa una pagina, letto sul momento, con domande sui temi del corso |
 
 ## Lo shock del 39%: perché proprio noi?
@@ -32,7 +32,8 @@ Il docente parte da un fatto vissuto come un'umiliazione. Il <span class="c-dato
 1. **Reindustrializzare.** Costringere chi esporta (per esempio la farmaceutica svizzera) a produrre sul suolo americano.
 2. **Contenere il deficit federale**, gonfiato dalle stesse politiche fiscali a favore dei ricchi.
 
-Dietro c'è il disastro della globalizzazione in casa americana: le multinazionali hanno spostato la produzione in Cina, Taiwan, Vietnam, dove lavoro e fisco costano meno. Regioni come il <span class="c-es">Kentucky e Detroit</span> sono rimaste "desertificate", con povertà, emarginazione e droga (il fentanyl [?]). Trump e i neoconservatori hanno cavalcato questa rabbia, dando la colpa ai governi precedenti.
+Dietro c'è il disastro della globalizzazione in casa americana: le multinazionali hanno spostato la produzione in Cina, Taiwan, Vietnam, dove lavoro e fisco costano meno. Regioni come il <span class="c-es">Kentucky e Detroit</span> sono rimaste "desertificate", con povertà, emarginazione e droga (il fentanyl). Trump e i neoconservatori hanno cavalcato questa rabbia, dando la colpa ai governi precedenti.
+<!-- fonte: trascrizione_07.txt, righe 74–80; il contesto della diffusione della droga negli Stati Uniti identifica il fentanyl -->
 
 Il docente nota anche una contraddizione: i dazi finiscono <span class="c-impl">sui prezzi pagati dai consumatori americani</span>, e intanto la "Trump card" serve ad attirare i super-ricchi, mentre agli studenti stranieri il soggiorno viene reso sempre più difficile.
 
@@ -87,7 +88,8 @@ Secondo i lavori di gruppo ha portato quattro vantaggi economici:
 
 Dopo la guerra, sempre secondo i gruppi, export e finanziamenti servono alla ricostruzione. In un *Fallout* sarebbe il mercante che vende a tutte le fazioni e dorme tranquillo.
 
-Il docente però ridimensiona il mito: ricorda che qualcuno parla di <span class="c-tesi">"neutralità mascherata"</span>. Oggi, per lui, la neutralità è **asimmetrica**: la Svizzera si schiera contro l'invasione russa dell'Ucraina e aderisce alle sanzioni, ma non si esprime su quanto accade a Gaza [?], sostenendo di fatto il governo. <span class="c-warn">Questa è una valutazione personale del docente.</span>
+Il docente però ridimensiona il mito: ricorda che qualcuno parla di <span class="c-tesi">"neutralità mascherata"</span>. Oggi, per lui, la neutralità è **asimmetrica**: la Svizzera si schiera contro l'invasione russa dell'Ucraina e aderisce alle sanzioni, ma non si esprime su quanto accade a Gaza, sostenendo di fatto il governo. <span class="c-warn">Questa è una valutazione personale del docente.</span>
+<!-- fonte: trascrizione_07.txt, righe 51–57, e trascrizione_06.txt, righe 748–753; il confronto con l'Ucraina e il riferimento alla Palestina chiariscono il nome Gaza -->
 
 ## Il colonialismo senza colonie
 

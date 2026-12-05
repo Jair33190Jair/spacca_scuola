@@ -46,7 +46,8 @@ Secondo <span class="c-dato">Polanyi</span> (1944, lezione 02) il capitalismo te
 
 <span class="c-warn">Attenzione: il docente insiste che non si tratta di "cattiveria".</span> Bisogna capire i meccanismi, non giudicare. <span class="c-es">Nella Francia del 1750 le famiglie facevano circa dieci figli perché tanti morivano piccoli.</span> Dire "prima era meglio" è ignoranza.
 
-Il concetto da tenere in testa è la **demercificazione**: togliere bisogni elementari dalla logica del profitto. <span class="c-es">Il programma del sindaco di New York [nome non chiaro nella trascrizione], una forma di socialismo democratico municipale [?]: alloggi accessibili e supermercati municipali con cibo di qualità a prezzi accettabili.</span> Infatti, in contesti urbani, più si è poveri più si mangia male: le verdure costano, il pollo fritto no.
+Il concetto da tenere in testa è la **demercificazione**: togliere bisogni elementari dalla logica del profitto. <span class="c-es">Il programma di Zohran Mamdani per New York, una forma di socialismo democratico municipale [?]: alloggi accessibili e supermercati municipali con cibo di qualità a prezzi accettabili.</span> Infatti, in contesti urbani, più si è poveri più si mangia male: le verdure costano, il pollo fritto no.
+<!-- fonte: trascrizione_09.txt, righe 349–365; il riferimento al programma per New York identifica Zohran Mamdani -->
 
 ### Economia neoclassica e neoliberismo
 
@@ -136,7 +137,8 @@ Una quercia non cresce in sei mesi a forza di concime, e la relazione di cura ne
 
 ### Le risposte: immigrazione e robot
 
-Nella maggior parte dei Paesi, Svizzera compresa, la risposta principale è l'**immigrazione**. Le condizioni di lavoro sono pessime, soprattutto a domicilio (la tragedia delle badanti durante il Covid), e il fenomeno aumenta l'<span class="c-def">imperialismo della cura</span> (citato senza definizione nelle slide [?]).
+Nella maggior parte dei Paesi, Svizzera compresa, la risposta principale è l'**immigrazione**. Le condizioni di lavoro sono pessime, soprattutto a domicilio (la tragedia delle badanti durante il Covid). È una forma di <span class="c-def">imperialismo della cura</span>: i Paesi più ricchi reclutano personale di cura da quelli più poveri, spostando su questi ultimi il vuoto di cura.
+<!-- fonte: SE_lezione_aa_2025-2026 lavoro cure lunga durata.txt, righe 93–105, e Fraser Ingordo di cura.txt, righe 781–793; la slide nomina il fenomeno e Fraser ne spiega il meccanismo -->
 
 E la tecnologia? <span class="c-es">Il Giappone ci ha provato (MIT Technology Review, 2023), e Atomic Heart ti aveva già avvertito.</span> Risultato: i robot non hanno risparmiato lavoro, anzi ne creano. Vanno spostati, puliti, avviati, spiegati, sorvegliati.
 
@@ -159,7 +161,8 @@ Lo si sa poco: le ricerche usano soprattutto questionari "chiusi". La frustrazio
 
 Se ne vanno soprattutto i nuovi assunti, spesso entro due anni. <span class="c-warn">A voce il docente dice "un terzo ogni anno" e "lascia il settore": il dato della slide è il 28% di turnover.</span>
 
-L'inchiesta <span class="c-dato">SCOHPICA</span> (personale curante svizzero; a voce: dati 2023, circa 4000 risposte [?]) confronta l'intenzione di restare nella professione: <span class="c-tesi">nelle case per anziani l'intenzione di andarsene è di gran lunga la più alta.</span> Il docente consiglia un film svizzero il cui titolo tedesco significa "eroina" (al femminile, non la droga): una notte in ospedale con un'infermiera, per vedere cosa vuol dire la mancanza di personale.
+L'inchiesta <span class="c-dato">SCOHPICA</span> sul personale curante svizzero confronta l'intenzione di restare nella professione. Il docente indica circa 4.000 risposte raccolte nel 2023. <span class="c-tesi">Nelle case per anziani l'intenzione di andarsene è di gran lunga la più alta.</span> Il docente consiglia un film svizzero il cui titolo tedesco significa "eroina" (al femminile, non la droga): una notte in ospedale con un'infermiera, per vedere cosa vuol dire la mancanza di personale.
+<!-- fonte: trascrizione_09.txt, righe 636–642, e SE_lezione_aa_2025-2026 lavoro cure lunga durata.txt, riga 170; il docente precisa anno dei dati e numero di risposte, la slide data il riferimento al 2024 -->
 
 **Che cos'è la qualità delle cure?** Sei indicatori, elaborati solo nel <span class="c-dato">2016</span> (nonostante una legge del 1994) da Curaviva, UFSP, Ufficio federale di statistica e Conferenza dei direttori cantonali della sanità. <span class="c-impl">Non manca qualcuno? Sì: chi lavora.</span>
 
@@ -241,4 +244,4 @@ Offrono misure standardizzate e comparabili e mostrano l'impatto delle crisi. No
 - **Lezione 08:** mercato del lavoro neoclassico e capitolo di Chang.
 - **Lezione 11:** la riproduzione sociale, annunciata dal docente come la parte "nascosta" del sistema.
 - **Da approfondire:** nel modulo Genesi del lavoro sociale, il manifesto e le ragioni per cui lavorare in casa per anziani è così difficile.
-- **Esame:** a dicembre l'esame di seminario [?]; un estratto di testo fa da base a una riflessione generale, non a domande su una singola frase.
+- **Esame:** prova di seminario il <span class="c-dato">15 dicembre alle 8:45</span>. Un estratto di testo fa da base a una riflessione generale, non a domande su una singola frase. <!-- fonte: trascrizione_09.txt, righe 26–35 e 128–137, e Impresa sociale_1.12.2025.txt, righe 12–21; il docente aggiorna il calendario e precisa come si svolge la prova -->

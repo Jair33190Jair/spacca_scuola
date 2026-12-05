@@ -117,8 +117,8 @@ Il **decreto Morisoli**, adottato il <span class="c-dato">19 ottobre 2021</span>
 
 Per il 2024, le slide precisano che il taglio previsto ai sussidi di cassa malati è stato **eliminato durante la discussione parlamentare**. Per il 2026, in aula viene chiarito che il preventivo è ancora in discussione: sono dunque proposte considerate nella situazione di novembre 2025.
 
-<span class="c-es">Il riassetto delle strutture per giovani richiedenti l'asilo diventati maggiorenni</span> prevede una presa a carico meno intensiva. In aula si discutono conseguenze per personale, relazioni educative e figure di riferimento. Nelle slide, la direttrice della Croce Rossa indica il passaggio da un educatore ogni 4,1 ragazzi a uno ogni 13 minorenni [?] nel nuovo centro giovani.
-<!-- fonte: lezione 13 novembre.txt, righe 268-272 e 303-313; trascrizione_09.txt, righe 398-429. Le slide dicono «minorenni» nel secondo rapporto; in aula si precisa che si parla di maggiorenni. -->
+<span class="c-es">Il riassetto delle strutture per giovani richiedenti l'asilo diventati maggiorenni</span> prevede una presa a carico meno intensiva. In aula si discutono conseguenze per personale, relazioni educative e figure di riferimento. Il passaggio discusso in aula è da un educatore ogni 4,1 ragazzi a uno ogni 13 neo-maggiorenni nel nuovo centro giovani.
+<!-- fonte: lezione 13 novembre.txt, righe 268-272 e 303-313; trascrizione_09.txt, righe 398-409 e 421-429; alla riga 427 il docente chiarisce che il secondo rapporto riguarda i maggiorenni. -->
 
 Un'altra pressione sui conti riguarda due iniziative popolari già approvate sui premi di cassa malati. Una propone il contenimento entro il **10% del reddito disponibile** e l'altra l'aumento delle deduzioni fiscali. Le slide riportano una **stima** di circa **350 milioni** tra maggiori costi e minori entrate, senza includerla nel preventivo 2026 o nel piano finanziario.
 <!-- fonte: trascrizione_09.txt, righe 351-447; lezione 13 novembre.txt, slide 17-22. -->

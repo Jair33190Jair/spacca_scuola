@@ -79,7 +79,7 @@ Società e economia · Sessione 08
 - **Ispettorato del lavoro** (ILO n. 81, 1947) sotto pressione. Svizzera: controlli regolari in edilizia, rari nella ristorazione → <span class="c-impl">una convenzione vale la forza di chi la firma.</span>
 - Approccio **residuale** (conta ciò che porti al mercato) vs **relazionale** (più peso collettivo).
 - **Discriminazioni** di genere e origine influenzano i salari (pulizie).
-- **Senso del lavoro**, assente nei neoclassici: cure (qualità contro costi), *bullshit jobs* (Graeber [?]).
+- **Senso del lavoro**, assente nei neoclassici: cure (qualità contro costi), *bullshit jobs* (David Graeber). <!-- fonte: trascrizione_08.txt, righe 641–653; il riferimento al libro sui bullshit jobs identifica David Graeber -->
 
 ---
 

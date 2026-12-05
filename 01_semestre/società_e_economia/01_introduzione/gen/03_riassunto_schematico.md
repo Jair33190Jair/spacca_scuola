@@ -43,7 +43,7 @@ Società e economia · Sessione 01
 
 ## Povertà
 
-- **Quadro analitico** → approccio residuale · approccio relazionale (non definiti nelle slide) [?]
+- **Quadro analitico** → residuale: risorse e scelte individuali · relazionale: rapporti di forza che creano o mantengono la povertà <!-- fonte: trascrizione_08.txt, righe 591–607, e trascrizione_07.txt, righe 211–223; confronto tra i due approcci -->
 
 ---
 

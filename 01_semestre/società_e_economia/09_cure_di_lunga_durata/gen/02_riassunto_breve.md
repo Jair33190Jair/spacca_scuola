@@ -17,7 +17,7 @@ Società e economia · Sessione 09
 - **Capitalismo** → <span class="c-def">sistema di relazioni sociali di produzione</span>; separa **produzione** e **riproduzione**, spesso con violenza (miniere sudafricane, fine Ottocento).
 - Crescita materiale senza precedenti, ma con contraddizioni: **finte merci** (Polanyi) = lavoro, natura, denaro.
 - Non è questione di "cattiveria": capire i meccanismi, non giudicare.
-- **Demercificazione** → togliere bisogni elementari dal profitto (programma del sindaco di New York: alloggi, supermercati municipali).
+- **Demercificazione** → togliere bisogni elementari dal profitto (programma di Zohran Mamdani per New York: alloggi, supermercati municipali). <!-- fonte: trascrizione_09.txt, righe 349–365; il programma per New York identifica Zohran Mamdani -->
 - **Economia neoclassica** → teoria dominante, fine Ottocento; **individualismo metodologico**, massimizzazione dell'utilità, equilibrio senza interventi.
 - **Neoliberismo** → <span class="c-tesi">progetto politico, non teoria</span>: Parigi 1938, egemone dagli anni '70-'80, contro comunismo e soprattutto **socialdemocrazia** (New Deal).
 - <span class="c-warn">Non significa meno Stato</span>: lo Stato diventa strumento di interessi di classe (tasse più basse per i ricchi, contro agenzie come l'EPA).
@@ -47,7 +47,7 @@ Società e economia · Sessione 09
 - **Malattia di Baumol (1993)** → <span class="c-def">servizi alla persona a bassa crescita di produttività</span>: non standardizzabili, qualità legata al lavoro umano.
 - Pagarli è possibile economicamente: il problema è **politico** (pareggio di bilancio).
 - Ironia: il NPM standardizza ciò che non si può standardizzare.
-- **Immigrazione** → principale risposta; condizioni pessime a domicilio; **imperialismo della cura**.
+- **Immigrazione** → principale risposta; condizioni pessime a domicilio; **imperialismo della cura** (il reclutamento da parte dei Paesi più ricchi sposta il vuoto di cura su quelli più poveri). <!-- fonte: SE_lezione_aa_2025-2026 lavoro cure lunga durata.txt, righe 93–105, e Fraser Ingordo di cura.txt, righe 781–793; la lettura spiega il meccanismo -->
 - **Robot (Giappone)** → più lavoro, meno relazione. Pepper, Paro, Hug.
 
 ## La voce del personale

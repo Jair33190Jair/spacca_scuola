@@ -118,9 +118,9 @@ Jony, per memorizzarlo puoi usare questa **analogia didattica nostra**: osservar
 
 I <span class="c-def">**settlements**, insediamenti</span>, esprimono una diversa impostazione. Uomini e donne dei ceti superiori, anche universitari, abitano per un periodo in aree povere per stare a contatto con gli abitanti e ridurre distanze sociali e diseguaglianze. Il passaggio è dal visitare qualcuno al condividere più direttamente il suo ambiente di vita.
 
-Il movimento sostiene l'intervento diretto dello Stato come protezione sociale. Le COS sono invece presentate come prevalentemente contrarie a questa impostazione, pur con differenze interne. In aula il primo insediamento londinese viene collocato nel **1884**; viene poi discussa l'esperienza di **Jane Addams** a **Chicago, nel 1889 [?]**.
+Il movimento sostiene l'intervento diretto dello Stato come protezione sociale. Le COS sono invece presentate come prevalentemente contrarie a questa impostazione, pur con differenze interne. In aula il primo insediamento londinese viene collocato nel **1884**; viene poi discussa l'esperienza di **Jane Addams** a **Chicago, nel 1889**.
 
-<!-- fonte: Mustacchi GSLS 25-26 Lezione 9-10-25 Bozza.txt, righe 256–267; trascrizione_04.txt, righe 381–400. La trascrizione alterna 1989 e 18cento 89; data di Chicago non confermata nelle slide leggibili. -->
+<!-- fonte: Mustacchi GSLS 25-26 Lezione 9-10-25 Bozza.txt, righe 256–267; trascrizione_04.txt, righe 381–400; Biffi e PASINI 2018 capp 6 e 7 Principi e fondamenti del lavoro sociale.txt (lezione 02), riga 841, conferma il 1889 per la Hull House di Chicago. -->
 
 Il tratto più chiaro della spiegazione è il cambiamento di relazione: le persone vengono chiamate **vicini**. Non sono guardate soltanto come destinatarie di beneficenza; si parte dalla comunità e dai suoi bisogni collettivi. Nei quartieri multiculturali descritti in aula si sviluppano attività attraverso cui le persone possono incontrarsi ed esprimere la propria cultura.
 

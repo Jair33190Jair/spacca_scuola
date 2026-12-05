@@ -69,8 +69,8 @@ Mondi del Lavoro · Sessione 03
 
 ## Silicon Valley e le origini del digitale
 
-- **Internet** → nasce da esigenza militare (Guerra Fredda, paura bomba atomica) → rete distribuita
-- Diffusa da **università** anni '70
+- **Secondo il prof** → minaccia atomica (Guerra Fredda) → sviluppo di reti distribuite capaci di funzionare anche se un nodo cade <!-- fonte: trascrizione_03.txt, righe 449-463; spiegazione orale delle origini delle reti distribuite -->
+- **Internet** → le **università** contribuiscono alla diffusione dagli anni '70 <!-- fonte: trascrizione_03.txt, righe 463-469; il docente colloca negli anni Settanta la prima diffusione universitaria -->
 - **Personal computer** → anni '80 (<span class="c-dato">Microsoft, Apple</span>)
 - <span class="c-es">**Bolla dot-com** → anni '90, esplosione finanziaria → crollo <span class="c-dato">2000</span></span>
 - <span class="c-dato">**GAFAM** → sopravvissuti al crollo: Google, Apple, Facebook/Meta, Amazon, Microsoft</span>

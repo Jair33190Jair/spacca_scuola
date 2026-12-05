@@ -8,7 +8,7 @@
 -->
 # Violenza, protezione e prospettive ecosociali
 Genesi e sviluppi del lavoro sociale · Sessione 13 · 11 dicembre 2025
-<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 3–8 e 56 (piè di pagina: 12 dicembre [?]); ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, r. 15 -->
+<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 7 e 56; il frontespizio indica l'11 dicembre 2025 e il piè di pagina il 12 dicembre 2025. ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, r. 15 e A_IndicazioniConferenzaFinale.txt (lezione 14), r. 96, confermano l'11 come data della lezione. -->
 
 > La lezione parte da chi rischia di restare invisibile nella violenza domestica. Il seminario allarga lo sguardo al territorio e all'ambiente. In entrambi i momenti conta capire quali condizioni permettono alle persone di stare meglio e di far sentire la propria voce.
 
@@ -28,10 +28,10 @@ In aula il criterio viene chiarito con due esempi. <span class="c-es">La violenz
 - L'**apprendimento sociale**, ricondotto nelle slide a <span class="c-dato">Bandura, 1977</span>, spiega come l'esposizione alla violenza da piccoli possa aumentare il rischio di subirla o agire violenza da adulti. <span class="c-warn">Trattare la ripetizione come automatica può trasformare la spiegazione in un alibi e spostare la responsabilità dell'autore.</span>
 - Nelle slide le **teorie delle relazioni di potere** spiegano il ricorso alla violenza come tentativo di acquisire potere quando si dispone di poche risorse, anche rispetto al partner. L'**approccio femminista**, discusso in aula, evidenzia l'asimmetria nelle coppie eterosessuali e interpreta la violenza maschile come esercizio di controllo in un contesto patriarcale. In questa prospettiva la violenza delle donne può essere una risposta a quella subita.
 - Il **ciclo della violenza** di <span class="c-dato">Walker, 1979</span> segue tre fasi. La tensione cresce, esplode e lascia spazio alla luna di miele, in cui l'autore cerca di riguadagnare la fiducia della vittima. La speranza di un cambiamento può rendere difficile uscire dalla relazione.
-<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 61–88; trascrizione_13.txt, rr. 89–126 (Walter [?], r. 120) -->
+<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 61–88; la r. 86 attribuisce il ciclo a Walker (1979), reso come Walter in trascrizione_13.txt, r. 120. -->
 
 Il **modello ecologico** di <span class="c-dato">Heise, 1998</span> collega **rischi e protezioni** a livello individuale (storia personale), meso (famiglia, scuola, servizi) e macro (norme e istituzioni). Il genere può incidere su tutti i livelli. In aula si spiega che persone cresciute nella stessa cultura possono seguire traiettorie diverse se, per esempio, insegnanti o campagne di sensibilizzazione offrono loro strumenti per riconoscere la violenza. Come per la crescita di un albero, seguire insieme le radici principali e quelle secondarie aiuta a capire come interagiscono i diversi livelli.
-<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 92–144; trascrizione_13.txt, rr. 128–173 (nome [?], rr. 138–140) -->
+<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 92–144; trascrizione_13.txt, rr. 128–173; la slide a r. 95 attribuisce il modello ecologico a Heise (1998). -->
 
 ### La dinamica della relazione
 
@@ -62,7 +62,7 @@ I <span class="c-def">**dati di registro**</span> derivano da denunce, intervent
 <!-- fonte: trascrizione_13.txt, rr. 268–300, 310–317; Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 219–252, 284–333 -->
 
 Nelle statistiche 2024 dell'<span class="c-dato">Ufficio federale per l'uguaglianza fra donna e uomo (UFU, BFEG nelle slide)</span>, **il 47,4% delle infrazioni domestiche registrate dalla polizia nel 2023** riguarda coppie in corso e il **26%** coppie concluse. Tra le vittime della violenza di coppia le donne rappresentano il **74,2%** nelle coppie in corso e il **76,3%** in quelle concluse. Gli uomini rappresentano rispettivamente il **74,6%** e il **76,3%** degli autori.
-<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 258–268, 693; Guida_contatti_dopo_la_violenza_domestica.txt, rr. 55–57; trascrizione_13.txt, rr. 301–309 (66,3% [?] vittime nelle coppie concluse, 740% [?] autori nelle coppie in corso, totale dei casi con presunto autore uomo [?]) -->
+<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 258–268, 693; alle rr. 265–268 sono riportati il 76,3% di vittime donne nelle coppie concluse e il 74,6% di autori uomini nelle coppie in corso, a fronte delle cifre alterate in trascrizione_13.txt, rr. 301–305. Guida_contatti_dopo_la_violenza_domestica.txt, rr. 55–57. Il dato dell'aiuto alle vittime richiamato a r. 309 è la cella evidenziata nella slide 16 di Lezione 14_Sfide e tensioni nel campo della violenza.pdf (annunciata nel .txt, rr. 275–280): 14.184 casi di violenza di coppia con vittima donna maggiorenne e presunto autore uomo maggiorenne. -->
 
 L'indagine **Killias e colleghi (2012)**, citata nelle slide, stima nel 2011 una **prevalenza a un anno** di vie di fatto e minacce dell'**1,1%** per le donne e dello **0,5%** per gli uomini, su un campione non rappresentativo. Tra questi episodi, rientrano nella sfera domestica il **21–29%** di quelli contro le donne e l'**8–10%** di quelli contro gli uomini. <span class="c-tesi">Registri e indagini rilevano aspetti diversi e indicano entrambi una sovraesposizione delle donne alla violenza domestica.</span>
 <!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 284–333 -->
@@ -86,12 +86,12 @@ Lo <span class="c-dato">studio OPTIMUS, 2018</span>, citato nelle slide, rileva 
 ## La rete svizzera e ticinese
 
 Nelle slide la violenza contro le donne acquista rilievo pubblico dagli <span class="c-dato">anni Settanta</span>, anche per l'azione di associazioni femministe come **Solidarité Femmes**. Le tappe svizzere citate sono il recepimento della Convenzione europea sul risarcimento delle vittime di reati violenti nel **1993**, la **Legge federale concernente l'aiuto alle vittime di reati (LAV)** del **2007** e l'entrata in vigore della Convenzione di Istanbul per la Svizzera nel **2018**. Questa impegna a lavorare su prevenzione, protezione, perseguimento degli autori e coordinamento delle politiche.
-<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 393–415; Rapport K2_09122025.txt, rr. 64–67, 110–111; trascrizione_13.txt, r. 23 (anno della Convenzione [?]) -->
+<!-- fonte: trascrizione_13.txt, rr. 22–25; Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 393–415; Rapport K2_09122025.txt, rr. 64–67, 110–111, 6363; la Convenzione è dell'11 maggio 2011 ed è entrata in vigore per la Svizzera il 1º aprile 2018. -->
 
 In aula la rete viene letta su **tre livelli**. Le basi internazionali e federali danno la cornice, inclusi gli artt. 307–312 del Codice civile per la protezione dei minori. I cantoni organizzano servizi, autorità e misure di polizia. Le organizzazioni lavorano con protocolli, risorse e culture professionali proprie.
 
 Nel quadro studiato da KidsToo, l'allontanamento disposto dalla polizia è di <span class="c-dato">10 giorni in Ticino (art. 9a della Legge sulla polizia) e 14 a San Gallo e Zurigo</span>. Nel Vaud può arrivare a **30 giorni**. La sintesi rileva che, fra i quattro cantoni, solo in Ticino manca un servizio specializzato di aiuto per i minori vittime di violenza domestica.
-<!-- fonte: trascrizione_13.txt, rr. 363–395 (articolo nove [?], rr. 382–383); Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 421–453; Rapport K2_09122025.txt, rr. 2016–2024; Rapport K2_Executive IT.txt, rr. 138–157 -->
+<!-- fonte: trascrizione_13.txt, rr. 363–395; Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 421–453; Rapport K2_09122025.txt, rr. 2016–2024, specifica l'art. 9a della Legge sulla polizia; Rapport K2_Executive IT.txt, rr. 138–157. -->
 
 | Attore in Ticino | Ruolo presentato nelle slide |
 | --- | --- |
@@ -101,7 +101,7 @@ Nel quadro studiato da KidsToo, l'allontanamento disposto dalla polizia è di <s
 | **UAP** · Ufficio dell'aiuto e della protezione | Svolge valutazioni, offre sostegno volontario e attua misure, anche attraverso curatrici e curatori. |
 | **Servizio LAV** · Aiuto alle vittime di reati | Offre aiuto immediato e a lungo termine, anche tramite strutture come le Case delle donne. |
 | **UAR** · Ufficio dell'assistenza riabilitativa | Dà sostegno e consulenza a chi ha agito o si presume abbia agito violenza. |
-<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 457–523; trascrizione_13.txt, rr. 397–426 (sigle ARP, UAP, LAV e UAR poco distinguibili [?], rr. 401–408) -->
+<!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 457–523; trascrizione_13.txt, rr. 397–426; le slide alle rr. 462–473 sciolgono ARP, UAP, Servizio LAV e UAR. -->
 
 Secondo le slide, la polizia avvisa l'ARP quando un minore ha assistito direttamente o indirettamente e informa la Pretura delle misure urgenti adottate. In caso di espulsione informa la vittima dell'aiuto LAV e trasmette i dati della persona espulsa all'UAR anche senza consenso. In aula si spiega che l'ARP decide in un collegio interdisciplinare e che in Pretura decide un giudice unico. <span class="c-impl">Conoscere i mandati aiuta a capire chi decide, chi svolge le valutazioni e a chi deve arrivare un aggiornamento.</span>
 <!-- fonte: Lezione 14_Sfide e tensioni nel campo della violenza.txt, rr. 479–523; trascrizione_13.txt, rr. 408–424; Rapport K2_Executive IT.txt, rr. 94–109, 147–157 -->
@@ -168,7 +168,7 @@ Nei casi esaminati, complessità istituzionale e collaborazione dei genitori inc
 ## Seminario del Gruppo 5 – Prospettive del lavoro sociale
 
 Il **Gruppo 5** mette in dialogo le letture di <span class="c-dato">Joëlle Libois, 2014, e Heather Boetto, 2017</span>, assegnate nella lezione 02. Libois esamina la tensione fra identità professionale, prossimità e gestione dei dossier. Il paradosso di Boetto è che il lavoro sociale è cresciuto attraverso sistemi di welfare legati al capitalismo industriale, che contribuisce allo sfruttamento della natura e a una crisi ambientale dagli effetti diseguali.
-<!-- fonte: consegna lettura testi 2025.txt, rr. 126–134 (lezione 02); ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, rr. 99–120; trascrizione_13.txt, rr. 691–738 (nomi resi come Fu [?], rr. 695–697); Libois_2014_Identità e sfide contemporanee del lavoro sociale in Svizzera_traduzione_ITA.txt, rr. 179–229; Traduzione_ita_Transformative eco-social work_Boetto_2017_def.txt, rr. 17–33, 145–157 -->
+<!-- fonte: consegna lettura testi 2025.txt, rr. 126–134 (lezione 02); ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, rr. 99–120; le rr. 109–113 attribuiscono il modello ecosociale a Boetto e l'identità decentrata a Libois, chiarendo i passaggi di trascrizione_13.txt, rr. 691–738. Libois_2014_Identità e sfide contemporanee del lavoro sociale in Svizzera_traduzione_ITA.txt, rr. 179–229; Traduzione_ita_Transformative eco-social work_Boetto_2017_def.txt, rr. 17–33, 145–157. -->
 
 ### Dalla persona alla rete di relazioni
 
@@ -198,12 +198,12 @@ Pensa al tuo ruolo in un giardino. Ti riconosci parte dell'ambiente, studi come 
 | **Giustizia ambientale** | Guarda all'equa distribuzione delle risorse naturali. In Boetto può mantenere il punto di vista umano al centro. |
 | **Giustizia ecologica** | Condivide l'obiettivo della distribuzione equa, estende la giustizia a tutti i viventi e mette in questione la cultura industriale e consumistica. |
 | **Antropocentrismo ed ecocentrismo** | Il primo pone gli esseri umani al centro. Il secondo li considera parte interdipendente del mondo naturale. |
-<!-- fonte: trascrizione_13.txt, rr. 629–690 (egocentrico [?], rr. 679–686); ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, rr. 70–95; Traduzione_ita_Transformative eco-social work_Boetto_2017_def.txt, rr. 194–218, 222–309, 419–445 -->
+<!-- fonte: trascrizione_13.txt, rr. 629–690; ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, rr. 70–95; alle rr. 90–95 la slide dice «ecocentrica», resa come «egocentrica» alle rr. 680 e 685 della trascrizione. Traduzione_ita_Transformative eco-social work_Boetto_2017_def.txt, rr. 194–218, 222–309, 419–445. -->
 
 Nella discussione sul benessere, il gruppo accosta diritti universali e bisogni soggettivi, che emergono ascoltando le persone. Mette anche a tema i limiti di trasferire in altri contesti modelli appresi nel Nord del mondo. Nella lettura Boetto propone una concezione del benessere che include comunità, relazioni e dimensione spirituale.
 
 In aula il caso fotografico di <span class="c-es">Manacapuru, in Brasile</span> mostra come la siccità possa ostacolare gli spostamenti fluviali e complicare l'accesso ad acqua, cibo e medicine. Il gruppo si chiede quali protezioni siano accessibili alle persone che si spostano per ragioni ambientali e come cambino a seconda del contesto.
-<!-- fonte: trascrizione_13.txt, rr. 718–765 (Maro/Macabu [?], rr. 742, 749), 1156–1181; ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, rr. 124–137; Traduzione_ita_Transformative eco-social work_Boetto_2017_def.txt, rr. 327–345, 419–445 -->
+<!-- fonte: trascrizione_13.txt, rr. 718–765, 1156–1181; ProspettiveLS_presentazioneGSLS_condivisa_FINALE.pdf.txt, rr. 124–137; la r. 136 identifica Manacapuru, reso come Maro/Macabu nella trascrizione. Traduzione_ita_Transformative eco-social work_Boetto_2017_def.txt, rr. 327–345, 419–445. -->
 
 ### Tre esperienze portate dal gruppo
 

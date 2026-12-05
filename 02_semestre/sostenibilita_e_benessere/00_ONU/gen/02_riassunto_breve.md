@@ -74,7 +74,7 @@ Sostenibilità e Benessere · Sessione 01
 ## La riforma ONU: il QCPR 2012
 
 - <span class="c-def">**QCPR** (Quadrennial Comprehensive Policy Review)</span>: risoluzione 67/226, dicembre 2012
-- <span class="c-dato">Facilitata da **Pio Wennubst** (docente del corso): negoziato per consenso, 189 paragrafi operativi</span>
+- <span class="c-dato">Facilitata da **Pio Wennubst** (docente del corso): negoziato per consenso, 189 paragrafi operativi</span> <!-- fonte: trascrizione_01.txt, righe 64–75, e a resolution for a quiet revolution.txt, riga 674; la risoluzione A/RES/67/226 citata nella lettura termina al paragrafo 189 (p. 30) -->
 - Problemi affrontati: frammentazione, finanziamento squilibrato, pratiche amministrative incoerenti, assenza di accountability
 - <span class="c-tesi">Soluzione chiave: **"Delivering as One"** — quattro pilastri: **One Leader** (Resident Coordinator), **One Programme**, **One Budget**, **One Office**</span>
 - **Resident Coordinator**: unico referente politico ONU per paese, attivo anche nei paesi sviluppati — supera definitivamente la logica Nord–Sud

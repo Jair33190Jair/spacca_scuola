@@ -39,7 +39,7 @@ Processi Comunicativi e Relazionali · Sessione 05
 - **Definizione** → aspettativa che si avvera tramite i comportamenti
 - **Effetto Pigmalione** → aspettative positive → prestazioni migliori
 - **Effetto Golem** → aspettative negative → prestazioni peggiori
-- **Operatore** → aprire possibilità, obiettivi raggiungibili
+- **Operatore** → aprire possibilità (von Foerster), obiettivi raggiungibili <!-- fonte: ../risorse/trascrizione_05.txt, righe 751–756; l’imperativo di aprire possibilità identifica il nome trascritto «boom fist» -->
 
 ## 4° assioma — Numerico / analogico
 

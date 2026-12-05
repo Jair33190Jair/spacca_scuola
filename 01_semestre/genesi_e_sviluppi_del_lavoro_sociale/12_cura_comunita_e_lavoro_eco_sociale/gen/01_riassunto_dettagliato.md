@@ -24,7 +24,7 @@ Nel **brainstorming** iniziale si associano all’ambiente la qualità dell’ar
 |---|---|
 | Fine Ottocento | Le condizioni materiali del luogo di vita. Con l’industrializzazione e lo spostamento verso le città, case sovraffollate e strade sporche e insicure pesano sulla salute. Intervenire sul luogo diventa un modo per migliorare la vita di chi lo abita. |
 | Dopoguerra fino agli anni Settanta e Ottanta | Con il **casework**, il fuoco è sul lavoro con la singola persona e sul suo contesto immediato, fatto di relazioni e istituzioni vicine. |
-| Dagli anni Ottanta agli anni Duemila | La **prospettiva ecologico-sistemica** amplia lo sguardo alle interazioni tra i sistemi di vita. Politica ed economia entrano nel quadro perché incidono sulle condizioni locali. In aula si richiama il modello ecologico di Bronfenbrenner [?]. |
+| Dagli anni Ottanta agli anni Duemila | La **prospettiva ecologico-sistemica** amplia lo sguardo alle interazioni tra i sistemi di vita. Politica ed economia entrano nel quadro perché incidono sulle condizioni locali. In aula si richiama il modello ecologico di Bronfenbrenner. <!-- fonte: trascrizione_12.txt, rr. 83–89; «Bronfen Brenner» è la grafia separata del cognome nel richiamo al modello ecologico. --> |
 | Dagli anni Duemila | L’ambiente è anche un **sistema socio-ecologico globale**. Il clima e la qualità di aria, acqua e suolo entrano nelle domande sulla giustizia e sui rischi a cui sono esposte le comunità. |
 
 <!-- fonte: Il Green social work.txt, rr. 3–7, 27–37; trascrizione_12.txt, rr. 43–101, 280–299 -->
@@ -86,8 +86,8 @@ In aula si osserva che molti esempi di Dominelli riguardano comunità che affron
 
 L’**alfabetizzazione ecologica**, discussa in aula, serve a capire i legami tra attività umane, ecosistemi e crisi ambientali. Si ricorda anche che la definizione della professione proposta dalla federazione internazionale dà spazio alle conoscenze indigene accanto ai saperi delle scienze sociali.
 
-Nel passaggio sull’ecocentrismo viene citata una costituzione che avrebbe riconosciuto i diritti della natura nel <span class="c-dato">2008</span>, in un Paese [?]. In aula viene richiamata anche l’idea di **One Health** [?], secondo cui la salute delle persone, degli animali e dell’ambiente è legata.
-<!-- fonte: trascrizione_12.txt, rr. 336–377; r. 338 «nell’orrà», r. 347 «Manel», seguito da «una salute» -->
+Nel passaggio sull’ecocentrismo viene citata una costituzione che avrebbe riconosciuto i diritti della natura nel <span class="c-dato">2008</span>, in un Paese [?]. In aula viene richiamata anche l’idea di **One Health**, secondo cui la salute delle persone, degli animali e dell’ambiente è legata.
+<!-- fonte: trascrizione_12.txt, rr. 336–377; r. 338 «nell’orrà»; alle rr. 347–349 «Manel» è seguito da «una salute» e dal legame tra salute umana, animale e ambientale, che identifica One Health. -->
 
 **Analogia botanica.** Pensa alle radici di un albero. La radice principale è l’idea di essere parte dell’ecosistema. Le radici secondarie sono le conoscenze che ti permettono di capire il terreno. I peli radicali sono le azioni con cui entri in contatto con situazioni concrete. Se ricordi come sono collegate le radici, ritrovi i tre piani anche quando sei stanco.
 
@@ -200,8 +200,8 @@ La domanda passa al lavoro educativo. Quando una famiglia segue un modello diver
 Compare poi il **razzismo per omissione**, che si produce quando le rappresentazioni lasciano invisibili alcune appartenenze. In aula viene raccontato il caso del bambino di una famiglia *traveller* che si riconosce finalmente in un’attività a scuola. Il capitolo di Vandenbroeck presenta l’episodio con un puzzle che raffigura una comunità *traveller* con le sue roulotte.
 <!-- fonte: trascrizione_12.txt, rr. 1122–1139, 1170–1182; lezione 02, IncontroVandenbroeck-Cap4_propostaDT.txt, rr. 575–605, riscontro dell’episodio -->
 
-Nella parte finale si parla della **convivenza delle differenze** come possibilità di dialogare su un piano egualitario. La tolleranza, l’integrazione e l’inclusione sono richiamate per mostrare come cambia il ruolo di chi stabilisce le condizioni dell’accoglienza. Viene evocato anche il precedente storico di Jane Addams [?]. <span class="c-impl">Per il lavoro sociale, dare spazio a famiglie e appartenenze diverse è già un intervento sulla partecipazione.</span> L’esempio della scuola mostra perché può avere senso farlo anche nella pratica quotidiana, prima che emerga un conflitto.
-<!-- fonte: trascrizione_12.txt, rr. 1117–1127, 1155–1182 -->
+Nella parte finale si parla della **convivenza delle differenze** come possibilità di dialogare su un piano egualitario. La tolleranza, l’integrazione e l’inclusione sono richiamate per mostrare come cambia il ruolo di chi stabilisce le condizioni dell’accoglienza. Viene evocato anche il precedente storico di Jane Addams. <span class="c-impl">Per il lavoro sociale, dare spazio a famiglie e appartenenze diverse è già un intervento sulla partecipazione.</span> L’esempio della scuola mostra perché può avere senso farlo anche nella pratica quotidiana, prima che emerga un conflitto.
+<!-- fonte: trascrizione_12.txt, rr. 1117–1127, 1155–1182; «Jy Adams» a r. 1166 richiama Jane Addams, il cui nome è confermato da Biffi e PASINI 2018 capp 6 e 7 Principi e fondamenti del lavoro sociale.txt (lezione 02), rr. 838–845. -->
 
 ---
 

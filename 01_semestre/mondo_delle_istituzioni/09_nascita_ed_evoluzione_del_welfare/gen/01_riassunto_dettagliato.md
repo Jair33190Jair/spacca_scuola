@@ -32,7 +32,7 @@ Il docente (<span class="c-dato">Andrea Banfi</span>) apre con una frase sua, sc
 
 > Il welfare state è un'istituzione complessa; è progettato per essere equo e solidale, e in molti casi lo è veramente. Tuttavia non è intrinsecamente buono e tanto meno perfetto. La sua efficacia dipende da come è strutturato finanziato e gestito e dal contesto politico, economico e culturale in cui opera.
 
-A voce aggiunge una provocazione: dopo "lo è veramente" potrebbe mettere anche un punto interrogativo. <span class="c-tesi">Il welfare non è una cosa buona in sé: vale quanto il modo in cui è costruito.</span> Secondo il docente è anche un tema caldo del dibattito pubblico, dove c'è chi ne approfitta [?], ma resta una base essenziale perché una società possa rispondere ai bisogni dei suoi cittadini.
+A voce aggiunge una provocazione: dopo "lo è veramente" potrebbe mettere anche un punto interrogativo. <span class="c-tesi">Il welfare non è una cosa buona in sé: vale quanto il modo in cui è costruito.</span> Secondo il docente è anche un tema caldo del dibattito pubblico, in cui si discute di possibili abusi, ma resta una base essenziale perché una società possa rispondere ai bisogni dei suoi cittadini. <!-- fonte: risorse/trascrizione_09.txt, righe 22–29; il docente richiama il dibattito su chi potrebbe approfittarne -->
 
 ### Un'istituzione: quindi cura e controllo insieme
 
@@ -40,7 +40,7 @@ Da un intervento in aula nasce un nodo centrale: la **tensione tra controllo e c
 
 Altra domanda d'aula: **chi è "cittadino"?** Il docente lo intende in senso ampio: il sistema si rivolge a chi è presente sul territorio, ma le regole distinguono tra tipi di presenza diversi, come il residente e la persona di passaggio. In aula si aggiunge il caso di chi ha solo un permesso. <span class="c-impl">Il welfare ha quindi anche un lato di inclusività/esclusività: chi rientra lo stabiliscono le regole.</span>
 
-<span class="c-es">Esempio dall'aula: in Svizzera una persona straniera con un certo permesso, se chiede aiuti sociali, rischia di perdere il permesso e di essere allontanata; in un caso la persona ha vinto solo davanti al Tribunale federale.</span> Il docente commenta che bisogna capire quale momento politico sta dietro a una modifica di legge, e che una norma si può applicare in modo più o meno restrittivo: è anche una scelta politica, con differenze nella prassi ticinese [?]. Verrà ripreso nel corso di sicurezza sociale, al secondo semestre.
+<span class="c-es">Esempio dall'aula: in Svizzera una persona straniera con un certo permesso, se chiede aiuti sociali, rischia di perdere il permesso e di essere allontanata; in un caso la persona ha vinto solo davanti al Tribunale federale.</span> Il docente commenta che bisogna capire quale momento politico sta dietro a una modifica di legge, e che una norma si può applicare in modo più o meno restrittivo: in Ticino, osserva, l'articolo non è sempre stato applicato alla lettera. <!-- fonte: risorse/trascrizione_09.txt, righe 232–237; il docente esplicita l'esempio ticinese di applicazione della norma --> Verrà ripreso nel corso di sicurezza sociale, al secondo semestre.
 
 Fin qui il "che cos'è". Ora la parte che ti tocca da vicino.
 
@@ -57,7 +57,7 @@ Il docente è netto: voi lavorerete **dentro** questo sistema. Le slide danno se
 | **Collaborazione** | Il sistema è una rete di professionisti: servono interventi integrati e multidisciplinari, da soli non si va lontano. |
 | **Adattamento** | Le politiche cambiano: devi restare aggiornato. |
 
-Il modello ecologico di <span class="c-dato">Bronfenbrenner</span> [?] (in trascrizione "bran Bre") spunta da una domanda d'aula: dove sta il welfare? Il docente lo colloca nella dimensione più **macro**, da cui si scende fino alla situazione concreta della singola persona. Conoscere il sistema serve proprio a trovare i "passaggi" per arrivare a lei. È come la mappa di Fallout: senza, giri a vuoto anche se il tesoro è a due passi.
+Il modello ecologico di <span class="c-dato">Bronfenbrenner</span> spunta da una domanda d'aula: dove sta il welfare? <!-- fonte: risorse/trascrizione_09.txt, righe 145–150; il riferimento al cronosistema identifica il modello di Bronfenbrenner --> Il docente lo colloca nella dimensione più **macro**, da cui si scende fino alla situazione concreta della singola persona. Conoscere il sistema serve proprio a trovare i "passaggi" per arrivare a lei. È come la mappa di Fallout: senza, giri a vuoto anche se il tesoro è a due passi.
 
 ### Integrazione non è inclusione
 
@@ -103,7 +103,7 @@ Quattro osservazioni del docente:
 - La **qualità della vita** è un tema trasversale a tutti gli ambiti del lavoro sociale.
 - La **sicurezza** non la garantiscono solo esercito e polizia: <span class="c-impl">anche il welfare è un'istituzione di sicurezza.</span>
 - La **povertà** cresce anche nelle società ricche, Svizzera compresa.
-- Il **sistema pensionistico** si sta fragilizzando. <span class="c-es">Lo mostrano le recenti votazioni sull'età di pensionamento delle donne e sulla 13ª AVS, che per alcuni anziani è l'unica entrata.</span> Anche i costi della sanità mettono alla prova il principio di uguaglianza [?].
+- Il **sistema pensionistico** si sta fragilizzando. <span class="c-es">Lo mostrano le recenti votazioni sull'età di pensionamento delle donne e sulla 13ª AVS, che per alcuni anziani è l'unica entrata.</span> Anche i costi della sanità mettono alla prova il principio di uguaglianza. <!-- fonte: risorse/trascrizione_09.txt, righe 327–330 e risorse/Welfare state_20.11.25.txt, righe 258–274; la slide presenta l'accesso universale e a voce il docente solleva il problema dei costi -->
 
 ## 4. La storia: dalle radici alla chioma
 
@@ -117,7 +117,7 @@ Il welfare vero e proprio nasce tra <span class="c-dato">fine Ottocento e inizio
 
 ### I germogli: Bismarck
 
-La parola "germogli" è proprio del docente. Negli <span class="c-dato">anni '80 dell'Ottocento</span> il cancelliere tedesco <span class="c-dato">Otto von Bismarck</span> [?] (in trascrizione il nome è storpiato: "Ottoma") introduce le prime leggi sociali: assicurazioni contro gli infortuni sul lavoro, assicurazioni sanitarie, pensioni di vecchiaia e invalidità. Ci sono ancora oggi.
+La parola "germogli" è proprio del docente. Negli <span class="c-dato">anni '80 dell'Ottocento</span> il cancelliere tedesco <span class="c-dato">Otto von Bismarck</span> introduce le prime leggi sociali: assicurazioni contro gli infortuni sul lavoro, assicurazioni sanitarie, pensioni di vecchiaia e invalidità. Ci sono ancora oggi. <!-- fonte: risorse/trascrizione_09.txt, righe 408–425; carica, periodo e leggi sociali identificano Otto von Bismarck -->
 
 <span class="c-tesi">Ecco di nuovo cura e controllo: le leggi tutelano gli operai, ma servono anche a calmare il conflitto sociale</span> e i movimenti che agitavano le fabbriche.
 
@@ -139,7 +139,7 @@ Copre i **quattro rischi principali**, ancora oggi alla base del sistema: **mala
 
 ### Il rapporto Beveridge
 
-La cornice dell'espansione è il **rapporto Beveridge**, firmato dall'alto funzionario inglese <span class="c-dato">Sir William Beveridge</span> [?] (in trascrizione "Behge" e "Si William Berli"). Progetta un sistema di **social service e social security** su tre pilastri:
+L'alto funzionario inglese <span class="c-dato">Sir William Beveridge</span> firma il **rapporto Beveridge**. <!-- fonte: risorse/trascrizione_09.txt, righe 507–514 e 522–523; 10_i_nuovi_welfare/risorse/Il WS Svizzero_27.11.25.txt, righe 89–91; la slide conferma il nome del rapporto --> Progetta un sistema di **social service e social security** su tre pilastri:
 
 1. **Prestazioni monetarie**
 2. **Servizi sociali e sanitari** accessibili in modo universalistico
@@ -147,7 +147,7 @@ La cornice dell'espansione è il **rapporto Beveridge**, firmato dall'alto funzi
 
 Elementi portanti: **universalismo, contributo collettivo, copertura completa, prevenzione della povertà**.
 
-<span class="c-warn">Sulla data il docente è ambiguo: parla di "secondo dopoguerra", ma il video d'epoca che segnala (anni '40) mostra il programma con la guerra ancora in corso, presentato come parte dello sforzo per battere il nazismo. Inoltre, a voce lo aggancia alla "fase di consolidamento", ma dal contesto si parla dell'espansione [?].</span>
+Il rapporto fu presentato negli <span class="c-dato">anni '40</span>, durante la Seconda guerra mondiale, e fece da riferimento per l'espansione del welfare nel dopoguerra. <!-- fonte: risorse/trascrizione_09.txt, righe 485–505 e 522–533; il video d'epoca colloca il rapporto durante la guerra e la periodizzazione distingue l'espansione successiva -->
 
 Il rapporto ha cinque grandi mali da sconfiggere. Sono i cinque boss finali di Beveridge:
 
@@ -156,7 +156,7 @@ Il rapporto ha cinque grandi mali da sconfiggere. Sono i cinque boss finali di B
 | **Miseria** | Povertà economica |
 | **Malattia** | Mancanza di cure |
 | **Ignoranza** | Scarsa istruzione, analfabetismo |
-| **Squallore** (*squalor*) [?] | Condizioni abitative inadeguate |
+| **Squallore** (*squalor*) <!-- fonte: risorse/trascrizione_09.txt, righe 535–539; i cinque mali di Beveridge e la descrizione delle condizioni abitative identificano il termine inglese --> | Condizioni abitative inadeguate |
 | **Inattività** | Disoccupazione |
 
 Tag: **"MaMI, SI!"** (Miseria, Malattia, Ignoranza, Squallore, Inattività). Secondo il docente sono ancora la cornice del sistema attuale.
@@ -181,7 +181,7 @@ Il docente lo lega a <span class="c-dato">Ferrera</span>, citandolo parlando del
 
 **Ricalibratura distributiva:** riequilibra il grado di protezione tra categorie di cittadini, tra due estremi: **dipendenti pubblici** (in genere una categoria stabile) e **persone in cerca di prima occupazione** (soprattutto giovani che faticano a entrare nel mondo del lavoro).
 
-<span class="c-warn">Attenzione: qui non si parla dei super-ricchi contro tutti gli altri.</span> Il docente fa l'esempio di un bonus da 1000 miliardi di dollari a un miliardario (il nome è storpiato, forse Elon Musk [?]) per chiarire che il punto di Ferrera è un altro: il divario tra categorie più "mediane" della popolazione.
+<span class="c-warn">Attenzione: qui non si parla dei super-ricchi contro tutti gli altri.</span> Il docente cita l'esempio di un compenso nell'ordine dei 1000 miliardi di dollari per Elon Musk per chiarire che il punto di Ferrera è un altro: il divario tra categorie più "mediane" della popolazione. <!-- fonte: risorse/trascrizione_09.txt, righe 584–588 e 10_i_nuovi_welfare/risorse/trascrizione_10.txt, righe 181–186; l'esempio ricorre nella lezione 10, dove il cognome Musk è leggibile -->
 
 ---
 

@@ -14,7 +14,7 @@ Società e economia · Sessione 07
 
 ## Valutazioni
 
-- **Esamino del seminario** (il 22 [? mese non chiaro], seminario alle 8:45): commento di una citazione a scelta tra quattro.
+- **Esamino del seminario** (15 dicembre, ore 8:45): commento di una citazione a scelta tra quattro. <!-- fonte: trascrizione_09.txt, righe 26–35, e Impresa sociale_1.12.2025.txt, righe 12–21; data aggiornata dal docente e confermata dal programma dell'ultima lezione -->
 - **Valutazione finale** (gennaio): testo di una pagina, letto sul momento, con domande.
 
 ## Il dazio del 39%

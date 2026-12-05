@@ -109,7 +109,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 | Chi | Cosa | Quando |
 |---|---|---|
 | <span class="c-dato">Watzlawick, Beavin e Jackson</span> | *Pragmatica della comunicazione umana*, assiomi | — |
-| <span class="c-dato">Gregory Bateson</span> | notizia/comando, lontre [?], doppio legame | doppio legame: anni '50 |
+| <span class="c-dato">Gregory Bateson</span> | notizia/comando, lontre, doppio legame <!-- fonte: ../../02_approccio_sistemico/risorse/1__introduzione.txt, righe 266–272; la lettura conferma che Bateson osservò il gioco delle lontre --> | doppio legame: anni '50 |
 | Luft | esperimento "non comunicare" | — |
 | Marc & Picard | *La scuola di Palo Alto*, cap. 2 | — |
 

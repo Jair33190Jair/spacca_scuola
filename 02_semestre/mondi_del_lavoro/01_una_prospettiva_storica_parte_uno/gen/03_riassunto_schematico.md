@@ -13,19 +13,19 @@ Mondi del lavoro · Sessione 01
 
 ## Distinzione fondamentale: Attività vs. Occupazione
 
-- <span class="c-def">**Lavoro come attività** ("lavoro sostanziale" [?])</span>
+- <span class="c-def">**Lavoro come attività** ("lavoro sostanziale")</span> <!-- fonte: prima lezione 2026 parte 1.pdf, p. 5, righe 1-7; denominazione e definizione nella slide -->
   - → si svolge indipendentemente dal quadro formale
   - → legame diretto tra attività e soddisfacimento del bisogno
   - <span class="c-es">Esempi: cucinare a casa, tagliare l'erba nel proprio giardino</span>
 
-- <span class="c-def">**Lavoro come occupazione** ("lavoro occupazionale" [?])</span>
+- <span class="c-def">**Lavoro come occupazione** ("lavoro occupazionale")</span> <!-- fonte: prima lezione 2026 parte 2.txt, righe 11-23; denominazione e definizione nella slide -->
   - → attività sistematica e specializzata
   - → svolta in un contesto regolato
   - → garantisce retribuzione (salario o rendita)
-  - → eterodirettà (mezzi e fini imposti dal management)
-  - → lavoratore NON proprietario dei mezzi di produzione
+  - → nel lavoro dipendente: eterodirezione (mezzi e fini imposti dal management)
+  - → il dipendente in genere non è proprietario dei mezzi di produzione <!-- fonte: prima lezione 2026 parte 2.txt, righe 15-23, e trascrizione_01.txt, righe 34-43; caratteristiche del lavoro dipendente -->
   - → nessun legame diretto tra produzione e bisogno immediato
-  - Fonte: <span class="c-dato">Reynaud, E. — Maruani, M. (2004)</span> [?]
+  - Fonte: <span class="c-dato">Reynaud, E. — Maruani, M. (2004)</span> <!-- fonte: prima lezione 2026 parte 2.txt, riga 24; la slide conferma autori e anno -->
 
 ## Zone grigie
 
@@ -36,7 +36,8 @@ Mondi del lavoro · Sessione 01
 
 ## Evoluzione storica
 
-### Società pre-industriale (prima della rivoluzione industriale [?])
+### Società pre-industriale (prima della rivoluzione industriale)
+<!-- fonte: prima lezione 2026 parte 1.pdf, p. 8, righe 1-4, e trascrizione_01.txt, righe 104-110; la slide indica il contesto pre-industriale e la docente lo colloca prima della rivoluzione industriale -->
 
 - **Lavoro prevalentemente agricolo** (contadini liberi, servi della gleba, schiavi)
 - **Legame diretto** produzione → soddisfacimento bisogno
@@ -101,8 +102,8 @@ Mondi del lavoro · Sessione 01
 
 ## Film: "Sorry We Missed You" (<span class="c-dato">Ken Loach, 2019</span>)
 
-- **Ricky** → corriere, logistica
-- **Abby** → assistente domiciliare, lavoro di cura
+- **Ricky** → corriere, logistica <!-- fonte: scheda discussione film 26.pdf, p. 2, righe 13-14; la scheda conferma il nome -->
+- **Abby** → assistente domiciliare, lavoro di cura <!-- fonte: scheda discussione film 26.pdf, p. 1, righe 21-23; la scheda conferma il nome e il lavoro di cura -->
 - Temi: precarietà, digitalizzazione, lavoro di piattaforma, cura familiare, neoliberismo
 - Assi di riflessione: logistica / lavoro di cura / contesto socioeconomico / ruolo operatore sociale
 
@@ -114,7 +115,7 @@ Mondi del lavoro · Sessione 01
 |---|---|---|
 | <span class="c-dato">Reynaud, E. — Maruani, M.</span> | Definizione di lavoro occupazionale | 2004 |
 | <span class="c-dato">Ken Loach</span> | Film "Sorry We Missed You" | 2019 |
-| Angelica Lepori [?] | Docente responsabile del modulo | 2026 |
+| Angelica Lepori | Docente responsabile del modulo <!-- fonte: presentazione  2026.pdf, p. 2, riga 2; la slide conferma il nome e il ruolo --> | 2026 |
 
 ### Parole chiave
 

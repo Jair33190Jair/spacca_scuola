@@ -51,7 +51,7 @@ Processi Comunicativi e Relazionali · Sessione 04
 
 - <span class="c-def">Ogni comunicazione ha un contenuto e una relazione; la relazione classifica il contenuto ed è metacomunicazione.</span>
 - Contenuto = **cosa** (notizia); relazione = **come** (comando). <span class="c-tesi">Il come prevale sul cosa.</span>
-- <span class="c-es">Padre che urla "Spegni quella radio!"; lontre di Bateson [?] che giocano.</span>
+- <span class="c-es">Padre che urla "Spegni quella radio!"; lontre di Bateson che giocano.</span> <!-- fonte: ../../02_approccio_sistemico/risorse/1__introduzione.txt, righe 266–272; la lettura conferma che Bateson osservò il gioco delle lontre -->
 - **Metacomunicazione** = comunicazione sulla comunicazione (dati vs istruzione al computer). Passa soprattutto dal **non verbale**; nello scritto le emoticon, ma manca il feedback.
 - Relazioni sane: la relazione sta sullo sfondo; relazioni "malate": lotta continua per definirla.
 

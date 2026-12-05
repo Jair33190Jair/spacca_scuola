@@ -112,7 +112,7 @@ Quattro famiglie:
 
 <span class="c-tesi">Il COME prevale sempre sul COSA.</span> <span class="c-es">Il padre urla "Spegni quella radio!"</span>: contenuto = la richiesta; relazione = l'urlo, che dice "è un ordine".
 
-<span class="c-es">Le lontre di Bateson [?]</span>: allo zoo due lontre si inseguivano e si azzuffavano, ma giocavano. Quindi deve esserci un **secondo messaggio che spiega come capire il primo**: "questo è un gioco". Il docente finge di sfidare un collega a pugni: la classe capisce dal tono (e dal contesto) che è uno scherzo. Lo sai dallo sparring: colpi da ring, ma il modo di portarli dice "ci alleniamo".
+<span class="c-es">Le lontre di Bateson</span>: allo zoo due lontre si inseguivano e si azzuffavano, ma giocavano. Quindi deve esserci un **secondo messaggio che spiega come capire il primo**: "questo è un gioco". Il docente finge di sfidare un collega a pugni: la classe capisce dal tono (e dal contesto) che è uno scherzo. Lo sai dallo sparring: colpi da ring, ma il modo di portarli dice "ci alleniamo". <!-- fonte: ../../02_approccio_sistemico/risorse/1__introduzione.txt, righe 266–272; la lettura conferma che Bateson osservò il gioco delle lontre -->
 
 ### Perché "metacomunicazione"
 

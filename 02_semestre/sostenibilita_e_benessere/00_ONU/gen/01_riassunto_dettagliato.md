@@ -245,10 +245,10 @@ Il prof conclude con un messaggio chiaro:
 Nel **dicembre 2012** l'Assemblea Generale adotta la Risoluzione <span class="c-def">**67/226** — il **QCPR
 (Quadrennial Comprehensive Policy Review)**</span> — principale strumento normativo per riformare
 il sistema di sviluppo dell'ONU. <span class="c-es">Il prof Wennubst ha personalmente facilitato questa
-risoluzione: un anno di lavori, tre mesi di negoziati intensi, risultato per **consenso** di
-tutti i governi.</span> 189 paragrafi operativi [?] (il documento istituzionale cita 187 mandati —
-la discrepanza è probabilmente dovuta a come si contano i paragrafi rispetto ai soli mandati
-vincolanti), nessuno scritto da lui — tutti negoziati.
+risoluzione: un anno di lavori, due mesi di negoziati intensi, risultato per **consenso** di
+tutti i governi.</span> 189 paragrafi operativi, nessuno scritto da lui — tutti negoziati.
+<!-- fonte: trascrizione_01.txt, righe 64–75, e a resolution for a quiet revolution.txt, riga 674; la risoluzione A/RES/67/226 citata nella lettura termina al paragrafo 189 (p. 30) e conferma il conteggio del docente -->
+<!-- fonte: note_on_qcpr_outcome.txt, righe 19–22, e a resolution for a quiet revolution.txt, righe 691–693; entrambe le letture indicano due mesi di negoziati intensi -->
 
 Il QCPR del 2012 affronta quattro sfide strutturali del sistema ONU:
 

@@ -24,8 +24,8 @@ Genesi e sviluppi del lavoro sociale · Sessione 10
 ## Costi, ricerca e partecipazione
 
 <!-- fonte: G_lezione_aa_2025-2026 Manifesto del Care NPV_versioneDEF.txt, rr. 15–85, 89–176; trascrizione_10.txt, rr. 419–546, 573–586, 605–719; FinalGutePflege Report.txt, rr. 1440–1445 -->
-- **Malattia dei costi** → produttività dei servizi alla persona cresce più lentamente.
-- **New Public Management** → standardizzare compiti e tempi per contenere la spesa.
+- **Malattia dei costi di Baumol** → produttività dei servizi alla persona cresce più lentamente. <!-- fonte: FinalGutePflege Report.txt, rr. 998–1006; il rapporto attribuisce il concetto a Baumol. -->
+- **New Public Management (NPM)** → standardizzare compiti e tempi per contenere la spesa. <!-- fonte: FinalGutePflege Report.txt, r. 1599; il rapporto esplicita la sigla. -->
 - **Indicatori tecnico-medici** → rendono visibili alcuni esiti, trascurano il tempo relazionale.
 - **Turnover netto nelle case per anziani** → <span class="c-dato">24% (2021) → 28% (2022)</span>.
 - **Conricerca e ricerca partecipativa** → domande e discussioni costruite con il personale.
@@ -46,7 +46,7 @@ Genesi e sviluppi del lavoro sociale · Sessione 10
 - **Pratica anti-oppressiva** → empowerment e cambiamento delle relazioni e strutture oppressive.
   - **Fondamenti** → cittadinanza, solidarietà, giustizia sociale.
   - **Workfare** → prestazioni legate all'attivazione lavorativa.
-- **Incontro** → pari posizione, obiettivi comuni, decategorizzazione, rifiuto degli stereotipi, norme condivise.
+- **Incontro (progetto MEQ)** → pari posizione, obiettivi comuni, decategorizzazione, rifiuto degli stereotipi, norme condivise. <!-- fonte: Presentazione gruppo 2_principi_lavoro_sociale.txt, rr. 156–163; IncontroVandenbroeck-Cap4_propostaDT.txt (lezione 02), rr. 180–204; il capitolo conferma la sigla MEQ. -->
   - **Contatto personale** → conoscersi anche oltre il ruolo, nel capitolo di Vandenbroeck.
 - **Cecità al colore** → rende invisibili differenze e disuguaglianze.
 - **Razzismo per omissione** → rendere invisibili gruppi e persone nelle rappresentazioni del servizio.

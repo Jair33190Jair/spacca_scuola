@@ -60,7 +60,7 @@ Genesi e sviluppi del lavoro sociale · Sessione 07
 
 - **Going meta** → riconoscere pensiero proprio e prospettive plurali.
 - **Diversità/apprendimento** → parità, obiettivi comuni, antistereotipi, vicinanza, uguaglianza.
-- **Potere** → intersezionalità; contrastare tokenismo [?].
+- **Potere** → intersezionalità; contrastare tokenismo. <!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, riga 252; la slide invita a evitare il tokenismo. -->
 - **Anti-oppressione** → micro/meso/macro; empowerment, cambiamento, riflessività.
 - **Percorso** → negazione/resistenza → confusione/instabilità → ricostruzione.
 - **Teatro sociale** → prospettive in dialogo; Boal/Freire.
@@ -69,8 +69,8 @@ Genesi e sviluppi del lavoro sociale · Sessione 07
 - **Colonialismo** → dominio; **colonialità** → gerarchie persistenti.
 - **Decolonialità** → decentramento, saperi plurali, interventi con comunità.
 - **Responsabilità** → comprendere e criticare.
-- **Richiami** → Ubuntu e Buen Vivir [?].
-<!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 61-200 -->
+- **Richiami** → Ubuntu e Buen Vivir.
+<!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 61-200; la riga 200 richiama entrambi i concetti. -->
 
 ## Seminario
 

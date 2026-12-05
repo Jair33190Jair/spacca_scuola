@@ -27,8 +27,8 @@ Il docente smonta l'idea con tre esempi.
 
 <span class="c-es">Gran Bretagna e India.</span> Tra il 1600 e il 1850 l'economia britannica si è sviluppata con aiuti di Stato ed esercito. A fine Settecento il paese industrialmente più sviluppato era l'India, con tessuti di altissima qualità. I britannici ne hanno distrutto l'industria per far crescere Manchester e ridurre l'India a produttrice di materie prime. <span class="c-dato">Ha-Joon Chang</span> lo chiama *Kicking Away the Ladder*: abbiamo usato questa scala per salire, ora la togliamo a voi.
 
-<span class="c-es">La tassa sui super-ricchi in Francia.</span> Con il debito pubblico elevato, l'economista Zucman [?], specialista di evasione fiscale, propone di tassare redditi e capitale dei più ricchi. Il proprietario del gruppo LVMH [?] reagisce con un attacco mediatico: la sua ricchezza sarebbe meritata.
-<!-- fonte: trascrizione_02.txt, righe 310–324 e 661–674: Zumman/Zuman ed El Vima/Elvima. -->
+<span class="c-es">La tassa sui super-ricchi in Francia.</span> Con il debito pubblico elevato, l'economista Gabriel Zucman, specialista di evasione fiscale, propone di tassare redditi e capitale dei più ricchi. Il proprietario del gruppo LVMH reagisce con un attacco mediatico: la sua ricchezza sarebbe meritata.
+<!-- fonte: SE-SA 2025-Lezione 5-Neoliberismo e lavoro sociale_final.txt, righe 113–114, e trascrizione_02.txt, righe 310–324 e 661–674; Zucman in bibliografia, LVMH riconoscibile dal riferimento a Louis Vuitton e al gruppo del lusso -->
 
 ## 2. La definizione di Marx: cinque ingredienti
 
@@ -136,8 +136,8 @@ Harari lo mostra coi casi storici:
 - **Imprese private e imperi.** La vendita di azioni alimenta le borse e finanzia le conquiste della <span class="c-dato">Compagnia olandese delle Indie orientali (VOC, 1602)</span> in Indonesia. VOC e Compagnia britannica delle Indie orientali usano eserciti mercenari. Lo Stato olandese subentra nel 1800 e la Corona britannica nel 1858, mentre gli azionisti possono ormai contare sui governi per difendere i propri interessi.
   <!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 12–13 e 15. -->
 - **Colombo in cerca di investitori.** Isabella finanzia il viaggio. Il circuito imperiale è credito → scoperte → colonie → profitti → fiducia.
-- **Guerra e debiti.** Nel <span class="c-dato">1840</span> la Gran Bretagna muove guerra alla Cina a difesa del commercio dell'oppio, dopo le pressioni di chi vi investiva. Nel seminario si collega a questi traffici l'origine della banca HSBC [?]. I prestiti per Suez e altri progetti accrescono il debito estero egiziano. I nazionalisti lo disconoscono nel <span class="c-dato">1881</span>, la flotta britannica interviene l'anno seguente. A <span class="c-es">Navarino (1827)</span> l'intervento britannico tutela anche gli investitori nelle obbligazioni greche. La Grecia ottiene l'indipendenza con un pesante debito.
-  <!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 15–16. trascrizione_02.txt, righe 38–41: HBC/HSDC. -->
+- **Guerra e debiti.** Nel <span class="c-dato">1840</span> la Gran Bretagna muove guerra alla Cina a difesa del commercio dell'oppio, dopo le pressioni di chi vi investiva. Nel seminario si collega a questi traffici l'origine della banca HSBC. I prestiti per Suez e altri progetti accrescono il debito estero egiziano. I nazionalisti lo disconoscono nel <span class="c-dato">1881</span>, la flotta britannica interviene l'anno seguente. A <span class="c-es">Navarino (1827)</span> l'intervento britannico tutela anche gli investitori nelle obbligazioni greche. La Grecia ottiene l'indipendenza con un pesante debito.
+  <!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 15–16, e trascrizione_02.txt, righe 38–41; le sigle HBC/HSDC e il riferimento a Hong Kong identificano HSBC -->
 
 Il <span class="c-def">rating di credito</span> esprime la probabilità che un paese ripaghi i debiti. Contano anche pace e giustizia.
 
@@ -165,11 +165,11 @@ Il docente tiene molto a questo punto: il <span class="c-def">carattere progress
 
 Ricordiamo da dove veniamo: nel Ticino del 1820 <span class="c-es">bambini spazzacamini mandati a Milano e Zurigo</span> erano una fonte di reddito per tante famiglie. <span class="c-dato">Charles Kenny (*Getting Better*)</span> documenta il calo della mortalità infantile e l'aumento della speranza di vita. Il PIL pro capite resta piatto per secoli, poi sale così tanto che serve una scala logaritmica.
 
-Il docente lega il progresso tecnologico alla possibilità di accumulare. <span class="c-es">La ferrovia nasce in Inghilterra (1815–20) per trasportare carbone.</span> In un dialogo con un antropologo peruviano, i tunnel svizzeri fanno emergere una domanda: perché bisogna andare più veloci? [?] L'esempio invita a guardare il sistema da fuori.
-<!-- fonte: trascrizione_02.txt, righe 535–563 e 875–905: attribuzione incerta della domanda sui tunnel. -->
+Il docente lega il progresso tecnologico alla possibilità di accumulare. <span class="c-es">La ferrovia nasce in Inghilterra (1815–20) per trasportare carbone.</span> Un antropologo peruviano chiede perché in Svizzera si siano scavati tanti tunnel. Dal dialogo nasce un'altra domanda: perché bisogna andare più veloci? L'esempio invita a guardare il sistema da fuori.
+<!-- fonte: trascrizione_02.txt, righe 539–546 e 881–888; il docente racconta il dialogo e le due domande -->
 
-Tra i costi della conquista, il docente cita una stima di 50 milioni [?] di morti per il genocidio dei nativi americani.
-<!-- fonte: trascrizione_02.txt, righe 365–367 e 714–717: cifra e contesto poco chiari. -->
+Tra i costi della conquista, il docente cita una stima di circa 50 milioni di morti per il genocidio dei nativi americani.
+<!-- fonte: trascrizione_02.txt, righe 365–367 e 714–717; la cifra ricorre in entrambe le rese della stessa stima -->
 
 <span class="c-dato">Karl Polanyi, *La grande trasformazione* (1944 sulla slide; a voce 1943)</span>. Scrive durante la Seconda guerra mondiale. Vede un'oscillazione: il mercato si scatena, poi va troppo lontano e arrivano regimi estremi e regolazione, come il **New Deal** di Roosevelt dopo la crisi del 1929. Il capitalismo, dice, trasforma in merce tre cose che non lo sono (tag: **L-D-N**, tre anelli della catena).
 

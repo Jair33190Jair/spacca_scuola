@@ -84,14 +84,14 @@ Anche gli operatori sociali entrano in questa storia attraverso osservazioni, ra
 
 **Von Mentlen, Bellinzona, 1932–1962.** Le slide descrivono collocamenti coatti di minori poveri, orfani, nati fuori dal matrimonio, figli di famiglie jenisch o considerate marginali. Nell'istituto retto da suore vengono richiamate disciplina rigida e violenze fisiche e psicologiche. La funzione normalizzante consiste nel trasformare i bambini giudicati indisciplinati in adulti utili e laboriosi.
 
-**Hindelbank, Canton Berna.** Il caso riguarda donne e minorenni sottoposte a lavoro forzato, con un trattamento assimilato a quello delle detenute per reati. Tra i motivi figurano sessualità non conforme e gravidanze fuori dal matrimonio. Le slide riportano una quota femminile superiore all'80% degli internamenti coatti nel periodo 1942–1973 [?]. Viene ricordata anche la poetessa jenisch Mariella Mehr, internata a diciassette anni mentre era incinta.
+**Hindelbank, Canton Berna.** Il caso riguarda donne e minorenni sottoposte a lavoro forzato, con un trattamento assimilato a quello delle detenute per reati. Tra i motivi figurano sessualità non conforme e gravidanze fuori dal matrimonio. Le slide riportano una quota femminile superiore all'80% degli internamenti coatti nel periodo 1942–1973, riferita in aula alla Svizzera. Viene ricordata anche la poetessa jenisch Mariella Mehr, internata a diciassette anni mentre era incinta.
 
 **Yvonne Cavadini, Ticino, 1959.** Dopo un'infanzia segnata da violenze familiari, viene collocata a otto anni nell'istituto Roseto di Airolo. Nel percorso decisionale compaiono il medico scolastico e l'autorità di vigilanza sulle tutele. Le valutazioni sulla famiglia intrecciano la rilevazione della trascuratezza con giudizi morali; l'esperienza dell'istituto viene ricordata dalla protagonista come traumatica.
 
 I casi mostrano come una finalità dichiarata di protezione potesse accompagnarsi a disciplina, esclusione e sofferenza. <span class="c-tesi">L'intenzione di aiutare non garantisce, da sola, il rispetto della dignità e dei diritti.</span> Il doppio mandato diventa concreto proprio qui: sotto la protezione agiscono anche sorveglianza e normalizzazione.
 
 Per la pratica professionale, studiare queste vicende allena a considerare gli effetti delle decisioni, il linguaggio dei rapporti e la possibilità delle persone coinvolte di far valere la propria voce.
-<!-- fonte: Lavoro sociale nel XX secolo_Tra tensioni e rinnovamenti_OG.txt, righe 185-236; trascrizione_02.txt, righe 466-523. Quota >80%: ambito geografico e denominatore non precisati nelle slide; la trascrizione, righe 481-484, estende il dato alla Svizzera senza ulteriore dettaglio. -->
+<!-- fonte: Lavoro sociale nel XX secolo_Tra tensioni e rinnovamenti_OG.txt, righe 185-236, in particolare 199-201 per quota e periodo; trascrizione_02.txt, righe 466-523, in particolare 481-484 per l'ambito svizzero. -->
 
 ## 5. I rinnovamenti degli anni Sessanta e Settanta
 

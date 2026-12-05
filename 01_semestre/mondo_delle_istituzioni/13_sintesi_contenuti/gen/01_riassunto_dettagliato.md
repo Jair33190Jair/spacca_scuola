@@ -50,7 +50,7 @@ Pensa a una pianta. Il cartellino ti dà il nome latino. Una domanda riflessiva 
 
 ## Film e testi
 
-- **Film.** Offre spunti per riflettere su **potere**, **ruolo dello Stato** e **socializzazione**. Le domande dirette sul suo contenuto sembrano escluse [?].
+- **Film.** Offre spunti per riflettere su **potere**, **ruolo dello Stato** e **socializzazione**. Difficilmente ci saranno domande dirette sul suo contenuto: serve come esempio per argomentare. <!-- fonte: 13_sintesi_contenuti/risorse/trascrizione_13.txt, righe 40-43: «[...] che chiederemo qualcosa direttamente sul contenuto del film, però comunque il film [...]»; la struttura avversativa indica che domande dirette sul film sono improbabili -->
 - **Testi.** Il calendario sulla piattaforma riporta gli argomenti e le letture. Una lezione senza testi in calendario è una lezione senza letture obbligatorie. Resta da chiarire se i testi indicati come PCL [?] siano obbligatori.
 
 <!-- fonte: trascrizione_13.txt, righe 38–46. Il passaggio sulle domande dirette sul film è ambiguo. La sigla PCL e l'obbligatorietà dei testi citati alla fine non sono confermate. -->

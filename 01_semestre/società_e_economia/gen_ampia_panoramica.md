@@ -9,7 +9,7 @@ Semestre 01 · 12 lezioni
 > **Note d'esame**
 > - **Certificazione** → **esame scritto finale 70%** + **seminario 30%**; **minimo 4 in entrambe** · (Lez. 01)
 > - **Seminari** → piccoli gruppi, **frequenza obbligatoria**, **lettura anticipata** · (Lez. 01)
-> - **Esamino di seminario** → **22 [?]**, ore 8:45; **commento di 1 citazione su 4** · (Lez. 07)
+> - **Esamino di seminario** → **15 dicembre**, ore 8:45; **commento di 1 citazione su 4** · (Lez. 07, 09) <!-- fonte: trascrizione_09.txt, righe 26–35, e Impresa sociale_1.12.2025.txt, righe 12–21; data aggiornata dal docente e confermata dal programma dell'ultima lezione -->
 > - **Finale** → **gennaio**; **testo di 1 pagina + domande** · (Lez. 07)
 > - **Criteri per gli scritti** → **completezza, struttura, espressione** · (Lez. 12)
 > - **Mai scrivere** → **"la casalinga non lavora"** · (Lez. 11)
@@ -41,7 +41,7 @@ Semestre 01 · 12 lezioni
 - **Disuguaglianze** → materiali + accesso a servizi e reti · (Lez. 03)
 - **Fenomeni economici** → **non naturali**, prodotti dal sistema (Lez. 03); concetti "naturali" = **costruzioni ideologiche** (Lez. 12)
 - **Obiettivo** → **sguardo critico** + **metodo**: leggere, analizzare, sintetizzare · (Lez. 01)
-- **Povertà** → **approccio residuale** · **approccio relazionale** (non definiti nelle slide) [?] · (Lez. 01)
+- **Povertà** → **approccio residuale** (risorse e scelte individuali) · **approccio relazionale** (rapporti di forza che creano o mantengono la povertà) · (Lez. 01) <!-- fonte: trascrizione_08.txt, righe 591–607, e trascrizione_07.txt, righe 211–223; confronto tra i due approcci -->
 
 ## 2. Che cos'è il capitalismo
 
@@ -135,7 +135,7 @@ Semestre 01 · 12 lezioni
 
 ## 7. Povertà
 
-- **Colpevolizzazione** → povertà e debiti come colpa individuale; cause del sovraindebitamento: sanità, cassa malati, affitti, imposte · (Lez. 03, 05)
+- **Colpevolizzazione** → povertà e debiti come colpa individuale; cause del sovraindebitamento: sanità, cassa malati, istruzione, affitti, imposte · (Lez. 03, 05) <!-- fonte: trascrizione_03.txt, righe 696–699, e trascrizione_05.txt, righe 133–145; i docenti citano le spese essenziali tra le cause principali -->
 - **Svolta** → fino agli anni '70-'80 il lavoro protegge · poi **working poverty**: il lavoro non basta · (Lez. 05)
 - **Dato** → Svizzera 2022: povertà reddituale **8,2%**, circa 702'000 persone · (Lez. 04)
 - **Nuove povertà**, secondo il lavoro di gruppo · (Lez. 07)
@@ -171,7 +171,7 @@ Semestre 01 · 12 lezioni
 - **Oro grigio** → domanda garantita + fondi pubblici; profitto da immobili e compressione del personale · (Lez. 09)
 - **NPM** → stessi metodi nel pubblico → rotazione → sofferenza degli anziani · (Lez. 09)
 - **Malattia dei costi** (Baumol) → servizi alla persona a bassa crescita di produttività; **qualità = lavoro umano**; nodo politico: pareggio di bilancio · (Lez. 09)
-- **False risposte** → **imperialismo della cura** · robot (più lavoro, meno relazione) · (Lez. 09)
+- **False risposte** → **imperialismo della cura** (il reclutamento da parte dei Paesi più ricchi sposta il vuoto di cura su quelli più poveri) · robot (più lavoro, meno relazione) · (Lez. 09) <!-- fonte: SE_lezione_aa_2025-2026 lavoro cure lunga durata.txt, righe 93–105, e Fraser Ingordo di cura.txt, righe 781–793; la lettura spiega il meccanismo -->
 - **Rationing of care** → indicatori tecnico-medici; assenti personale e sindacati · (Lez. 09)
 
 ## 10. Fraser e la riproduzione sociale
@@ -233,7 +233,7 @@ Semestre 01 · 12 lezioni
 | Fraser | Capitalismo cannibale, prerequisiti negati, 3 D, esproprio | 01, 10, 11 |
 | Hayek · Harvey | *La via della servitù* · progetto politico, esproprio | 05, 10 |
 | Ziegler | Neutralità morale, neocolonialismo | 06 |
-| Say · Kalecki · Graeber | Sbocchi · piena occupazione · bullshit jobs | 08 |
+| Say · Kalecki · David Graeber | Sbocchi · piena occupazione · bullshit jobs <!-- fonte: trascrizione_08.txt, righe 641–653; il riferimento al libro identifica David Graeber --> | 08 |
 | Baumol | Malattia dei costi | 09 |
 | Federici · Mies | Caccia alle streghe · casalinghizzazione | 11 |
 | Laville · Mauss | Tre confusioni · dono | 12 |

@@ -47,7 +47,7 @@ Monbiot nota il paradosso: una dottrina che promette scelta e libertà promossa 
 **Chi lo costruisce.** Secondo il docente si incrociano tre gruppi:
 - **intellettuali** anticomunisti e antisocialdemocratici, come gli economisti austriaci;
 - **grandi capitalisti**, che mettono i soldi;
-- **politici della destra conservatrice**, allora spesso minoritari [?].
+- **politici della destra conservatrice**, allora in minoranza in molti Paesi secondo il docente. <!-- fonte: trascrizione_05.txt, righe 269–275; il docente spiega che prevalevano le forze favorevoli alla regolamentazione -->
 
 Il mezzo sono i <span class="c-def">think tank</span> ("serbatoi di pensiero"), per esempio l'<span class="c-dato">American Enterprise Institute (1938)</span>: borse di studio, cattedre, collane editoriali, influenza sui media. Per decenni lavorano sottotraccia nelle università. <span class="c-tesi">Quando il keynesismo entra in crisi, un'alternativa è già pronta.</span> Monbiot cita Friedman: "c'era un'alternativa pronta da cogliere".
 
@@ -75,7 +75,8 @@ Fin qui la storia. Ora entriamo nel motore, e nelle sue crepe.
 | **Individuo imprenditore di sé** | Ognuno risponde del proprio destino | Ignora i vantaggi di partenza (glossario, Monbiot) |
 | **Responsabilità individuale al posto della solidarietà** | "Non esiste la società, esistono solo individui" (Thatcher) | La solidarietà è vista come un ostacolo |
 
-**Too big to fail.** <span class="c-es">Nel 2008 UBS è stata salvata con un massiccio intervento pubblico (a voce 60-70 miliardi di franchi [?]); più tardi lo Stato ha spinto UBS ad assorbire Credit Suisse: la ministra Karin Keller-Sutter, si è saputo poi, presentò l'operazione ai vertici UBS come un obbligo.</span> "Troppo grande per fallire" nega l'idea stessa di mercato, dove chi è meno efficace fallisce. Monbiot riassume: le imprese incassano i profitti, lo Stato si accolla i rischi.
+**Too big to fail.** <span class="c-es">Nel 2008 UBS è stata salvata con un massiccio intervento pubblico, stimato dal docente in 60–70 miliardi di franchi. Più tardi lo Stato ha spinto UBS ad assorbire Credit Suisse: la ministra Karin Keller-Sutter, si è saputo poi, presentò l'operazione ai vertici UBS come un obbligo.</span> "Troppo grande per fallire" nega l'idea stessa di mercato, dove chi è meno efficace fallisce. Monbiot riassume: le imprese incassano i profitti, lo Stato si accolla i rischi.
+<!-- fonte: trascrizione_05.txt, righe 435–445, e Monbiot Neoliberismo.txt, righe 168–175; a voce il docente quantifica il caso UBS discusso a lezione -->
 
 **Due pesi.** <span class="c-es">Il docente ricorda che in Cile, dopo il golpe, la prima misura fu togliere l'assicurazione contro la disoccupazione: chi non lavora deve avere un forte incentivo a "darsi una mossa".</span>
 
@@ -93,7 +94,8 @@ Fin qui la storia. Ora entriamo nel motore, e nelle sue crepe.
 
 <span class="c-es">Elettricità e treni sono casi tipici. Un rapporto di esperti commissionato dal Consiglio federale, dice il docente, propone di stringere la spesa pubblica per liberare fondi verso altri settori [?].</span>
 
-Dietro alcune scelte c'è una teoria di comodo: Lucas [?], negli anni '70, sosteneva che gli squilibri dei mercati si risolvono senza intervento esterno. Per il docente è debole anche sul piano teorico. <span class="c-warn">Attenzione: tutto questo è la lettura critica dei docenti e di Monbiot, non un fatto neutro.</span>
+Dietro alcune scelte c'è una teoria di comodo: Robert Lucas, negli anni '70, sosteneva che gli squilibri dei mercati si risolvono senza intervento esterno. Per il docente è debole anche sul piano teorico. <span class="c-warn">Attenzione: tutto questo è la lettura critica dei docenti e di Monbiot, non un fatto neutro.</span>
+<!-- fonte: trascrizione_05.txt, righe 496–501; il cognome e il lavoro sugli squilibri dei mercati negli anni Settanta identificano Robert Lucas -->
 
 ## 4. Il bersaglio: i sindacati
 
@@ -135,7 +137,8 @@ La realtà è più complicata, e ha due facce:
 - **I consumi "velleitari" spesso sono necessari.** <span class="c-es">Senza cellulare oggi è difficile trovare lavoro, pagare un posteggio, restare in contatto: a volte si viene assunti o licenziati con un messaggio.</span>
 - **Il sistema ha bisogno del debito.** I consumi a credito alimentano la crescita. <span class="c-es">Il leasing di un'auto sproporzionata conviene prima di tutto all'industria automobilistica.</span>
 
-Le cause più pesanti, sembra dire il docente, stanno in sanità, istruzione e imposte più che nei consumi di lusso [?]. <span class="c-impl">Il credito compensa ciò che la mercificazione toglie: se salute e studi costano sempre di più, ci si indebita.</span>
+Il docente indica sanità, istruzione e imposte tra le cause principali del sovraindebitamento. <span class="c-impl">Il credito compensa ciò che la mercificazione toglie: se salute e studi costano sempre di più, ci si indebita.</span>
+<!-- fonte: trascrizione_05.txt, righe 133–145, e trascrizione_03.txt, righe 696–699; il docente elenca le spese essenziali tra le cause principali del sovraindebitamento -->
 
 <span class="c-es">I prestiti al consumo tipo "computer a pochi franchi al mese" sono "concepiti per non essere capiti": sotto, in piccolo, tassi molto alti (a voce 45% [?]).</span> <span class="c-es">Un docente racconta di aver lavorato anni fa nel microcredito in Marocco, "non ne sono fiero": il credito dipendeva da ciò che si poteva sequestrare alla persona, non dalla capacità di rimborso.</span>
 
@@ -160,11 +163,12 @@ La sfida per le politiche sociali è passare da una **funzione assicurativa** a 
 
 | | <span class="c-dato">1946-1980</span> | <span class="c-dato">1980-2018</span> |
 |---|---|---|
-| Crescita media annua | 2% | circa 1,4% (a voce [?]) |
+| Crescita media annua | 2% | 1,4% <!-- fonte: SE-SA 2025-Lezione 5-Neoliberismo e lavoro sociale_final.pdf, slide 7, e trascrizione_05.txt, righe 623–631; il grafico e il docente indicano l'1,4% --> |
 | Distribuzione | Uniforme; l'1% più ricco cresce meno | Bassa in basso, mediocre al centro, esplosiva in cima |
 | Vertice | Sotto la media | Oltre il 5% per gli straricchi |
 
-<span class="c-warn">Il docente dice che il 10% più povero non è cresciuto, anzi ha perso; la slide dice "bassa crescita". Dice anche che solo il 10% più ricco supera la media, ma nomina pure la soglia dell'85%: controlla sul grafico.</span>
+Nel grafico la crescita del 1980–2018 è negativa per alcuni dei percentili più bassi e supera la media solo in prossimità del vertice.
+<!-- fonte: SE-SA 2025-Lezione 5-Neoliberismo e lavoro sociale_final.pdf, slide 7, e trascrizione_05.txt, righe 644–661; la curva chiarisce il calo in basso e il superamento della media in alto -->
 
 Un collega cileno del docente ha trovato la formula: <span class="c-tesi">il neoliberismo è l'arte politica di ottenere questa distribuzione in una democrazia.</span> Chi ci guadagna è una minoranza, eppure quelle riforme sono state votate.
 
@@ -237,7 +241,8 @@ Il valore d'uso è l'utilità sociale del lavoro, per esempio trovare con la per
 È la strategia, associata a Madsen Pirie, di privatizzare per gradi con piccole riforme, invece di abolire apertamente i servizi. Il servizio non scompare subito, viene trasferito; spesso lo si lascia deteriorare prima. Gli utenti non vedono cosa perdono e reagiscono meno.
 
 **Che cosa mostra il grafico di Saez e Zucman, e perché riguarda la povertà?**
-Tra il 1946 e il 1980 la crescita è distribuita in modo uniforme, circa il 2% annuo. Tra il 1980 e il 2018 è bassa per i redditi bassi, mediocre per la classe media ed esplosiva al vertice. Insieme alla working poverty, mostra che il problema è strutturale e non si riduce a comportamenti individuali.
+Tra il 1946 e il 1980 la crescita è distribuita in modo uniforme, circa il 2% annuo. Tra il 1980 e il 2018 è in media dell'1,4%, bassa per i redditi bassi, mediocre per la classe media ed esplosiva al vertice. Insieme alla working poverty, mostra che il problema è strutturale e non si riduce a comportamenti individuali.
+<!-- fonte: SE-SA 2025-Lezione 5-Neoliberismo e lavoro sociale_final.pdf, slide 7, e trascrizione_05.txt, righe 623–631; crescite medie indicate nel grafico -->
 
 **In che senso il sovraindebitamento mostra la logica neoliberista?**
 Attribuisce alla persona la colpa di consumi eccessivi, ignorando che molti sono necessari per stare in società e che il debito serve alla crescita e ai profitti di chi lo eroga. La responsabilità di sistema viene così individualizzata.

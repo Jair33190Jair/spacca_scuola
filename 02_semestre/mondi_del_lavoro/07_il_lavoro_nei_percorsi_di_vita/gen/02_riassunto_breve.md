@@ -49,7 +49,7 @@ Mondi del lavoro · Sessione 07
 - <span class="c-es">Stessa formazione, epoche diverse → opportunità professionali diverse (es. crisi 2008 vs anni di crescita)</span>
 - <span class="c-es">Nascere in Svizzera vs altrove: sistemi di formazione professionale e welfare diversi</span>
 - <span class="c-warn">Traiettorie professionali **de-standardizzate**: il modello lineare "formazione → lavoro → pensione" è sempre meno la norma</span>
-- Le opinioni sulla divisione del lavoro cambiano con le generazioni (<span class="c-dato">65+ anni: ~31% [?]</span> ritiene che sia l'uomo a dover guadagnare; <span class="c-dato">15-29 anni: ~14% [?]</span> — valori da grafici)
+- Le opinioni sulla divisione del lavoro cambiano con le generazioni (<span class="c-dato">65+ anni: 31,6%</span> ritiene che sia l'uomo a dover guadagnare; <span class="c-dato">15-29 anni: 14,2%</span>) <!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 19 (slide 20, barre gialle del grafico a sinistra), e omonimo .txt, righe 293-303; valori esatti indicati sulle barre -->
 
 ### 5. Agency (Capacità di agire)
 - <span class="c-tesi">Gli individui non sono solo spettatori: possono influenzare attivamente il proprio percorso di vita</span>

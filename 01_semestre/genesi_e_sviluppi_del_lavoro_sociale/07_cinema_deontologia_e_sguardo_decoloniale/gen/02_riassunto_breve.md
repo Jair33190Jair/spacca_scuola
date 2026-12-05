@@ -66,14 +66,14 @@ Genesi e sviluppi del lavoro sociale · Sessione 07
 ## Dalle slide: disuguaglianze e decentramento
 
 - **Going meta:** consapevolezza del proprio pensiero e di più prospettive.
-- **Diversità che produce apprendimento:** parità di posizione, obiettivi comuni, contrasto degli stereotipi, vicinanza e norme per l'uguaglianza; attenzione al potere, all'intersezionalità e al tokenismo [?].
+- **Diversità che produce apprendimento:** parità di posizione, obiettivi comuni, contrasto degli stereotipi, vicinanza e norme per l'uguaglianza; attenzione al potere, all'intersezionalità e al tokenismo. <!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, riga 252; la slide invita a evitare il tokenismo. -->
 - **Approccio anti-oppressivo:** azione micro, meso e macro; empowerment e cambiamento strutturale; riflessività e rapporto ricerca-pratica.
 - **Tre fasi:** negazione/resistenza → confusione/instabilità → ricostruzione.
 - **Teatro sociale:** prospettive diverse in dialogo; Boal è collegato alla pedagogia degli oppressi di Freire. Esempi ticinesi nelle slide.
 <!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 85-206, 215-307 -->
 
 - **Colonialismo:** dominio diretto; **colonialità:** gerarchie persistenti di potere e sapere.
-- **Sguardo decoloniale:** interrogare l'universalità dei modelli occidentali; decentrare il sapere professionale e costruire interventi con le comunità. Richiamati Quijano e Mignolo, servizi Weechi-it-te-win, saperi indigeni, Ubuntu e Buen Vivir [?].
+- **Sguardo decoloniale:** interrogare l'universalità dei modelli occidentali; decentrare il sapere professionale e costruire interventi con le comunità. Richiamati Quijano e Mignolo, servizi Weechi-it-te-win, saperi indigeni, Ubuntu e Buen Vivir. <!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, riga 200; la slide richiama entrambi i concetti. -->
 - Comprendere le culture non elimina la critica: reciprocità e responsabilità restano necessarie.
 <!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 61-200 -->
 

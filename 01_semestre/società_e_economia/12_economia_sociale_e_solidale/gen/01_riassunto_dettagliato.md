@@ -210,7 +210,8 @@ Rispetto alle istituzioni sociali, l'impresa sociale offre beni e servizi utili 
 | Maggiore apertura e integrazione nel territorio |
 | Maggiore permeabilità verso il mercato ordinario |
 
-<span class="c-es">Esempi citati: in Ticino la Fondazione Diamante; Sostare a Bellinzona, partecipata dal SOS Ticino, che gestisce il ristorante Casa del Popolo con progetti per persone migranti e in assistenza; un hotel-ristorante a Lugano [nome non chiaro]. Il prossimo incontro (15.12) sarà sul ristorante «Da Noi» di Como, cooperativa sociale che punta a salari di mercato indipendentemente dalla capacità produttiva, presentato dal socio fondatore e presidente Guido Grilli [?].</span>
+<span class="c-es">Esempi citati: in Ticino la Fondazione Diamante; Sostare a Bellinzona, partecipata dal SOS Ticino, che gestisce il ristorante Casa del Popolo con progetti per persone migranti e in assistenza; un hotel-ristorante a Lugano [nome non chiaro]. Il prossimo incontro (15.12) sarà sul ristorante «Da Noi» di Como, cooperativa sociale che punta a salari di mercato indipendentemente dalla capacità produttiva, presentato dal socio fondatore e presidente Guido Grilli.</span>
+<!-- fonte: Impresa sociale_1.12.2025.txt, righe 12–21, trascrizione_12.txt, righe 263–271, e trascrizione_09.txt, righe 29–35; il docente nomina Guido Grilli e ne precisa il ruolo -->
 
 ### I conti di un'impresa a "prodotti multipli"
 

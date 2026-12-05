@@ -7,7 +7,8 @@
   🟡 c-impl → Connessione / implicazione
   🔴 c-warn → Attenzione / eccezione
 -->
-Mondi del lavoro · Sessione 01 · 16 febbraio 2026 [?]
+Mondi del lavoro · Sessione 01 · 16 febbraio 2026
+<!-- fonte: presentazione  2026.pdf, p. 1, riga 6, e p. 5, righe 3-6; anno del corso e data della prima lezione nel calendario -->
 
 > Questa prima lezione pone le fondamenta concettuali del corso: cosa intendiamo davvero per "lavoro"? La risposta non è scontata — e capire la differenza tra cucinare a casa e cucinare in un ristorante apre una finestra su come è organizzata tutta la nostra società. Partiamo dal principio.
 
@@ -15,7 +16,7 @@ Mondi del lavoro · Sessione 01 · 16 febbraio 2026 [?]
 
 ## Il modulo: di cosa parleremo quest'anno
 
-Il corso *Mondi del lavoro* è tenuto da quattro docenti: **Angelica Lepori** (responsabile), **Niccolò Cuppini**, **Ornella Larenza** e **Oliver Galfetti** [?].
+Il corso *Mondi del lavoro* è tenuto da quattro docenti: **Angelica Lepori** (responsabile), **Niccolò Cuppini**, **Ornella Larenza** e **Oliver Galfetti**. <!-- fonte: presentazione  2026.pdf, p. 2, righe 2-8; nomi dei docenti e responsabile del modulo -->
 
 L'obiettivo centrale è analizzare <span class="c-tesi">**l'evoluzione storica del lavoro** e le trasformazioni che attraversano oggi il mercato e l'organizzazione lavorativa.</span> Attenzione particolare andrà a fenomeni come la **flessibilità** e la **precarietà dell'impiego**, e alle loro conseguenze sulla qualità di vita dei lavoratori.
 
@@ -29,7 +30,8 @@ La lezione apre con una domanda apparentemente banale: *cosa hanno in comune —
 
 L'attività è la stessa. Il contesto è radicalmente diverso. Da questa differenza si costruisce tutta la distinzione concettuale della lezione.
 
-### Lavoro come attività ("lavoro sostanziale" [?])
+### Lavoro come attività ("lavoro sostanziale")
+<!-- fonte: prima lezione 2026 parte 1.pdf, p. 5, righe 1-7; denominazione e definizione nella slide -->
 
 <span class="c-def">Il **lavoro come attività** è qualsiasi cosa facciamo che abbia utilità: cucinare, fare una passeggiata con la nonna, giocare a calcio, cambiare il pannolino di un bambino.</span> Le caratteristiche fondamentali:
 
@@ -38,15 +40,16 @@ L'attività è la stessa. Il contesto è radicalmente diverso. Da questa differe
 
 <span class="c-es">Se tagli l'erba nel tuo giardino, il bisogno soddisfatto e l'attività sono direttamente collegati. Nessun intermediario, nessun salario, nessun contratto. Fai → ottieni. Come il giardiniere che innaffia le sue piante a casa: il beneficio è immediato e diretto.</span>
 
-### Lavoro come occupazione ("lavoro occupazionale" [?])
+### Lavoro come occupazione ("lavoro occupazionale")
+<!-- fonte: prima lezione 2026 parte 2.txt, righe 11-23; denominazione e definizione nella slide -->
 
-<span class="c-def">Il **lavoro come occupazione** è quello che le scienze sociali studiano. Secondo **Reynaud e Maruani (2004)** [?], è un'attività che:</span>
+<span class="c-def">Il **lavoro come occupazione** è quello che le scienze sociali studiano. Secondo **Reynaud e Maruani (2004)**, è un'attività che:</span> <!-- fonte: prima lezione 2026 parte 2.txt, righe 11-24; la slide attribuisce agli autori la definizione di lavoro occupazionale -->
 
 - È **sistematica e specializzata**
 - Si svolge in un **determinato contesto**, sottoposta a **regole**
 - Garantisce una **retribuzione** (salario per il dipendente, rendita per l'autonomo)
-- È **eterodirettà**: i mezzi e i fini del lavoro sono imposti dal management o dalla direzione
-- Il lavoratore **non è proprietario dei mezzi di produzione**
+- Nel lavoro dipendente è **eterodiretta**: i mezzi e i fini del lavoro sono imposti dal management o dalla direzione
+- Il lavoratore dipendente in genere **non è proprietario dei mezzi di produzione** <!-- fonte: prima lezione 2026 parte 2.txt, righe 15-23, e trascrizione_01.txt, righe 34-43; la slide distingue lavoro autonomo e dipendente, la docente precisa che la proprietà dei mezzi ammette eccezioni -->
 - **Non esiste un legame diretto** tra quello che si produce e il bisogno immediato del lavoratore
 
 <span class="c-es">Pensa a un giardiniere professionista che taglia l'erba nei giardini altrui: riceve un salario, usa strumenti non suoi, rispetta orari e istruzioni del datore di lavoro. Usa quel salario per comprare cibo e pagare l'affitto — non consuma direttamente quello che produce.</span>
@@ -67,7 +70,8 @@ L'attività è la stessa. Il contesto è radicalmente diverso. Da questa differe
 
 ## Una prospettiva storica: come siamo arrivati qui?
 
-### Il lavoro nelle società pre-industriali (prima della rivoluzione industriale [?])
+### Il lavoro nelle società pre-industriali (prima della rivoluzione industriale)
+<!-- fonte: prima lezione 2026 parte 1.pdf, p. 8, righe 1-4, e trascrizione_01.txt, righe 104-110; la slide indica il contesto pre-industriale e la docente lo colloca prima della rivoluzione industriale -->
 
 <span class="c-tesi">Prima della rivoluzione industriale, il lavoro aveva caratteristiche molto diverse:</span>
 
@@ -151,7 +155,7 @@ A chiusura della lezione, la professoressa introduce il film che sarà discusso 
 2. **Le guerre**: la logistica nasce nel mondo militare e ci è tornata con i conflitti recenti
 3. **L'intelligenza artificiale**: il film mostra già la digitalizzazione che trasforma il lavoro
 
-La storia segue **Ricky** [?] (corriere nella logistica) e sua moglie **Abby** [?] (assistente domiciliare nella cura). La scheda di discussione preparata dai docenti invita a riflettere su:
+La storia segue **Ricky** (corriere nella logistica) e sua moglie **Abby** (assistente domiciliare nella cura). La scheda di discussione preparata dai docenti invita a riflettere su: <!-- fonte: scheda discussione film 26.pdf, p. 1, righe 16-23, e p. 2, righe 13-14; la scheda conferma i nomi dei personaggi -->
 
 - Caratteristiche e rischi del lavoro nella logistica (fisici e mentali)
 - Caratteristiche del lavoro di cura e rischi psicosociali
@@ -168,7 +172,7 @@ La storia segue **Ricky** [?] (corriere nella logistica) e sua moglie **Abby** [
 | Termine | Significato |
 |---|---|
 | **Lavoro come attività** | Qualsiasi attività con utilità diretta, indipendente dal contesto formale |
-| **Lavoro come occupazione** | Attività sistematica, retribuita, eterodirettà; il lavoratore non è proprietario dei mezzi di produzione |
+| **Lavoro come occupazione** | Attività sistematica e retribuita; nel lavoro dipendente è eterodiretta e i mezzi di produzione sono in genere del datore di lavoro <!-- fonte: prima lezione 2026 parte 2.txt, righe 15-23, e trascrizione_01.txt, righe 34-43; caratteristiche del lavoro dipendente --> |
 | **Forza lavoro** | La capacità e competenza che il lavoratore vende sul mercato del lavoro |
 | **Lavoro salariato** | Forma di lavoro emersa con la rivoluzione industriale: forza lavoro in cambio di salario |
 | **Mezzi di produzione** | Strumenti e spazi necessari a produrre — non di proprietà del lavoratore dipendente |
@@ -182,7 +186,7 @@ La storia segue **Ricky** [?] (corriere nella logistica) e sua moglie **Abby** [
 ## Domande di orientamento allo studio
 
 **Qual è la differenza tra "lavoro come attività" e "lavoro come occupazione"?**
-Il lavoro come attività indica qualsiasi azione che soddisfa un bisogno immediato (es. cucinare a casa), indipendentemente da un quadro formale. Il lavoro come occupazione (Reynaud & Maruani, 2004) è invece un'attività sistematica, specializzata, svolta in un contesto regolato che garantisce una retribuzione. Il lavoratore è eterodiretto, non possiede i mezzi di produzione e non c'è un legame diretto tra ciò che produce e il suo bisogno immediato.
+Il lavoro come attività indica qualsiasi azione che soddisfa un bisogno immediato (es. cucinare a casa), indipendentemente da un quadro formale. Il lavoro come occupazione (Reynaud & Maruani, 2004) è invece un'attività sistematica, specializzata, svolta in un contesto regolato che garantisce una retribuzione. Nel lavoro dipendente, il lavoratore è eterodiretto e in genere non possiede i mezzi di produzione. Non c'è un legame diretto tra ciò che produce e il suo bisogno immediato. <!-- fonte: prima lezione 2026 parte 2.txt, righe 15-24, e trascrizione_01.txt, righe 34-49; definizione e caratteristiche del lavoro dipendente -->
 
 **Perché il lavoro domestico è considerato una "zona grigia" della definizione classica?**
 Il lavoro domestico ha un'importanza fondamentale per il mantenimento del sistema economico e sociale, ma secondo la definizione classica non viene classificato come "lavoro" perché non è retribuito, non c'è separazione tra lavoratrice e mezzi di produzione e non è soggetto a regole formali. Il risultato paradossale è che chi lavora a casa viene classificato nelle statistiche come "inattivo" o "disoccupato", una contraddizione sempre più evidente nella società contemporanea.

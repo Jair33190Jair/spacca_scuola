@@ -183,7 +183,7 @@ Gli ambiti indicati nelle slide:
 | Genere | Aspettative su uomini e donne riprodotte in famiglia e al lavoro |
 | Disabilità | Le norme su cosa è "normale" o "efficiente" fanno sentire le persone con disabilità un problema, non soggetti attivi |
 
-In classe sono emersi altri casi di visione dominante accettata come normale: <span class="c-es">le note scolastiche</span> (chi prende 6 è "intelligente", chi prende 3 "stupido", senza considerare il contesto familiare), <span class="c-es">il congedo paternità [?] di due settimane</span> (dà per naturale che sia la donna a stare col bambino) e <span class="c-es">i codici di abbigliamento</span> uomo/donna. <span class="c-warn">La trascrizione si interrompe qui.</span>
+In classe sono emersi altri casi di visione dominante accettata come normale: <span class="c-es">le note scolastiche</span> (chi prende 6 è "intelligente", chi prende 3 "stupido", senza considerare il contesto familiare), <span class="c-es">il congedo di paternità di due settimane</span> (dà per naturale che sia la donna a stare col bambino) e <span class="c-es">i codici di abbigliamento</span> uomo/donna. <span class="c-warn">La trascrizione si interrompe qui.</span> <!-- fonte: risorse/trascrizione_06.txt, righe 631-635; l'esempio orale specifica le due settimane del padre -->
 
 ## 4. Foucault: la rete del potere
 

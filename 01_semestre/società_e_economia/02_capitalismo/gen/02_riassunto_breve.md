@@ -63,9 +63,9 @@ Società e economia · Sessione 02
 - La dottrina del libero mercato punta a ridurre imposte e regole. Per Harari, <span class="c-tesi">proprietà, crediti e fiducia dipendono dallo Stato</span>, anche attraverso sanzioni e tribunali.
 - L'Olanda batte la Spagna grazie a rimborsi puntuali e tribunali relativamente indipendenti. La VOC (1602) finanzia le conquiste vendendo azioni.
 - Gli Stati subentrano alle compagnie private in Indonesia (1800) e India (1858). Difendono gli interessi degli investitori anche nella prima guerra dell'oppio (1840), in Egitto dopo il rifiuto dei debiti esteri (1881) e a Navarino (1827).
-- Nel seminario si collega al commercio dell'oppio l'origine della banca HSBC [?].
+- Nel seminario si collega al commercio dell'oppio l'origine della banca HSBC. <!-- fonte: trascrizione_02.txt, righe 38–41; le sigle HBC/HSDC e il riferimento a Hong Kong identificano HSBC -->
 - Harari mette alla prova il *win-win*: il calzolaio può aumentare i profitti con paghe più basse e orari più lunghi. Monopoli e cartelli possono togliere ai lavoratori la possibilità di cambiare datore.
-<!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 12–13 e 15–17. trascrizione_02.txt, righe 11–41: HBC/HSDC. -->
+<!-- fonte: Harari_2018credo capitalista.txt, pagine OCR 12–13 e 15–17; ruolo dello Stato, guerre e critica al win-win -->
 - **Rating di credito**: probabilità che un paese ripaghi.
 - Sogno americano come ideologia (docente): raro, spesso c'è eredità.
 - **Tasse dirette** proporzionali. Le **indirette** (IVA) pesano di più su chi guadagna meno. Il docente cita la cassa malati svizzera e invita a leggere i dettagli delle proposte al voto.

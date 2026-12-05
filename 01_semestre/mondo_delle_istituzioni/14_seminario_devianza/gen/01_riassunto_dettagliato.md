@@ -16,7 +16,7 @@ Il mondo delle istituzioni · Sessione 14
 
 <span class="c-warn">Indicazioni date dal docente a fine seminario.</span>
 
-- **Formato:** circa 4-5 domande [?: audio disturbato], ne **scegli 2**.
+- **Formato:** circa 4-5 domande, ne **scegli 2**. <!-- fonte: trascrizione_14.txt, righe 1439–1444 e 3092–3096; il docente precisa il formato dell'esame scritto indicato in 01_introduzione/risorse/1-Introduzione 180925.txt, righe 68–71. La trascrizione accorpa «4-5» in «45». -->
 - **Spazio:** una **pagina fronte e retro per domanda**. Né cinque righe né sette pagine: il tempo non basta.
 - **Tipo di domande:** aperte e **generali sulla devianza**. Non ti chiederà "cosa dice Re nel suo testo": i testi sono **esempi** per argomentare.
 - **Da sapere:** i quattro testi e le presentazioni, più il **capitolo sulla devianza di *Progetto Sociologia*** letto all'inizio. <span class="c-warn">Quel capitolo non è tra le risorse di questa sessione: recuperalo.</span>

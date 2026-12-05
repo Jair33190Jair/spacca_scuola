@@ -205,7 +205,7 @@ Semestre 01 · 7 lezioni
 | Mehrabian | 7/38/55% (solo messaggi incongruenti) | 05 |
 | Laing | Disconferma | 06 |
 | Freire, Meirieu | Principio di educabilità | 06 |
-| Thomas Gordon | Messaggi-io (1970) | 07 |
+| Thomas Gordon | Messaggi-io (1970) <!-- fonte: 07_governo-della_comunicazione/risorse/10L e 11L Governo 25(1xpag).txt, riga 644; la slide associa il 1970 ai messaggi-io --> | 07 |
 | Marianella Sclavi | Exotopia | 07 |
 
 ### Parole chiave della materia

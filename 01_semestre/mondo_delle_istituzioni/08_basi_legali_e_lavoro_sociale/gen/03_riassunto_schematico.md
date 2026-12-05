@@ -22,9 +22,9 @@ Il mondo delle istituzioni · Sessione 08
 
 | Potere | Federale | Cantonale / comunale |
 |---|---|---|
-| **Legislativo** | Assemblea federale | [?] |
+| **Legislativo** | Assemblea federale | Gran Consiglio (Ticino), Consiglio comunale <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 241–257; organi legislativi a ciascun livello --> |
 | **Esecutivo** | Consiglio federale | Consiglio di Stato |
-| **Giudiziario** | Tribunale federale, Tribunale penale federale [?] | tribunali cantonali; <span class="c-warn">nessuno comunale</span> |
+| **Giudiziario** | Tribunale federale, Tribunale penale federale <!-- fonte: risorse/trascrizione_08.txt, righe 67–69; la docente distingue il tribunale penale --> | tribunali cantonali; <span class="c-warn">nessuno comunale</span> |
 
 - **Ricorso** → autorità → tribunale cantonale → Tribunale federale
 - **Polizia comunale** → esegue, in certi casi decide

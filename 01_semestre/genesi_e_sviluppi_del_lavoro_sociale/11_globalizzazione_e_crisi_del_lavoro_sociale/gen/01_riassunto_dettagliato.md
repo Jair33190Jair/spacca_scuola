@@ -193,8 +193,8 @@ La proposta emancipativa di Dellavalle e Cellini trova qui il suo significato: r
 
 Nella discussione si invita ad allargare il significato di **lavoro**. La cura esiste nei servizi professionali, ma anche nelle famiglie e nelle relazioni di vicinato. Il **lavoro riproduttivo** sostiene la vita quotidiana e rende possibile quello produttivo, pur restando spesso invisibile e poco valorizzato.
 
-Un intervento richiama **Nancy Fraser [?]** per discutere come il capitalismo si appoggi alla riproduzione sociale e tenda a darla per scontata. Se si riconosce soltanto ciò che produce risultati economici immediatamente misurabili, diventa difficile dare valore a tempo, ascolto e relazioni. <span class="c-tesi">Riconoscere la cura come lavoro significa riconoscere ciò che rende possibile la vita sociale.</span>
-<!-- fonte: trascrizione_11.txt, righe 564-575, nome reso come Nancy Freezer a riga 571 -->
+Un intervento richiama **Nancy Fraser** per discutere come il capitalismo si appoggi alla riproduzione sociale e tenda a darla per scontata. Se si riconosce soltanto ciò che produce risultati economici immediatamente misurabili, diventa difficile dare valore a tempo, ascolto e relazioni. <span class="c-tesi">Riconoscere la cura come lavoro significa riconoscere ciò che rende possibile la vita sociale.</span>
+<!-- fonte: trascrizione_11.txt, righe 564-575; Stato sociale, Globalizzazione e Lavoro sociale_OG_06.11.2025.txt (lezione 08), riga 91; la slide attribuisce Capitalismo Cannibale a Nancy Fraser, resa come Nancy Freezer nella trascrizione. -->
 
 Un intervento richiama un caso di cronaca su una relazione sessuale fra un educatore e una minorenne. Nel racconto in aula, dopo la segnalazione la direzione dà credito alla smentita dell'educatore. L'intervento porta quel caso come spunto per discutere quanto conti trovare tempo per il confronto professionale in équipe sui principi etici e deontologici.
 

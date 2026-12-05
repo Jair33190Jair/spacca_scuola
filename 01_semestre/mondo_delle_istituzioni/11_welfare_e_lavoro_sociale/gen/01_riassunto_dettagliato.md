@@ -57,10 +57,10 @@ Il **<span class="c-def">secondo welfare</span>** è un insieme di iniziative, p
 
 ### Lo schema degli attori
 
-<!-- fonte: risorse/Il secondo welfare_04.12.25.txt, righe 105–129. Le etichette Mercato, Terzo settore e welfare di impresa sono frammentarie. L'aggettivo comunitario compare a capo. I termini mercato e terzo settore ricorrono anche in 10_i_nuovi_welfare/risorse/trascrizione_10.txt, righe 195–200. -->
+<!-- fonte: Il secondo welfare_04.12.25.txt, righe 105–129, e PDF corrispondente, p. 8; il diagramma distingue Stato e Welfare State, riporta Mercato e Terzo settore, distingue la responsabilità sociale di impresa dal welfare aziendale e unisce familiare e comunitario nella stessa etichetta. -->
 
-- **Ambiti** · Welfare State, Mercato [?], Terzo settore [?], comunità locali.
-- **Iniziative e forme di intervento** · Servizi pubblici, politiche pubbliche, welfare di impresa [?], filantropia, finanza etica, servizi no-profit, volontariato aziendale, welfare familiare, auto-mutuo-aiuto, imprese sociali e welfare mutualistico. Lo schema riporta anche la dicitura *comunitario* [?].
+- **Ambiti** · Stato, mercato, terzo settore, comunità locali.
+- **Iniziative e forme di intervento** · Servizi pubblici, politiche pubbliche, welfare aziendale, responsabilità sociale di impresa, filantropia, finanza etica, servizi no-profit, volontariato aziendale, welfare familiare/comunitario, auto-mutuo-aiuto, imprese sociali e welfare mutualistico.
 
 ## Prospettive future
 

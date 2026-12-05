@@ -41,7 +41,7 @@ Mondi del lavoro · Sessione 07
   - uomini → curva stabile, non influenzata dalla situazione familiare
   - <span class="c-warn">donne → diverge dall'età riproduttiva: cala il full-time, cresce il part-time/inattività</span>
 - **Dato** → monoparentalità (<span class="c-dato">Struffolino, Bernardi & Larenza, 2020</span>): impatto sulla carriera dipende da età, titolo di studio e situazione professionale pre-separazione
-  - 5 gruppi: Out of employment [?%], Returners [?%], Part-timers [?%], Strengtheners [?%], Full-timers [?%] — percentuali da grafici non leggibili nelle risorse
+  - 5 gruppi: Out of employment (16,9%), Returners (12,1%), Part-timers (29,5%), Strengtheners (11,5%), Full-timers (29,9%) <!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 12 (slide 12, titoli dei cinque pannelli), e omonimo .txt, righe 189-208; percentuali del campione lette dal grafico -->
 
 ### 3. Vite collegate (Linked lives)
 - **Principio** → <span class="c-tesi">il percorso di vita è influenzato dalle relazioni con gli altri</span>
@@ -55,8 +55,8 @@ Mondi del lavoro · Sessione 07
 - **Esempio** → <span class="c-es">sistema duale svizzero vs altri paesi → vantaggi strutturali diversi</span>
 - **Dato** → <span class="c-dato">tasso di attività 50+ in Svizzera: aumentato tra 1996-2000 e 2021-2023</span> → percorsi de-standardizzati
 - **Dato** → opinioni sulla divisione del lavoro (Ticino, 2023):
-  - <span class="c-dato">65+: ~31% [?]</span> ritiene che guadagnare sia compito maschile
-  - <span class="c-dato">15-29: ~14% [?]</span> — valori esatti da grafici non leggibili nelle risorse
+  - <span class="c-dato">65+: 31,6%</span> ritiene che guadagnare sia compito maschile <!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 19 (slide 20, barra gialla dei 65+ nel grafico a sinistra), e omonimo .txt, righe 293-303; valore esatto indicato sulla barra -->
+  - <span class="c-dato">15-29: 14,2%</span> <!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 19 (slide 20, barra gialla dei 15-29 nel grafico a sinistra), e omonimo .txt, righe 293-303; valore esatto indicato sulla barra -->
 - **Tendenza** → <span class="c-warn">da traiettoria standard (formazione → lavoro → pensione) a percorsi de-standardizzati</span>
 
 ### 5. Agency (Capacità di agire)

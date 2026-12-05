@@ -30,7 +30,7 @@ Genesi e sviluppi del lavoro sociale · Sessione 09
 - **Freno federale** → equilibrio sul ciclo economico.
 - **Freno ticinese** → equilibrio a medio termine.
   - **Decreto Morisoli** → pareggio entro fine 2025, priorità al contenimento della spesa.
-  - **Proposta 2026** → presa a carico meno intensiva dei neo-maggiorenni richiedenti asilo.
+  - **Proposta 2026** → presa a carico meno intensiva dei neo-maggiorenni richiedenti asilo (un educatore ogni 13 nel nuovo centro). <!-- fonte: trascrizione_09.txt, riga 427; il docente chiarisce che il rapporto riguarda i maggiorenni. -->
 - **Rincaro salariale** → adeguamento all'inflazione. Mancato adeguamento → perdita cumulativa.
 <!-- fonte: trascrizione_09.txt, rr. 91-448; lezione 13 novembre.txt, pp. 4-23. -->
 

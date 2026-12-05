@@ -37,7 +37,7 @@ Il mondo delle istituzioni · Sessione 05
 - Funziona come **pilota automatico**: evita di dover scegliere tutto consapevolmente.
 - Esempi: gusti alimentari, accento, modo di vestire, rapporto con lo studio, fiducia o sfiducia nelle istituzioni.
 - <span class="c-def">**Riproduzione**</span>: l'habitus passa da una generazione all'altra in modo naturale → <span class="c-tesi">la società resiste al cambiamento</span>.
-- <span class="c-warn">Chi cresce povero ha molte più probabilità di restarlo, anche in Svizzera</span> (*La forza del destino*, 2025; comunicato dell'Ufficio federale di statistica [?]).
+- <span class="c-warn">Chi cresce povero ha molte più probabilità di restarlo, anche in Svizzera</span> (*La forza del destino*, 2025, per l'Italia; comunicato dell'Ufficio federale di statistica per la Svizzera). <!-- fonte: risorse/Disuguaglianze e differenze lezione 23.10.25.txt, righe 296-299; risorse/trascrizione_05.txt, righe 216-231; il libro riguarda l'Italia e «L'ufficio stati» è l'ufficio di statistica citato per dati svizzeri -->
 
 ## Campo
 

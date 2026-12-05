@@ -14,7 +14,7 @@ Il mondo delle istituzioni · Sessione 14
 
 ## Esame (indicazioni del docente)
 
-- <span class="c-warn">Circa 4-5 domande [?], ne scegli 2; una pagina fronte e retro per domanda.</span>
+- <span class="c-warn">Circa 4-5 domande, ne scegli 2; una pagina fronte e retro per domanda.</span> <!-- fonte: trascrizione_14.txt, righe 1439–1444, 3092–3096 e 3146; il docente precisa il formato dell'esame scritto indicato in 01_introduzione/risorse/1-Introduzione 180925.txt, righe 68–71. La trascrizione accorpa «4-5» in «45». -->
 - Domande **generali** sulla devianza: i testi servono come **esempi**, non si chiede "cosa dice X".
 - Materiale: quattro testi, presentazioni, capitolo devianza di *Progetto Sociologia* (non presente in queste risorse).
 - Attiva il vocabolario: costruzione sociale, socializzazione, rapporti di potere. Tieni presenti le implicazioni per il lavoro sociale.

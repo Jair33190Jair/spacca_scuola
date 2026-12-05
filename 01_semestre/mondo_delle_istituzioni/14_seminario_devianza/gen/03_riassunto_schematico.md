@@ -12,7 +12,7 @@ Il mondo delle istituzioni · Sessione 14
 
 ## Esame
 
-- **Formato** → <span class="c-warn">4-5 domande [?], scegliere 2; 1 pagina fronte-retro ciascuna</span>
+- **Formato** → <span class="c-warn">circa 4-5 domande, scegliere 2; 1 pagina fronte-retro ciascuna</span> <!-- fonte: trascrizione_14.txt, righe 1439–1444, 3092–3096 e 3146; il docente precisa il formato dell'esame scritto indicato in 01_introduzione/risorse/1-Introduzione 180925.txt, righe 68–71. La trascrizione accorpa «4-5» in «45». -->
 - **Domande** → generali; testi come esempi
 - **Base** → 4 testi + presentazioni + cap. devianza *Progetto Sociologia*
 

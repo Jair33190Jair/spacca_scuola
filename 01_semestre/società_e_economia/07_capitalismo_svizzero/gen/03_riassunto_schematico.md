@@ -12,7 +12,7 @@ Società e economia · Sessione 07
 
 ## Valutazioni
 
-- **Esamino seminario** → 22 [?], ore 8:45; commento di 1 citazione su 4
+- **Esamino seminario** → 15 dicembre, ore 8:45; commento di 1 citazione su 4 <!-- fonte: trascrizione_09.txt, righe 26–35, e Impresa sociale_1.12.2025.txt, righe 12–21; data aggiornata dal docente e confermata dal programma dell'ultima lezione -->
 - **Finale** → gennaio; testo di 1 pagina + domande
 
 ## Dazi USA

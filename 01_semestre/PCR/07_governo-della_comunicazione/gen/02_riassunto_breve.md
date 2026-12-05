@@ -67,7 +67,7 @@ Processi Comunicativi e Relazionali · Sessione 07
 |---|---|---|
 | Reprime → frustrazione | Impone → rompe relazioni | Esprime con chiarezza e rispetto |
 
-- **Messaggi-io** (<span class="c-dato">Gordon, 1970</span>): comportamento → "io mi sento" → richiesta. Da preparare, attenzione al non verbale; utili anche tra colleghi.
+- **Messaggi-io** (<span class="c-dato">Gordon, 1970</span>): comportamento → "io mi sento" → richiesta. Da preparare, attenzione al non verbale; utili anche tra colleghi. <!-- fonte: ../risorse/10L e 11L Governo 25(1xpag).txt, riga 644; la slide associa il 1970 ai messaggi-io -->
 - **Dire di no**: legittimazione/apprezzamento + no + motivazione / alternativa / nostro punto di vista. Non formule magiche, alzano le probabilità.
 - <span class="c-es">"Sono un disastro" → "Immagino che possa sentirsi così; dal mio punto di vista vedo le sue capacità. Cosa ne pensa?"</span> (né conferma, né rifiuto, né disconferma).
 

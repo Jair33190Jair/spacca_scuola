@@ -53,7 +53,7 @@ Il mondo delle istituzioni · Sessione 02
 - **Separazione** → <span class="c-tesi">assistenza ≠ cura</span>
 - **Diritto alla salute** → XX secolo
 - **Pinel** → libera gli alienati dalle catene
-- **Antipsichiatria** (Basaglia) → contro coercizione e separazione
+- **Antipsichiatria** (Basaglia e Ronald Laing) → contro coercizione e separazione <!-- fonte: 03_interazione_sociale/risorse/Goffman Asylums pp 9-101.txt, righe 259-260; la lettura identifica Laing come antipsichiatra -->
 - **De-istituzionalizzazione** → chiusura manicomi e istituti
 
 ### Carcere
@@ -90,7 +90,7 @@ Il mondo delle istituzioni · Sessione 02
 | Italia / Svizzera | istruzione obbligatoria | 1859 / 1874 |
 | Ignatieff | sistema carcerario moderno | 1877 |
 | Goffman | istituzioni totali | 1961 |
-| Antipsichiatria | Basaglia | anni '70 |
+| Antipsichiatria | Basaglia e Ronald Laing <!-- fonte: 03_interazione_sociale/risorse/Goffman Asylums pp 9-101.txt, righe 259-260; la lettura identifica Laing come antipsichiatra --> | anni '70 |
 | Foucault | *Sorvegliare e punire* | 1975 |
 | Svizzera | fine internamenti amministrativi | <span class="c-dato">1981</span> |
 | Gellner | *Nazioni e nazionalismo* | 1983 |

@@ -170,8 +170,8 @@ In *Les Invisibles*, il centro diurno per donne senza dimora rischia la chiusura
 Le slide completano la discussione con il **going meta**: essere consapevoli del proprio pensiero e atteggiamento, riconoscendo la presenza di più punti di vista. Il rispetto della diversità viene presentato come un percorso: **negazione e resistenza**, quando regole identiche rinforzano le disuguaglianze; **confusione e instabilità**, quando cadono le certezze; **ricostruzione**, con pensiero riflessivo e pratiche inclusive.
 <!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 85-98, 292-307 -->
 
-Nelle slide, la diversità diventa apprendimento se esistono parità di posizione, obiettivi condivisi, contrasto degli stereotipi, vicinanza e norme favorevoli all'uguaglianza. Occorre leggere il potere che valorizza alcune posizioni e costruisce gli altri come differenti. L'**intersezionalità**, richiamata con Crenshaw, invita a considerare molteplici appartenenze e sistemi di oppressione, come sessismo e razzismo; compare anche l'invito a evitare il tokenismo [?].
-<!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 215-263 -->
+Nelle slide, la diversità diventa apprendimento se esistono parità di posizione, obiettivi condivisi, contrasto degli stereotipi, vicinanza e norme favorevoli all'uguaglianza. Occorre leggere il potere che valorizza alcune posizioni e costruisce gli altri come differenti. L'**intersezionalità**, richiamata con Crenshaw, invita a considerare molteplici appartenenze e sistemi di oppressione, come sessismo e razzismo; compare anche l'invito a evitare il tokenismo.
+<!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 215-263; la riga 252 invita a evitare il tokenismo. -->
 
 L'**approccio anti-oppressivo**, nelle slide riferito a Dominelli, interviene sui piani **micro, meso e macro**, tenendo presente la dimensione strutturale delle disuguaglianze. Mira all'empowerment della persona e al cambiamento sociale. Consapevolezza del proprio posizionamento, pratica riflessiva e rapporto tra ricerca e pratica sono essenziali, soprattutto quando stress e scarsità di tempo spingono a concentrarsi sui compiti anziché sulle persone.
 <!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 271-288 -->
@@ -187,8 +187,8 @@ Le slide distinguono **colonialismo**, dominio politico, militare ed economico d
 Nelle slide, **Quijano (2000)** lega la colonialità a gerarchie razziali prive di fondamento scientifico, sfruttamento economico, centralità del sapere europeo e diversa attribuzione di umanità. **Mignolo (2007)** propone il distacco critico dalle categorie occidentali assunte come universali; Maldonado-Torres, Mignolo e Walsh, ed Escobar ampliano la riflessione a ri-umanizzazione, prassi e coesistenza di più mondi e saperi.
 <!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 79-117 -->
 
-Per il lavoro sociale, la domanda diventa: sto considerando universale il mio modello di famiglia, normalità e progresso? Le slide propongono decentramento del sapere professionale, riconoscimento di conoscenze plurali e costruzione dell'intervento con le comunità. Citano i servizi familiari **Weechi-it-te-win**, gestiti dalla comunità Anishinaabe, e la definizione internazionale del 2014, che include i saperi indigeni; richiamano Ubuntu e Buen Vivir [?].
-<!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 144-200 -->
+Per il lavoro sociale, la domanda diventa: sto considerando universale il mio modello di famiglia, normalità e progresso? Le slide propongono decentramento del sapere professionale, riconoscimento di conoscenze plurali e costruzione dell'intervento con le comunità. Citano i servizi familiari **Weechi-it-te-win**, gestiti dalla comunità Anishinaabe, e la definizione internazionale del 2014, che include i saperi indigeni; richiamano Ubuntu e Buen Vivir.
+<!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 144-200; la riga 200 richiama entrambi i concetti. -->
 
 > <span class="c-warn">capire non significa accettare tutto.</span>
 <!-- fonte: Lavoro sociale e sguardo decoloniale_def.txt, righe 123-125 -->
@@ -251,5 +251,5 @@ Le slide invitano a riconoscere il proprio punto di vista e le gerarchie che ren
 
 - **16 e 23 ottobre:** le slide collocano la sessione dopo il tema dell'uguaglianza di genere nella professione e la dialettica tra uguaglianza e diversità.
 - **Seminario:** usare le quattro tensioni per collegare lettura critica, episodio pratico e discussione collettiva.
-- **Da approfondire:** tokenismo [?]; Ubuntu e Buen Vivir [?].
-<!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 22-58, 252-252; Seminario_30ottobre_IndicazioniLavoroDiGruppo.txt, righe 22-27; Lavoro sociale e sguardo decoloniale_def.txt, righe 200-200 -->
+- **Da approfondire:** tokenismo; Ubuntu e Buen Vivir.
+<!-- fonte: lezioneDisuguaglianzeSociali_def_30ottobre.txt, righe 22-58, 252; Seminario_30ottobre_IndicazioniLavoroDiGruppo.txt, righe 22-27; Lavoro sociale e sguardo decoloniale_def.txt, riga 200; i termini compaiono nelle slide. -->

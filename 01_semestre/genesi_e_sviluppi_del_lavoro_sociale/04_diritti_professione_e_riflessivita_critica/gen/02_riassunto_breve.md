@@ -48,7 +48,7 @@ Genesi e sviluppi del lavoro sociale · Sessione 04
 - <span class="c-def">**Case work:** lavoro sistematico sul caso</span>, con riferimenti alla psicologia e alla diagnosi medica, di orientamento positivista.
 - L'esempio della persona caduta nel fosso invita a capire **come e perché** si sia prodotta la situazione, oltre al soccorso immediato. Resta il limite di un'attenzione esclusiva all'individuo.
 - **Settlements:** insediamenti di persone dei ceti superiori nelle aree povere per ridurre distanze sociali e diseguaglianze. Favore per l'intervento diretto dello Stato; nelle COS prevale la diffidenza, con eccezioni.
-- **Jane Addams:** centralità della comunità e dei bisogni collettivi. Le persone sono considerate vicini; gli esempi in aula comprendono sostegno ai bambini, mense, musica, feste e incontri.
+- **Jane Addams (Chicago, 1889):** centralità della comunità e dei bisogni collettivi. Le persone sono considerate vicini; gli esempi in aula comprendono sostegno ai bambini, mense, musica, feste e incontri. <!-- fonte: Biffi e PASINI 2018 capp 6 e 7 Principi e fondamenti del lavoro sociale.txt (lezione 02), riga 841; la lettura conferma luogo e data della Hull House. -->
 - Le indagini sui bisogni di quartiere vengono portate ai rappresentanti politici. In aula Addams viene avvicinata all'**animazione sociale** e valorizzata per l'impegno politico e femminile; le slide ne ricordano il Nobel per la pace.
 
 <!-- fonte: Mustacchi GSLS 25-26 Lezione 9-10-25 Bozza.txt, righe 39, 215–267; trascrizione_04.txt, righe 345–356, 420–456 -->

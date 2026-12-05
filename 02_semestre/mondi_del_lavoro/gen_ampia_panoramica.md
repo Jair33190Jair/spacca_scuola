@@ -36,8 +36,8 @@ _Ultimo aggiornamento: 9 lezioni · giugno 2026_
 
 ## Che cos'è il lavoro
 
-- **Lavoro come attività** ("lavoro sostanziale") → svolto indipendentemente dal contesto formale; legame diretto con il soddisfacimento del bisogno (es. cucinare a casa) · (Lez. 01)
-- **Lavoro come occupazione** ("lavoro occupazionale") → attività specializzata, retribuita, eterodireta; il lavoratore non possiede i mezzi di produzione · Reynaud & Maruani, 2004 · (Lez. 01)
+- **Lavoro come attività** ("lavoro sostanziale") → svolto indipendentemente dal contesto formale; legame diretto con il soddisfacimento del bisogno (es. cucinare a casa) · (Lez. 01) <!-- fonte: prima lezione 2026 parte 1.pdf, p. 5, righe 1-7; denominazione e definizione nella slide -->
+- **Lavoro come occupazione** ("lavoro occupazionale") → attività specializzata e retribuita; nel lavoro dipendente è eterodiretta e il lavoratore in genere non possiede i mezzi di produzione · Reynaud & Maruani, 2004 · (Lez. 01) <!-- fonte: prima lezione 2026 parte 2.txt, righe 11-24, e trascrizione_01.txt, righe 34-43; denominazione, attribuzione e caratteristiche del lavoro dipendente -->
 - **Zone grigie**:
   - **Lavoro domestico** → non retribuito, non riconosciuto nelle statistiche · (Lez. 01)
   - **Digital labour / lavoro di piattaforma** → il lavoratore usa mezzi propri (bici, telefono), ma il mezzo decisivo è l'**algoritmo** → confonde la distinzione dipendente/autonomo · (Lez. 01, 04)
@@ -56,7 +56,7 @@ _Ultimo aggiornamento: 9 lezioni · giugno 2026_
 
 ### Dalla società pre-industriale alla Rivoluzione Industriale (Lez. 01, 02)
 
-- **Pre-industriale** → lavoro agricolo prevalente; ritmi stagionali; casa e lavoro coincidono; scarsa divisione per genere
+- **Pre-industriale** → lavoro agricolo prevalente; ritmi stagionali; casa e lavoro coincidono; scarsa divisione per genere <!-- fonte: prima lezione 2026 parte 1.pdf, p. 8, righe 1-12, e trascrizione_01.txt, righe 104-110; caratteristiche del lavoro prima della rivoluzione industriale -->
 - **Rivoluzione industriale** → espropriazione contadina → urbanizzazione → nasce il **lavoro salariato**
   - Casa e fabbrica si separano: la casa diventa spazio di **riproduzione sociale** (non remunerata, prevalentemente femminile)
   - Il lavoro diventa una merce; obiettivo: produrre per il mercato, non per sé
@@ -112,7 +112,7 @@ _Ultimo aggiornamento: 9 lezioni · giugno 2026_
 
 ### Origini del digitale e acceleratori (Lez. 03)
 
-- **Internet** → nasce da esigenza militare (Guerra Fredda); diffusa dalle università negli anni '70
+- **Internet** → secondo il docente, la minaccia atomica (Guerra Fredda) stimola lo sviluppo di reti distribuite; le università contribuiscono alla diffusione di Internet dagli anni '70 <!-- fonte: trascrizione_03.txt, righe 449-469; spiegazione orale della minaccia atomica, delle reti distribuite e della loro diffusione universitaria -->
 - **Personal computer** → anni '80 (Microsoft, Apple)
 - **Bolla dot-com** → anni '90, crollo 2000 → sopravvivono i GAFAM
 - **Mito del genio nel garage** → in realtà: investimenti pubblici massicci (università, Stato, militare)
@@ -309,7 +309,7 @@ _Ultimo aggiornamento: 9 lezioni · giugno 2026_
 - **ECEC** (Early Childhood Education and Care) → accesso nell'infanzia → salari più alti, posizioni più prestigiose, meno prestazioni sociali in età adulta · (Commissione Europea, 2022)
 - **Monoparentalità** → impatto sulla traiettoria professionale dipende da età, titolo di studio e posizione pre-separazione (Struffolino, Bernardi & Larenza, 2020)
 - **Modello neo-tradizionale** → donne in coppia lavorano part-time più di quelle sole: la struttura familiare plasma la traiettoria femminile più di qualsiasi altra variabile
-- **Effetti generazionali sulle opinioni**: in Ticino (2023) il 31% degli over 65 ritiene che guadagnare sia compito maschile → scende al 14% nei 15-29enni → i valori cambiano, le strutture cambiano più lentamente
+- **Effetti generazionali sulle opinioni**: in Ticino (2023) il 31,6% delle persone di 65 anni e più ritiene che guadagnare sia compito maschile → scende al 14,2% nei 15-29enni → i valori cambiano, le strutture cambiano più lentamente <!-- fonte: Bachelor lavoro sociale_Percorsi di vita e lavoro 2026.pdf, p. 19 (slide 20, barre gialle del grafico a sinistra), e omonimo .txt, righe 293-303; valori esatti indicati sulle barre -->
 
 ---
 
@@ -374,7 +374,7 @@ _Ultimo aggiornamento: 9 lezioni · giugno 2026_
 
 | Chi | Contributo | Lezione |
 |-----|-----------|---------|
-| Reynaud, E. & Maruani, M. | Distinzione lavoro sostanziale / occupazionale | 01 |
+| Reynaud, E. & Maruani, M. | Definizione di lavoro occupazionale <!-- fonte: prima lezione 2026 parte 2.txt, righe 11-24; la slide attribuisce agli autori la definizione di lavoro occupazionale --> | 01 |
 | Adam Smith | *La ricchezza delle nazioni*, parcellizzazione | 02 |
 | Frederick Taylor | Taylorismo: *I principi dell'organizzazione scientifica del lavoro* (1911) | 02, 04 |
 | Henry Ford | Fordismo: catena di montaggio, produzione di massa | 02, 04 |
@@ -406,7 +406,7 @@ _Ultimo aggiornamento: 9 lezioni · giugno 2026_
 ## Domande di orientamento allo studio
 
 **Come si distinguono "lavoro come attività" e "lavoro come occupazione", e perché la distinzione è rilevante per capire il mercato del lavoro moderno?**
-Il lavoro come attività (o sostanziale) è qualsiasi sforzo finalizzato a soddisfare un bisogno, indipendentemente dal contesto formale — cucinare a casa ne è l'esempio classico. Il lavoro come occupazione (o occupazionale) è invece retribuito, eterodiretto e svolto in un contesto regolato, dove il lavoratore non possiede i mezzi di produzione (Reynaud & Maruani, 2004). La distinzione è rilevante perché esclude enormi quantità di lavoro reale — quello domestico e di cura, prevalentemente femminile — dalle statistiche e dalla tutela legale. La gig economy sfida ulteriormente questa distinzione: il rider usa mezzi propri (bici, telefono) ma il mezzo decisivo è l'algoritmo della piattaforma (Lez. 01, 04).
+Il lavoro come attività (o sostanziale) è qualsiasi sforzo finalizzato a soddisfare un bisogno, indipendentemente dal contesto formale — cucinare a casa ne è l'esempio classico. Il lavoro come occupazione (o occupazionale) è retribuito e svolto in un contesto regolato. Nel lavoro dipendente è eterodiretto e il lavoratore in genere non possiede i mezzi di produzione (Reynaud & Maruani, 2004). <!-- fonte: prima lezione 2026 parte 2.txt, righe 11-24, e trascrizione_01.txt, righe 34-43; definizione e caratteristiche del lavoro dipendente --> La distinzione è rilevante perché esclude enormi quantità di lavoro reale — quello domestico e di cura, prevalentemente femminile — dalle statistiche e dalla tutela legale. La gig economy sfida ulteriormente questa distinzione: il rider usa mezzi propri (bici, telefono) ma il mezzo decisivo è l'algoritmo della piattaforma (Lez. 01, 04).
 
 **Qual è il filo che collega taylorismo, fordismo e neo-taylorismo digitale?**
 Tutti e tre condividono la stessa logica di fondo: separare chi pensa da chi esegue, parcellizzare il lavoro, controllare ogni gesto del lavoratore per estrarre il massimo rendimento. Taylor lo fa con il cronometro e il caporeparto, Ford con la catena di montaggio che impone il ritmo meccanicamente, le piattaforme digitali lo fanno con l'algoritmo — invisibile, ubiquo, operativo 24 ore su 24. La gig economy non è una novità: è il cottimo dell'Ottocento mascherato da "flessibilità". La differenza è la scala geografica: il neo-taylorismo cognitivo distribuisce la catena cognitiva in tutto il mondo (Romano Alquati, 2002) · (Lez. 02, 03, 04).

@@ -12,7 +12,7 @@ Processi Comunicativi e Relazionali · Sessione 05
 
 > Si chiude il giro dei cinque assiomi di Watzlawick, più un attrezzo nuovo: le 4 orecchie di Schulz von Thun. È la lezione che spiega perché "io dico una cosa e tu ne capisci un'altra", e perché i litigi girano in tondo. <span class="c-warn">Non entra nell'esame intermedio, ma sì in quello finale.</span>
 
-> **Nota: segreto professionale** (domanda dal forum). Il codice deontologico (art. 12.4 [?]): ogni dato personale è sensibile; si condivide con altri professionisti solo informando la persona e per un obiettivo professionale. In aula e nei diari: anonimizzare, solo il contesto che serve.
+> **Nota: segreto professionale** (domanda dal forum). Il codice deontologico (art. 12.4 [?]): ogni dato personale va trattato come sensibile. Si condivide con altri professionisti solo informando la persona, con il suo accordo e per un obiettivo professionale. In aula e nei diari: anonimizzare, solo il contesto che serve. <!-- fonte: ../risorse/trascrizione_05.txt, righe 66–79; il docente chiede di trattare i dati come sensibili e di concordarne la condivisione con la persona -->
 
 ## Ripresa: paradossi e doppio legame
 
@@ -143,7 +143,7 @@ Pigmalione è lo scultore greco innamorato della sua statua, al punto da volerla
 Precisazioni emerse dalle domande:
 - Aspettative positive **non** significa caricare la persona: significa **tenere aperte possibilità** con **obiettivi raggiungibili**. <span class="c-es">Con persone in situazioni gravissime, a volte l'obiettivo possibile è "ci vediamo domani".</span>
 - <span class="c-warn">"Ti dico che sei un fallito così reagisci d'orgoglio" funziona di rado (e solo se qualcun altro crede in te): non è una strategia da operatore.</span>
-- <span class="c-tesi">Come operatori dobbiamo **aprire possibilità, non chiuderle**</span> (citato come imperativo di un autore sistemico, probabilmente von Foerster [?]).
+- <span class="c-tesi">Come operatori dobbiamo **aprire possibilità, non chiuderle**</span> (riprendendo l’imperativo di von Foerster). <!-- fonte: ../risorse/trascrizione_05.txt, righe 751–756; l’imperativo di aprire possibilità identifica il nome trascritto «boom fist» -->
 - Anche gli utenti hanno aspettative su di noi: <span class="c-es">chi pensa "l'assistente sociale mi farà un interrogatorio" arriva chiuso.</span> Possiamo confermare la profezia o smentirla con un'accoglienza calda.
 
 Metà strada fatta. Ora il non verbale.

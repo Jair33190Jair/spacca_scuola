@@ -12,7 +12,7 @@ Società e economia · Sessione 10 · 17 novembre 2025 (data sulle slide)
 
 > Due pezzi, una sola domanda: da dove prende davvero il capitalismo ciò che gli serve per stare in piedi? Fraser guarda sotto terra, a cura, natura e politica. Il docente del circuito economico guarda ai conti, e arriva all'imperialismo e allo Stato sociale. Roba tosta, ma ti cambia lo sguardo sul tuo futuro mestiere.
 
-<span class="c-warn">Attenzione alle fonti: la registrazione di questa sessione non parla di Fraser, ma del circuito economico.</span> La parte su Fraser viene quindi solo da intervista e slide, senza spiegazioni a voce. La parte sul circuito viene solo dalla trascrizione automatica, a tratti molto storpiata: dove il senso non è sicuro trovi [?].
+<span class="c-warn">Attenzione alle fonti: la registrazione di questa sessione non parla di Fraser, ma del circuito economico.</span> La parte su Fraser viene quindi solo da intervista e slide, senza spiegazioni a voce. La parte sul circuito viene dalla trascrizione automatica.
 
 ---
 
@@ -187,7 +187,8 @@ Resta un **surplus** in cerca di sbocco. Storicamente, due soluzioni.
 
 ## Soluzione 1: l'imperialismo
 
-<span class="c-tesi">I paesi poveri diventano mercato di sbocco del surplus del Nord.</span> Per comprare, si indebitano con le banche del Nord. <span class="c-es">Durante la crisi del 2010 anche la Grecia [?] si sarebbe indebitata con banche tedesche per comprare armi tedesche.</span>
+<span class="c-tesi">I paesi poveri diventano mercato di sbocco del surplus del Nord.</span> Per comprare, si indebitano con le banche del Nord. <span class="c-es">Secondo l'esempio del docente, durante la crisi del 2010 anche la Grecia si sarebbe indebitata con banche tedesche per comprare armi tedesche.</span>
+<!-- fonte: trascrizione_10.txt, righe 352–357; il riferimento alla crisi del 2010 identifica la Grecia -->
 
 Per ripagare esportano materie prime, i cui prezzi sono fissati nelle borse del Nord; i prestiti sono spesso in dollari, con tassi decisi negli Stati Uniti. Ecco il <span class="c-def">dipendentismo</span>: <span class="c-tesi">"non c'è sviluppo senza sottosviluppo"</span>.
 

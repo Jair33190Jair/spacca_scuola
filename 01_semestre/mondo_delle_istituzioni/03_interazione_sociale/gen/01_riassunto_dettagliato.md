@@ -20,7 +20,7 @@ Si costruisce dentro una serie di **cornici** (o "contenitori") dell'interazione
 
 **individuo → gruppi sociali → istituzioni → strutture sociali → società**
 
-La <span class="c-def">struttura sociale</span> è il macro-concetto, il quadro più ampio; al suo interno stanno le istituzioni (una forma particolare di struttura sociale) e i gruppi. <span class="c-impl">La docente collega tutto al "capitolo due" del testo, cioè Berger e Luckmann (lezione 01) [?]</span>: il rapporto individuo-società è dialettico (ognuno costruisce l'altro), e queste cornici sono i quadri in cui avviene la costruzione sociale della realtà.
+La <span class="c-def">struttura sociale</span> è il macro-concetto, il quadro più ampio; al suo interno stanno le istituzioni (una forma particolare di struttura sociale) e i gruppi. <span class="c-impl">La docente collega tutto al capitolo 2 di Berger e Luckmann (lezione 01)</span>: il rapporto individuo-società è dialettico (ognuno costruisce l'altro), e queste cornici sono i quadri in cui avviene la costruzione sociale della realtà. <!-- fonte: risorse/trascrizione_03.txt, righe 20-28; 01_introduzione/risorse/Berger  Luckmann, cap 2, 67-95.txt, righe 899-914; il capitolo 2 descrive la dialettica fra individuo e società -->
 
 🌳 *Immagine:* albero → gruppo di alberi → associazione vegetale → ecosistema. Ogni livello dà forma all'altro.
 
@@ -59,7 +59,7 @@ Due letture possibili:
 
 Esempi del testo citati a lezione: classe operaia ed élite di potere; nel Medioevo servi della gleba e proprietari terrieri.
 
-<span class="c-warn">Opinione della docente:</span> la visione "pacificata" fatica a spiegare la realtà empirica, dove la conflittualità si vede a tutti i livelli. Anche nella costruzione sociale della realtà (Berger e Luckmann [?]) lo scontro tra definizioni si risolve "in un primo momento attraverso la guerra", poi con altri modi.
+<span class="c-warn">Opinione della docente:</span> la visione "pacificata" fatica a spiegare la realtà empirica, dove la conflittualità si vede a tutti i livelli. Riprendendo Berger e Luckmann, la docente indica la guerra come una delle possibili risposte allo scontro tra definizioni della realtà. <!-- fonte: risorse/trascrizione_03.txt, righe 114-120; 04_socializzazione/risorse/Berger  Luckmann, cap 2, 96-127.txt, righe 810-824; il testo tratta lo scontro tra visioni rivali e la docente cita la guerra come possibilità -->
 
 ## 3. I gruppi sociali
 
@@ -75,8 +75,8 @@ Possono essere piccoli o grandi, stabili o instabili, a partecipazione attiva o 
 |---|---|---|
 | Relazioni | Faccia a faccia | Anonime, impersonali, spesso temporanee |
 | Legami | Forti, affettivi | Strumentali, per un obiettivo specifico |
-| Membri | Si conoscono tutti [?] | Non tutti si conoscono |
-| Ricambio | Raro [?] | Entrate e uscite frequenti |
+| Membri | Si frequentano direttamente | Non tutti si conoscono e si frequentano <!-- fonte: risorse/interazione sociale 2.10.25.txt, righe 66-71; faccia a faccia nei primari e conoscenza non generale nei secondari --> |
+| Ricambio | Meno frequente | Entrate e uscite più frequenti <!-- fonte: risorse/interazione sociale 2.10.25.txt, riga 72; la frequenza è indicata per confronto --> |
 
 In aula: un partito politico? Secondario se ci entro per ragioni strumentali, ma può diventare primario a seconda di dimensione e legami.
 
@@ -105,7 +105,7 @@ La struttura sociale è un **quadro più o meno permanente** di regole e norme q
 
 <span class="c-def">Istituzione sociale: modo stabilito di comportarsi dentro quel quadro; modelli di comportamento che, grazie a ripetizione, tipizzazione e oggettivazione, si sono cristallizzati in ruoli.</span>
 
-Il legame è fortissimo: un'istituzione è fatta di ruoli. La docente avverte che nel testo i termini sono un po' diversi (esteriorizzazione, oggettivazione e "incorporazione"; la lezione 01 dice interiorizzazione [?]), ma i concetti si corrispondono.
+Il legame è fortissimo: un'istituzione è fatta di ruoli. La docente accosta i termini della slide a quelli di Berger e Luckmann (esteriorizzazione, oggettivazione e interiorizzazione). <!-- fonte: risorse/trascrizione_03.txt, righe 247-253; 01_introduzione/risorse/Berger  Luckmann, cap 2, 67-95.txt, righe 904-913; nel testo il terzo momento è l'interiorizzazione -->
 
 ### Istituzioni visibili e simboliche
 

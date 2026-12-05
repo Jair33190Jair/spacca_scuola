@@ -45,7 +45,7 @@ Processi Comunicativi e Relazionali · Sessione 05
 
 - <span class="c-dato">Merton, 1948</span>: un'aspettativa, anche falsa, si avvera perché ci si comporta in modo coerente con essa (<span class="c-es">festa, esame, crisi del carburante</span>).
 - <span class="c-dato">Rosenthal, 1968</span>: **effetto Pigmalione** (aspettative positive → prestazioni migliori) ed **effetto Golem** (negative → peggiori).
-- Per l'operatore: vigilare su premesse e pregiudizi; <span class="c-tesi">**aprire possibilità**, con obiettivi raggiungibili</span>. Anche gli utenti hanno aspettative su di noi.
+- Per l'operatore: vigilare su premesse e pregiudizi; <span class="c-tesi">**aprire possibilità** (von Foerster), con obiettivi raggiungibili</span>. Anche gli utenti hanno aspettative su di noi. <!-- fonte: ../risorse/trascrizione_05.txt, righe 751–756; l’imperativo di aprire possibilità identifica il nome trascritto «boom fist» -->
 
 ## 4° assioma: numerico e analogico
 

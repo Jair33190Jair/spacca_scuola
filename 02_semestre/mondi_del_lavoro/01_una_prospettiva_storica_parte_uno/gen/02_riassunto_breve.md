@@ -15,8 +15,8 @@ Mondi del lavoro · Sessione 01
 
 ## Definizione: attività vs. occupazione
 
-- <span class="c-def">**Lavoro come attività** (lavoro sostanziale [?]): qualsiasi azione con utilità diretta, slegata da un contesto formale. Legame diretto tra attività e bisogno soddisfatto.</span>
-- <span class="c-def">**Lavoro come occupazione** (lavoro occupazionale [?]): attività sistematica, specializzata, retribuita, eterodirettà. Il lavoratore non è proprietario dei mezzi di produzione e non c'è legame diretto tra produzione e bisogno immediato. (<span class="c-dato">Reynaud, Maruani, 2004</span> [?])</span>
+- <span class="c-def">**Lavoro come attività** (lavoro sostanziale): qualsiasi azione con utilità diretta, slegata da un contesto formale. Legame diretto tra attività e bisogno soddisfatto.</span> <!-- fonte: prima lezione 2026 parte 1.pdf, p. 5, righe 1-7; denominazione e definizione nella slide -->
+- <span class="c-def">**Lavoro come occupazione** (lavoro occupazionale): attività sistematica, specializzata e retribuita. Nel lavoro dipendente è eterodiretta e il lavoratore in genere non è proprietario dei mezzi di produzione. Non c'è legame diretto tra produzione e bisogno immediato. (<span class="c-dato">Reynaud, Maruani, 2004</span>)</span> <!-- fonte: prima lezione 2026 parte 2.txt, righe 11-24, e trascrizione_01.txt, righe 34-43; denominazione, attribuzione e caratteristiche del lavoro dipendente -->
 - Differenze chiave tra le due forme: contesto formale, contratto, salario, eterodirezionalità, proprietà dei mezzi
 
 ## Zone grigie
@@ -24,7 +24,8 @@ Mondi del lavoro · Sessione 01
 - <span class="c-warn">**Lavoro domestico**: fondamentale per l'economia, ma non retribuito e non riconosciuto dalle statistiche → chi lavora a casa risulta "inattivo"</span>
 - **Lavoro digitale** (rider, piattaforme): il lavoratore usa i propri mezzi → confonde la distinzione classica
 
-## Società pre-industriale (prima della rivoluzione industriale [?])
+## Società pre-industriale (prima della rivoluzione industriale)
+<!-- fonte: prima lezione 2026 parte 1.pdf, p. 8, righe 1-4, e trascrizione_01.txt, righe 104-110; la slide indica il contesto pre-industriale e la docente lo colloca prima della rivoluzione industriale -->
 
 - Lavoro prevalentemente **agricolo** (liberi contadini, servi della gleba, schiavi)
 - **Legame diretto** tra produzione e soddisfacimento del bisogno
@@ -61,7 +62,7 @@ Mondi del lavoro · Sessione 01
 
 ## Il film: "Sorry We Missed You" (<span class="c-dato">Ken Loach, 2019</span>)
 
-- Racconta Ricky (logistica) e Abby (cura domiciliare)
+- Racconta Ricky (logistica) e Abby (cura domiciliare) <!-- fonte: scheda discussione film 26.pdf, p. 1, righe 16-23, e p. 2, righe 13-14; la scheda conferma i nomi dei personaggi -->
 - Girato nel 2018-2019, anticipa: pandemia, guerre, intelligenza artificiale
 - Strumento per ragionare su: precarietà, lavoro di piattaforma, lavoro di cura, neoliberismo
 - Scheda di discussione distribuita dai docenti per preparare il seminario

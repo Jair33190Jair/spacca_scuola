@@ -43,7 +43,7 @@ Il mondo delle istituzioni · Sessione 09
 
 - **Prima:** solidarietà gestita soprattutto dalla Chiesa; **leggi per i poveri** in Inghilterra.
 - **Nascita:** <span class="c-dato">fine Ottocento – inizio Novecento</span>, risposta alla rivoluzione industriale.
-- <span class="c-dato">Bismarck [?], anni '80 dell'Ottocento</span>: assicurazioni infortuni, malattia, vecchiaia e invalidità. Tutela e insieme controllo del conflitto sociale.
+- <span class="c-dato">Otto von Bismarck, anni '80 dell'Ottocento</span>: assicurazioni infortuni, malattia, vecchiaia e invalidità. Tutela e insieme controllo del conflitto sociale. <!-- fonte: risorse/trascrizione_09.txt, righe 408–425; carica, periodo e leggi sociali identificano il cancelliere -->
 
 | Fase | Periodo | Tratti |
 |------|---------|--------|
@@ -52,8 +52,8 @@ Il mondo delle istituzioni · Sessione 09
 | **Espansione** | Dopo la Seconda guerra mondiale, "trentennio glorioso" | Universalismo, principi egualitari, fiscalità generale; spesa in forte crescita; tutta Europa |
 
 - **Quattro rischi:** malattia, vecchiaia, disoccupazione, infortunio.
-- <span class="c-dato">Rapporto Beveridge</span> [?]: tre pilastri (prestazioni monetarie, servizi sociali e sanitari universalistici, agevolazioni fiscali); universalismo, contributo collettivo, copertura completa, prevenzione della povertà.
-- **Cinque mali:** miseria, malattia, ignoranza, squallore [?], inattività.
+- <span class="c-dato">Rapporto Beveridge (anni '40, durante la guerra)</span>: tre pilastri (prestazioni monetarie, servizi sociali e sanitari universalistici, agevolazioni fiscali); universalismo, contributo collettivo, copertura completa, prevenzione della povertà. <!-- fonte: 10_i_nuovi_welfare/risorse/Il WS Svizzero_27.11.25.txt, righe 89–91 e risorse/trascrizione_09.txt, righe 507–533; la slide conferma il nome e il filmato d'epoca colloca il rapporto durante la guerra -->
+- **Cinque mali:** miseria, malattia, ignoranza, squallore, inattività. <!-- fonte: risorse/trascrizione_09.txt, righe 535–539; squallore indica le condizioni abitative inadeguate -->
 
 ## Crisi e ricalibratura
 

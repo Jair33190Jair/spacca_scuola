@@ -159,12 +159,12 @@ Quattro criticità ostacolano il raggiungimento degli obiettivi in Svizzera.
 ## 7. Chi deve fare cosa
 
 L'attuazione dei diritti coinvolge istituzioni, ricerca, società civile e chi lavora direttamente con le persone.
-<!-- fonte: Diritti umani e lavoro sociale_12.12.2024_OG_EG.txt, slide 17–18. La slide 18 include la sigla CEDU nella lista degli organi. Il ruolo della Corte è descritto nella slide 9. I titoli inglesi nella tabella seguono la grafia della slide 18. -->
+<!-- fonte: Diritti umani e lavoro sociale_12.12.2024_OG_EG.txt, righe 164–165 e 321–367; la slide 18 conferma l'iniziativa sull'inclusione e le sigle CIG e GREVIO. Le descrizioni italiane del MOOC e della guida riprendono le due voci inglesi con refusi alle righe 359–360. -->
 
 | Attore | Ruolo o strumenti indicati |
 |---|---|
-| **Stato e politica** | Cittadini, politici e legislatori contribuiscono ad adeguare le norme, per esempio con l'iniziativa sull'inclusione [?]. Lo Stato accetta il lavoro degli organi di controllo internazionali, tra cui la Corte europea dei diritti umani. Sono richiamati anche CIG [?], GREVIO [?] e Osservatorio generale delle Nazioni unite [?]. |
-| **Ricerca e insegnamento** | Un corso online sui diritti dei bambini (*Childs’rigths MOOC* [?]), una guida a misura di bambino (*Child friendy guide* [?]) e schede di orientamento per il collocamento extrafamiliare. |
+| **Stato e politica** | Cittadini, politici e legislatori contribuiscono ad adeguare le norme, per esempio con l'iniziativa sull'inclusione. Lo Stato accetta il lavoro degli organi di controllo internazionali, tra cui la Corte europea dei diritti umani. Sono richiamati anche CIG, GREVIO e Osservatorio generale delle Nazioni unite [?]. |
+| **Ricerca e insegnamento** | Un corso online sui diritti dei bambini (MOOC), una guida a misura di bambino e schede di orientamento per il collocamento extrafamiliare. |
 | **Società civile** | Amnesty International, Integras (quality4children) |
 | **Operatore sociale** | <span class="c-impl">La formazione di chi lavora con i bambini contribuisce al loro benessere.</span> |
 

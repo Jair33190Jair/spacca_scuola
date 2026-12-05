@@ -29,7 +29,8 @@ Perché partire dai neoclassici? Perché, sottolinea il docente, sono il <span c
 
 <span class="c-es">Un suo aneddoto.</span> Dopo una ricerca sulla vulnerabilità degli indipendenti emersa col COVID (molti sono piccoli imprenditori poco più che lavoratori), il suo gruppo ha criticato una posizione del Consiglio federale. Prima risposta ricevuta: il <span class="c-def">**rischio morale**</span>, cioè il rischio che la gente abusi degli aiuti.
 
-Il docente è perplesso: il problema documentato è l'opposto, il <span class="c-def">**non ricorso**</span>, cioè persone che hanno diritto a un aiuto e non lo chiedono, circa il 30% [?]. Pesa lo stigma: in Svizzera, spiega, chi chiede aiuto viene visto quasi come un parassita che succhia il sangue alla società. Un indipendente, poi, per l'assistenza deve liquidare ciò che possiede: addio ripartenza.
+Il docente è perplesso: il problema documentato è l'opposto, il <span class="c-def">**non ricorso**</span>. Secondo la stima citata a lezione, circa il 30% di chi ha diritto a un aiuto non lo chiede. Pesa lo stigma: in Svizzera, spiega, chi chiede aiuto viene visto quasi come un parassita che succhia il sangue alla società. Un indipendente, poi, per l'assistenza deve liquidare ciò che possiede: addio ripartenza.
+<!-- fonte: trascrizione_08.txt, righe 89–102 e 532–537; il docente definisce il non ricorso e quantifica la quota tra gli aventi diritto -->
 
 ## La lente neoclassica: il lavoro come merce
 
@@ -52,7 +53,8 @@ Conseguenza logica per le cure: <span class="c-impl">manca personale? Si alzano 
 
 Dove le due curve si incrociano c'è il **salario di equilibrio**, che va bene a chi lavora e a chi assume. Chi resta fuori a quel prezzo, per questa teoria, ha deciso così: è <span class="c-def">**disoccupazione volontaria**</span>.
 
-Il <span class="c-def">**pieno impiego**</span> non significa che lavorino tutti, ma che trovi lavoro chiunque sia pronto a lavorare a quel salario. Il mercato lasciato libero raggiunge l'**ottimo di Pareto**, presentato a lezione come la situazione migliore per entrambe le parti [?]. Ogni intervento esterno lo rende sotto-ottimale.
+Il <span class="c-def">**pieno impiego**</span> non significa che lavorino tutti, ma che trovi lavoro chiunque sia pronto a lavorare a quel salario. Secondo l'analisi neoclassica presentata a lezione, il mercato lasciato libero raggiunge un equilibrio efficiente per lavoratori e datori di lavoro, detto **ottimo di Pareto**. Un intervento esterno può alterare quell'equilibrio.
+<!-- fonte: trascrizione_08.txt, righe 202–217, e SE_lezione 5_aa_2025-2026 mercati del lavoro.txt, righe 15–23; il docente introduce l'ottimo di Pareto illustrando l'equilibrio di mercato -->
 
 Dietro c'è la <span class="c-dato">legge di Say</span> (Jean-Baptiste Say, 1767-1832), detta anche **teoria degli sbocchi**: i prodotti si scambiano con prodotti, la moneta è solo un tramite, e chi vende guadagna per comprare. Quindi l'offerta totale trova sempre domanda; gli squilibri di un settore si compensano altrove. Secondo Chang, molti neoclassici credono in una versione moderna di questa legge applicata al lavoro.
 
@@ -83,13 +85,15 @@ Risultato: <span class="c-tesi">redditi schiacciati</span>. Il lavoro è manuale
 
 Capita la logica? Bene, ora la prendiamo a martellate.
 
-**L'assurdo si vede dove la disoccupazione è alta.** In Svizzera è comparativamente bassa, quindi non salta all'occhio. In <span class="c-dato">Sudafrica</span>, dove il docente ha vissuto 17 anni, oscilla tra il 25 e il 35% secondo il calcolo (a lezione si citano anche valori più alti [?]; Chang riporta 25-30% in base ai dati ILO). Fino a dove si deve abbassare il salario? <span class="c-tesi">A che serve un impiego con cui non si riesce a vivere?</span>
+**L'assurdo si vede dove la disoccupazione è alta.** In Svizzera è comparativamente bassa, quindi non salta all'occhio. Per il <span class="c-dato">Sudafrica</span>, dove ha vissuto 17 anni, il docente ricorda un tasso del 25–35% a seconda del calcolo e cita una stima più recente vicina al 50%. Chang riporta valori in genere fra il 25 e il 30% in base ai dati ILO. Fino a dove si deve abbassare il salario? <span class="c-tesi">A che serve un impiego con cui non si riesce a vivere?</span>
+<!-- fonte: trascrizione_08.txt, righe 222–231, e Chang_capitolo 10.txt, righe 886–891; il docente distingue le stime, Chang indica l'intervallo dei dati ILO -->
 
 **La teoria si applica a senso unico.** Nelle cure dovrebbe far salire i salari, e non succede. Le slide aggiungono l'agricoltura durante il COVID (*Picking for Britain*): crisi di offerta senza aumenti. <span class="c-tesi">Il prezzo si muove volentieri verso il basso, meno verso l'alto.</span> Verso l'alto succede solo in casi specifici: gli operai qualificati dell'<span class="c-es">industria bellica russa</span>, ricorda il docente, sono pagatissimi.
 
 **Conta anche la domanda.** Il salario è ciò con cui compri al supermercato: se è bassissimo, l'economia perde clienti. Nella <span class="c-dato">crisi degli anni '30</span>, con un mercato molto "libero" e disoccupazione alta, si è intervenuti in modo keynesiano sulla domanda. Le slide citano anche il caso francese: ridurre il costo del lavoro non ha funzionato (non sviluppato a lezione).
 
-**Il costo del lavoro non è l'unico costo.** Una crisi del petrolio può pesare cento volte più di un piccolo aumento salariale. Nelle fabbriche d'oro in Ticino [?] i salari pesano pochissimo. Molto dipende dal tipo di impresa: una fabbrica automatizzata non è un laboratorio di vestiti. Per chi critica questa teoria, l'ossessione per il costo del lavoro è costruita per fare pressione sui salari.
+**Il costo del lavoro non è l'unico costo.** Una crisi del petrolio può pesare cento volte più di un piccolo aumento salariale. Nelle aziende che lavorano l'oro in Ticino, secondo l'esempio del docente, i salari pesano pochissimo. Molto dipende dal tipo di impresa: una fabbrica automatizzata non è un laboratorio di vestiti. Per chi critica questa teoria, l'ossessione per il costo del lavoro è costruita per fare pressione sui salari.
+<!-- fonte: trascrizione_08.txt, righe 302–312, e SE_lezione 5_aa_2025-2026 mercati del lavoro.txt, righe 46–53; a voce il docente fa l'esempio della lavorazione dell'oro in Ticino -->
 
 **Stati Uniti e Svezia.** Negli USA il <span class="c-def">**salario sociale**</span> (protezioni che accompagnano lo stipendio) è ridotto: prezzo del lavoro e stipendio quasi coincidono. In Svezia il costo del lavoro è molto più alto dello stipendio. Eppure non c'è tanta disoccupazione. Strano, no?
 
@@ -106,7 +110,8 @@ Partiamo dal diritto. Il <span class="c-def">**diritto commerciale**</span> pres
 
 Quindi il "mercato tra uguali" è un'<span class="c-tesi">illusione che nasconde i conflitti e il ruolo del lavoro nella creazione del valore</span>.
 
-**Offerta.** Non scegli tra piacere e fatica: lavori perché devi sopravvivere. È la <span class="c-def">**riproduzione**</span>: mantenere te e chi dipende da te. Con le lotte operaie un salario arriva a coprire più persone (**riproduzione allargata**). Nei romanzi di Dickens [?] vedi l'inizio: paga legata al prezzo del cibo. E l'alcolismo era incoraggiato dai padroni, perché chi beve non si organizza. Oggi il bisogno dipende da istruzione, alloggio, trasporti e, in Svizzera, dalla <span class="c-es">cassa malati</span>: più sale, più sei costretto a guadagnare.
+**Offerta.** Non scegli tra piacere e fatica: lavori perché devi sopravvivere. È la <span class="c-def">**riproduzione**</span>: mantenere te e chi dipende da te. Con le lotte operaie un salario arriva a coprire più persone (**riproduzione allargata**). Nei romanzi di Charles Dickens vedi l'inizio: paga legata al prezzo del cibo. E l'alcolismo era incoraggiato dai padroni, perché chi beve non si organizza. Oggi il bisogno dipende da istruzione, alloggio, trasporti e, in Svizzera, dalla <span class="c-es">cassa malati</span>: più sale, più sei costretto a guadagnare.
+<!-- fonte: trascrizione_08.txt, righe 496–501; il riferimento ai romanzi sull'Inghilterra industriale ottocentesca identifica Dickens -->
 
 **Domanda.** Il datore non compra "lavoro" ma <span class="c-def">**forza lavoro**</span>, che poi deve organizzare e controllare. Da qui il <span class="c-tesi">ruolo strategico della disoccupazione</span>: frena i salari e disciplina. Il messaggio implicito è: se non sei contento, fuori c'è la fila.
 
@@ -164,8 +169,8 @@ Sfuggono anche i <span class="c-def">**sottoccupati**</span> (part-time non volu
 
 Se la paga ti serve per l'affitto, da solo hai poca forza. Servono un sindacato o un <span class="c-def">**ispettorato del lavoro**</span> (<span class="c-dato">Convenzione ILO n. 81, 1947</span>). Anch'esso, secondo il docente, è sotto attacco da quarant'anni.
 
-- <span class="c-es">Italia</span>: la premier promette che nessuno attaccherà "chi crea ricchezza". Dopo le recenti modifiche di legge, molte infrazioni, come il tempo parziale che di fatto è di 35 ore [?], si possono sanare senza multa.
-- <span class="c-es">Svizzera</span>: l'ispettorato cantonale segue sicurezza e salute; le condizioni contrattuali dipendono dai controlli legati ai CCL. Nell'edilizia, sindacato forte e controlli regolari. Nella ristorazione, sindacalizzazione attorno al 10% [?] e controlli rari, a volte annunciati una settimana prima.
+- <span class="c-es">Italia</span>: la premier promette che nessuno attaccherà "chi crea ricchezza". Il docente racconta che, dopo le recenti modifiche di legge, molte infrazioni si possono sanare senza multa. Fa l'esempio di un contratto a tempo parziale con 35 ore effettive di lavoro. <!-- fonte: trascrizione_08.txt, righe 568–576, e SE_lezione 5_aa_2025-2026 mercati del lavoro.txt, righe 165–169; a voce il docente illustra il controllo con il caso delle 35 ore -->
+- <span class="c-es">Svizzera</span>: l'ispettorato cantonale segue sicurezza e salute; le condizioni contrattuali dipendono dai controlli legati ai CCL. Nell'edilizia, sindacato forte e controlli regolari. Nella ristorazione, il docente indica una sindacalizzazione attorno al 10% e controlli rari, a volte annunciati una settimana prima. <!-- fonte: trascrizione_08.txt, righe 577–589, e SE_lezione 5_aa_2025-2026 mercati del lavoro.txt, righe 165–169; a voce il docente illustra i controlli legati ai CCL e cita la quota di iscritti -->
 
 <span class="c-impl">Una convenzione vale quanto la forza di chi la firma.</span> Si ricollega agli approcci della lezione 01: per il <span class="c-def">residuale</span> conta ciò che porti al mercato (formati, investi su di te); per il <span class="c-def">relazionale</span> servono più peso collettivo su salari e organizzazione.
 
@@ -175,7 +180,8 @@ Il mercato **non è uguale per tutti**: genere e origine contano. Certi lavori s
 
 Ultimo buco neoclassico: il <span class="c-tesi">significato del lavoro</span>. Nella ricerca del docente con il personale delle cure, oltre allo stipendio basso il principale motivo di insoddisfazione è che <span class="c-impl">sanno come si cura bene, ma l'organizzazione spinge a contenere i costi più che a dare qualità</span>.
 
-L'antropologo <span class="c-dato">David Graeber</span> [?] raccoglie invece migliaia di testimonianze sui *bullshit jobs*: persone ben pagate che sentono di non portare nulla alla società, come chi rende splendida l'immagine di un'impresa che sfrutta. Il saluto del docente vale anche per te: il lavoro sociale non sarà mai un *bullshit job*.
+L'antropologo <span class="c-dato">David Graeber</span> raccoglie invece migliaia di testimonianze sui *bullshit jobs*: persone ben pagate che sentono di non portare nulla alla società, come chi rende splendida l'immagine di un'impresa che sfrutta. Il saluto del docente vale anche per te: il lavoro sociale non sarà mai un *bullshit job*.
+<!-- fonte: trascrizione_08.txt, righe 641–653; il riferimento al libro sui bullshit jobs identifica David Graeber -->
 
 ---
 

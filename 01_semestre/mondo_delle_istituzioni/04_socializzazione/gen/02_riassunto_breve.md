@@ -49,7 +49,7 @@ Il mondo delle istituzioni · Sessione 04
 - Tappe: **imitazione** → **gioco libero** (*play*: assumo ruoli adulti) → **gioco organizzato** (*game*: conosco i ruoli di tutti).
 - <span class="c-es">Guardie e ladri</span>: il bimbo di 4 anni imita e viene incanalato dai grandi.
 - <span class="c-es">Il portiere</span>: per far bene il suo ruolo deve conoscere quelli di tutti.
-- <span class="c-def">**Altro generalizzato**: l'atteggiamento della società interiorizzato</span>. In biblioteca taci senza che nessuno te lo dica; a un ballo a Vienna [?] in jeans ti manca.
+- <span class="c-def">**Altro generalizzato**: l'atteggiamento della società interiorizzato</span>. In biblioteca taci senza che nessuno te lo dica; a un ballo a Vienna in jeans ti manca. <!-- fonte: risorse/trascrizione_04.txt, righe 379-387; l'esempio orale precisa il luogo e l'abbigliamento -->
 
 ## Ruoli e legittimazione (lettura)
 

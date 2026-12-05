@@ -118,7 +118,7 @@ L'habitus passa da una generazione all'altra. Un certo ambiente sociale produce 
 Le conseguenze concrete:
 
 - <span class="c-dato">Il libro *La forza del destino* (Lucchini, Negrelli & Pisati, a cura di, 2025)</span> studia come l'origine sociale definisca le opportunità di vita future nell'Italia di oggi.
-- La docente cita anche un comunicato stampa uscito proprio quel giorno (dell'Ufficio federale di statistica [?: la trascrizione dice solo «L'ufficio stati»]): <span class="c-dato">anche in Svizzera</span> chi parte da una situazione sfavorita ha molte più probabilità di restarci (nessun dato preciso a lezione).
+- La docente cita anche un comunicato stampa dell'Ufficio federale di statistica uscito proprio quel giorno: <span class="c-dato">anche in Svizzera</span> chi parte da una situazione sfavorita ha molte più probabilità di restarci (nessun dato preciso a lezione). <!-- fonte: risorse/trascrizione_05.txt, righe 224-231; «L'ufficio stati» è l'ufficio di statistica citato per dati svizzeri -->
 - <span class="c-warn">Per questo gli interventi contro la povertà, da soli, spesso non bastano.</span>
 
 ## 6. Il campo: la società come tanti terreni di gioco
@@ -183,7 +183,7 @@ Un operatore con buoni agganci aiuta l'utente "a 360 gradi", perché chi lo cono
 
 - **Volontariato**: si vince aiutando senza farsi pagare. Qui vale il contrario: più sei prestigioso, meno fai valere il capitale economico.
 - **Mondo accademico**: conta soprattutto il capitale culturale; un professore può essere stimato anche senza essere milionario.
-- <span class="c-es">**Politica**: secondo la docente (opinione personale), oggi vengono valorizzati sempre più spesso persone con alto capitale economico e non tanto culturale. Cita Trump e, in Svizzera, miliardari entrati in politica con tutta la famiglia (nome storpiato nella trascrizione: «un blogger» [?]).</span>
+- <span class="c-es">**Politica**: secondo la docente (opinione personale), oggi vengono valorizzate sempre più spesso persone con alto capitale economico e non tanto culturale. Cita Trump e, in Svizzera, la famiglia Blocher.</span> <!-- fonte: risorse/trascrizione_05.txt, righe 355-362; «un blogger» indica la famiglia Blocher nel contesto della politica svizzera -->
 
 ### La conversione
 

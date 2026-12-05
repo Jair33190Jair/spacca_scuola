@@ -17,7 +17,7 @@ Il mondo delle istituzioni · Sessione 03
 - **Contratto sociale**: non un accordo firmato, ma il modo di tenere insieme bisogni individuali e collettivi.
 - Cornici una dentro l'altra: **individuo → gruppi → istituzioni → strutture sociali → società**.
 - **Struttura sociale** = macro-concetto; componenti: A) ruoli e gerarchie, B) norme e istituzioni.
-- Rapporto individuo-società **dialettico** (Berger e Luckmann, lezione 01).
+- Rapporto individuo-società **dialettico** (Berger e Luckmann, capitolo 2, lezione 01). <!-- fonte: 01_introduzione/risorse/Berger  Luckmann, cap 2, 67-95.txt, righe 899-914; il capitolo 2 descrive la dialettica fra individuo e società -->
 
 ## Status, ruoli, gerarchie
 

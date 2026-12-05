@@ -24,8 +24,8 @@ Genesi e sviluppi del lavoro sociale · Sessione 09
 
 - Le slide definiscono la **globalizzazione** come interdipendenza crescente. Il **neoliberismo**, affermatosi nel contesto della crisi degli anni Settanta, promuove libertà di mercato e contenimento dell'intervento e della spesa pubblici. In aula si discute l'idea di gestire lo **Stato come un'azienda** e le sue conseguenze per i servizi.
 - Il **freno federale all'indebitamento** (art. 126) richiede un equilibrio sul ciclo economico, con margini in caso di fabbisogno eccezionale. In Ticino l'**art. 34bis** richiede equilibrio a medio termine. Secondo le slide, il **decreto Morisoli** dà priorità al contenimento della spesa per raggiungere il pareggio entro fine 2025, senza aumento delle imposte né trasferimenti di oneri ai Comuni.
-- Le slide illustrano i preventivi 2024 e 2025 e le proposte per il **2026**, ancora in discussione in aula. La presa a carico meno intensiva dei giovani richiedenti l'asilo neo-maggiorenni mostra come un risparmio possa incidere su personale e figure educative di riferimento. Il mancato adeguamento del **rincaro salariale** pesa anche sugli anni successivi e può incidere sulla previdenza.
-<!-- fonte: trascrizione_09.txt, righe 91-250, 249-328, 351-448; lezione 13 novembre.txt, slide 4-23. -->
+- Le slide illustrano i preventivi 2024 e 2025 e le proposte per il **2026**, ancora in discussione in aula. La presa a carico meno intensiva dei giovani richiedenti l'asilo neo-maggiorenni (un educatore ogni 13 nel nuovo centro) mostra come un risparmio possa incidere su personale e figure educative di riferimento. Il mancato adeguamento del **rincaro salariale** pesa anche sugli anni successivi e può incidere sulla previdenza.
+<!-- fonte: trascrizione_09.txt, righe 91-250, 249-328, 351-448; lezione 13 novembre.txt, slide 4-23 e righe 303-313; alla riga 427 della trascrizione il docente chiarisce che il rapporto di un educatore ogni 13 riguarda i maggiorenni. -->
 
 ## Privatizzazione e nuova gestione pubblica
 

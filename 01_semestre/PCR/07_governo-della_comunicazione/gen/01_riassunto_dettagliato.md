@@ -196,7 +196,7 @@ Le cose taciute per paura del conflitto si accumulano in uno **zaino** sempre pi
 | **Aggressivo** | Li impone, prevarica | Relazioni compromesse |
 | **Assertivo** | Li esprime in modo chiaro, diretto, rispettoso | Si dice senza attaccare |
 
-**Messaggi-io** (<span class="c-dato">Thomas Gordon, 1970</span>, psicopedagogista, *Genitori efficaci*; a voce datato "anni 60" [?]): parlare di sé invece di accusare l'altro col "tu".
+**Messaggi-io** (<span class="c-dato">Thomas Gordon, 1970</span>, psicopedagogista e autore di *Genitori efficaci*, scritto negli anni Sessanta): parlare di sé invece di accusare l'altro col "tu". <!-- fonte: ../risorse/10L e 11L Governo 25(1xpag).txt, riga 644, e ../risorse/trascrizione_07.txt, righe 1796–1804; il 1970 accompagna i messaggi-io nella slide e a voce il decennio si riferisce alla stesura del libro -->
 - ❌ "Sei sempre in ritardo! Non hai rispetto!"
 - ✅ "Quando arrivi in ritardo **io mi sento** frustrata, perché ho l'impressione che il mio tempo non sia rispettato. **Mi piacerebbe** più puntualità."
 
@@ -237,7 +237,7 @@ Quando faccio da **mediatore**: pari spazio di ascolto, non schierarmi né mostr
 
 <span class="c-warn">È rischioso intenderla come "mettersi nei panni dell'altro"</span>: è impossibile. Al massimo mi immagino nella sua *situazione*, scoprendo come starei **io**, non come sta **lui**. Altrimenti si scivola nel giudizio (<span class="c-es">insegnanti che dicono: "mi sono messa al posto della mamma" e proprio per questo "non va bene quello che fa"</span>) o nella supponenza ("so come stai"). Anche un lutto simile non basta: il mio non è il tuo.
 
-**Empatia** (elaborazione dell'<span class="c-dato">Istituto CHANGE di Torino</span>): <span class="c-def">capacità di ascoltare profondamente l'altro, risuonando emotivamente, nella consapevolezza e nel rispetto della differenza.</span> <span class="c-es">Se un'amica piange perché l'ha lasciata il fidanzato, io sento tristezza, ma è tristezza *per lei*, non la sua.</span> A lezione si usa l'immagine di un diapason [?] che risuona davanti a uno strumento: vibra, ma resta un altro oggetto.
+**Empatia** (elaborazione dell'<span class="c-dato">Istituto CHANGE di Torino</span>): <span class="c-def">capacità di ascoltare profondamente l'altro, risuonando emotivamente, nella consapevolezza e nel rispetto della differenza.</span> <span class="c-es">Se un'amica piange perché l'ha lasciata il fidanzato, io sento tristezza, ma è tristezza *per lei*, non la sua.</span> A lezione si usa l'immagine di un diapason che risuona davanti a uno strumento: vibra, ma resta un altro oggetto. <!-- fonte: ../risorse/trascrizione_07.txt, righe 2215–2223; l’esempio della risonanza chiarisce «diablon» e «diabs» -->
 
 <span class="c-def">**Exotopia**</span> (<span class="c-dato">Marianella Sclavi, *Arte di ascoltare e mondi possibili*</span>; letteralmente "stare fuori dal luogo"): <span class="c-tesi">ricostruire continuamente l'altro come portatore di una prospettiva diversa dalla mia, dotata di senso, legittima quanto la mia e non riconducibile alla mia.</span> Comporta la sospensione del giudizio e una **tensione dialogica** (esplorare, chiedere, ascoltare). Sclavi lo applica all'interculturalità; a lezione viene esteso a chiunque, "anche al mio vicino di casa". Riassunto in due frasi:
 
@@ -301,4 +301,4 @@ Anteponendo al no un riconoscimento (legittimazione o apprezzamento) e aggiungen
 - **Lezioni 04–05 (assiomi):** 2° assioma → metacomunicazione; 4° → congruenza analogico/digitale; 5° → flessibilità contro l'escalation. Via d'uscita da 4 orecchie e doppio legame: metacomunicare.
 - **Lezione 06 (errori):** il governo è il "negativo" degli errori. Disconferma → ascolto attivo e conferme; etichette → rifiuti non giudicanti; indagare → esplorare; aiuto imposto → condivisione.
 - **Diario finale ("diario dei diari"):** consapevolezza (le proprie caratteristiche comunicative) + strategie (cosa mettere in atto). Scadenza: <span class="c-dato">2 gennaio</span>.
-- **Letture consigliate:** Gordon, *Genitori efficaci*; Sclavi, *Arte di ascoltare e mondi possibili*. Citato di passaggio anche Rosenberg [?], trascritto come «Ros». <!-- fonte: risorse/trascrizione_07.txt, righe 1845–1847 -->
+- **Letture consigliate:** Gordon, *Genitori efficaci*; Sclavi, *Arte di ascoltare e mondi possibili*. Citato di passaggio anche Rosenberg. <!-- fonte: ../risorse/trascrizione_07.txt, righe 1845–1847; l’inizio del titolo «Le parole sono…» e il contesto dell’assertività identificano il cognome trascritto «Ros» -->

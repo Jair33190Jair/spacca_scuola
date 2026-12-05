@@ -106,7 +106,7 @@ Processi Comunicativi e Relazionali · Sessione 07
 
 | Chi | Cosa | Quando |
 |-----|------|--------|
-| <span class="c-dato">Thomas Gordon</span> | Messaggi-io, *Genitori efficaci* | 1970 (slide) |
+| <span class="c-dato">Thomas Gordon</span> | Messaggi-io, *Genitori efficaci* | 1970 (messaggi-io) <!-- fonte: ../risorse/10L e 11L Governo 25(1xpag).txt, riga 644; la slide associa il 1970 ai messaggi-io --> |
 | <span class="c-dato">Istituto CHANGE (Torino)</span> | Elaborazione sull'empatia | — |
 | <span class="c-dato">Marianella Sclavi</span> | Exotopia, *Arte di ascoltare e mondi possibili* | — |
 

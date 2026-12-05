@@ -78,7 +78,7 @@ Società e economia · Sessione 05
 
 | USA | 1946-80 | 1980-2018 |
 |---|---|---|
-| Crescita | <span class="c-dato">2%</span>, uniforme | bassa in basso, esplosiva in cima |
+| Crescita | <span class="c-dato">2%</span>, uniforme | <span class="c-dato">1,4%</span> in media, bassa in basso, esplosiva in cima <!-- fonte: SE-SA 2025-Lezione 5-Neoliberismo e lavoro sociale_final.pdf, slide 7, e trascrizione_05.txt, righe 623–631; il grafico e il docente indicano l'1,4% --> |
 
 ## Strategia
 

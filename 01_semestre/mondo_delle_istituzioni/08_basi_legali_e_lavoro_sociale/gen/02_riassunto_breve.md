@@ -21,7 +21,7 @@ Il mondo delle istituzioni · Sessione 08
 ## Stato di diritto
 
 - <span class="c-def">**Stato di diritto**</span>: anche lo Stato sottostà alla legge. Le leggi precedono l'operato dello Stato e lo determinano.
-- **Divisione dei poteri**: legislativo (Assemblea federale), esecutivo (Consiglio federale; Consiglio di Stato), giudiziario (Tribunale federale, Tribunale penale federale [?], tribunali cantonali).
+- **Divisione dei poteri**: legislativo (Assemblea federale; Gran Consiglio in Ticino; Consiglio comunale), esecutivo (Consiglio federale; Consiglio di Stato), giudiziario (Tribunale federale, Tribunale penale federale, tribunali cantonali). <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 241–257; ripartizione del legislativo. risorse/trascrizione_08.txt, righe 67–69; distinzione del tribunale penale -->
 - Contro le decisioni delle autorità si ricorre al tribunale cantonale e poi al Tribunale federale.
 - Nessun tribunale a livello comunale; la **polizia comunale** esegue e in certi casi decide. In Ticino l'**ARP** è rimasta comunale. <!-- fonte: risorse/trascrizione_08.txt, righe 75–81; 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275 -->
 - Un potere non può fare il lavoro di un altro.
