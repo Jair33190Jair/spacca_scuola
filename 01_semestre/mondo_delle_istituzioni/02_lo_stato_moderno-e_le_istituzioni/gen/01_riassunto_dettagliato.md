@@ -171,7 +171,7 @@ Ma la prigione in senso moderno nasce solo nel <span class="c-dato">XVIII secolo
 2. **Non c'era una polizia moderna.** Tutto era più informale: il padrone di una bottega artigiana poteva chiedere di far incarcerare un suo dipendente.
 3. **Non era separata dal mondo.** Muri di un paio di metri, detenuti che parlavano dalla finestra con la gente fuori, scambiavano cibo e oggetti.
 
-Nel XVII secolo, dice la slide (a voce la docente parla dell'Ottocento [?]), emerge l'idea di "**trattare**" i detenuti: il carcere come luogo transitorio di espiazione per "redimere" il colpevole. <span class="c-def">Trattare = recuperare il colpevole.</span>
+Tra la fine del Settecento e l'Ottocento emerge l'idea di "**trattare**" i detenuti: il carcere come luogo transitorio di espiazione per "redimere" il colpevole. <span class="c-def">Trattare = recuperare il colpevole.</span> <!-- la slide scrive "XVII secolo", ma la stessa slide fa nascere la prigione moderna nel XVIII e diventare la detenzione pena principale nel XIX; la docente parla dell'Ottocento e dei riformatori di fine Settecento: probabile refuso. fonte: risorse/2-Le istituzioni 250925.txt, righe 210-224; risorse/trascrizione_02.txt, righe 408-430 -->
 
 ### I tre riformatori
 

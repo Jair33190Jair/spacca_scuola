@@ -44,7 +44,7 @@ Il potere statale è diviso in tre, a ogni livello:
 
 Decidono ad esempio i giudici di pace, le autorità penali, il magistrato dei minorenni. <span class="c-impl">Contro le loro decisioni si può ricorrere al tribunale cantonale e poi al Tribunale federale.</span>
 
-A livello comunale c'è la **polizia comunale**, che esegue decisioni e in certi casi decide: <span class="c-es">ad esempio allontanare una persona dal nucleo familiare</span>. In Ticino l'**autorità di protezione (ARP)** è rimasta comunale [?]; le altre sono tendenzialmente cantonali. <!-- fonte: risorse/trascrizione_08.txt, righe 75–81; 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275 -->
+A livello comunale c'è la **polizia comunale**, che esegue decisioni e in certi casi decide: <span class="c-es">ad esempio allontanare una persona dal nucleo familiare</span>. In Ticino l'**autorità di protezione (ARP)** è rimasta comunale; le altre sono tendenzialmente cantonali. <!-- fonte: risorse/trascrizione_08.txt, righe 75–81; 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275 -->
 
 <span class="c-warn">Un potere non può fare il lavoro di un altro.</span> Il paragone della docente: negli Stati Uniti Trump cambia le leggi a colpi di decreti esecutivi; in Svizzera non è possibile.
 

@@ -139,7 +139,7 @@ Semestre 01 · 14 lezioni
 
 - **Costituzione** → **contratto sociale moderno** · **Stato di diritto** → **anche lo Stato sottostà alla legge** · (Lez. 07, 08)
 - **Separazione dei poteri** (Montesquieu) → federale: Assemblea federale, Consiglio federale, Tribunali federali · Ticino: Gran Consiglio, Consiglio di Stato, tribunali cantonali · Comuni: Consiglio comunale, Municipio, **nessun giudiziario** · (Lez. 07, 08)
-  - **ARP** → per la Lez. 07 è giudiziario cantonale, per la Lez. 08 è **rimasta comunale in Ticino** [?] <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 -->
+  - **ARP** → **rimasta comunale in Ticino**: l'unica autorità che decide a livello comunale, dove non ci sono tribunali <!-- fonte: 07_fondamenti_dello_stato/risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 -->
 - **Federalismo** → Confederazione, Cantoni, Comuni: diversità + unità + potere vicino ai cittadini · (Lez. 07)
 - **Democrazia diretta** · (Lez. 07, 12)
   - **iniziativa popolare** → Costituzione, 100'000 firme in 18 mesi, **popolo + Cantoni**

@@ -117,7 +117,7 @@ Contesto: prima dell'**Illuminismo** il **potere assoluto** (tutto in mano a una
 <span class="c-dato">Thomas Hobbes, 1588–1679</span>
 
 - **Stato di natura**: anarchia e guerra perenne per sopravvivere. <span class="c-dato">*Homo homini lupus*</span>, "l'uomo è lupo per l'altro uomo". La vita è "solitaria, povera, brutta, brutale e breve": massima libertà, massima instabilità.
-- **Contratto**: gli individui cedono la libertà al <span class="c-def">**Leviatano**</span>, un sovrano con **potere assoluto** che in cambio garantisce la pace. Non si diventa schiavi, ma il potere decisionale passa a lui. <span class="c-warn">Le slide dicono "una parte della libertà"; in aula il docente parla di cedere "tutte" le libertà [?].</span> <!-- fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 141–145; risorse/trascrizione_07.txt, righe 322–336 -->
+- **Contratto**: gli individui cedono **tutte** le loro libertà al <span class="c-def">**Leviatano**</span>, un sovrano con **potere assoluto** che in cambio garantisce la pace: "io do tutte le mie libertà in cambio di sicurezza". Non si diventa schiavi, ma il potere decisionale passa a lui. <!-- la slide dice "una parte della libertà", ma in aula il docente ripete più volte "tutte": si segue la spiegazione orale, che è anche ciò che distingue Hobbes da Locke. fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 141–145; risorse/trascrizione_07.txt, righe 322–336 -->
 - **Legittimità**: il potere è giusto perché **protegge gli individui da se stessi**.
 
 <span class="c-es">Come si sceglie il sovrano? Come col bullo della scuola: se gli vai contro le prendi, se stai dalla sua parte ti protegge. Vince il più forte, come ancora nelle dittature.</span>
@@ -201,7 +201,7 @@ I livelli seguono il <span class="c-def">**principio di sussidiarietà**</span>;
 |---|---|---|---|
 | **Legislativo** | Assemblea federale: Consiglio degli Stati (<span class="c-dato">46</span>, rappresenta i Cantoni) + Consiglio nazionale (<span class="c-dato">200</span>, rappresenta il popolo) | Gran Consiglio (<span class="c-dato">90</span> in TI) | Consiglio comunale (n° variabile) |
 | **Esecutivo** | Consiglio federale (<span class="c-dato">7</span> ministri) | Consiglio di Stato (<span class="c-dato">5</span> in TI) | Municipio (n° variabile) |
-| **Giudiziario** | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace, ARP [?] (sigla non spiegata nelle slide) <!-- fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 --> | <span class="c-warn">Non esiste</span> |
+| **Giudiziario** | Tribunali federali | Tribunali cantonali, Preture, Giudicature di pace <!-- fonte: risorse/Fondamenti dello Stato_OG_06.11.2025.txt, righe 267–275; 08_basi_legali_e_lavoro_sociale/risorse/trascrizione_08.txt, righe 75–81 --> | <span class="c-warn">Nessun tribunale</span>; eccezione: l'**ARP** (autorità di protezione), rimasta comunale in Ticino |
 
 Il docente insiste: lavorando nel pubblico e parapubblico sentirete parlare di continuo di Consiglio di Stato e Gran Consiglio.
 
@@ -279,7 +279,7 @@ La legittimità è la base morale e sociale che fa percepire il potere come gius
 Tradizionale, carismatica e razionale-legale. In Svizzera prevale quella razionale-legale, base dello Stato di diritto; c'è una componente tradizionale (il federalismo come identità), mentre quella carismatica è quasi assente perché non c'è un presidente unico ma sette consiglieri federali.
 
 **Confronta Hobbes, Locke e Rousseau.**
-Hobbes: stato di natura come guerra perenne, la libertà va ceduta al Leviatano in cambio di sicurezza (assolutismo). Locke: stato di relativa pace con diritti naturali (vita, libertà, proprietà); lo Stato nasce dal consenso per proteggerli e, se fallisce, il popolo può revocargli l'autorità (liberalismo). Rousseau: stato di natura puro, corrotto da proprietà e competizione; il contratto si basa sulla volontà generale e ogni cittadino partecipa alle leggi (repubblicanesimo democratico).
+Hobbes: stato di natura come guerra perenne, si cede tutta la libertà al Leviatano in cambio di sicurezza (assolutismo). Locke: stato di relativa pace con diritti naturali (vita, libertà, proprietà); lo Stato nasce dal consenso per proteggerli e, se fallisce, il popolo può revocargli l'autorità (liberalismo). Rousseau: stato di natura puro, corrotto da proprietà e competizione; il contratto si basa sulla volontà generale e ogni cittadino partecipa alle leggi (repubblicanesimo democratico).
 
 **Perché la Costituzione è l'evoluzione moderna del contratto sociale?**
 Perché fissa i termini del patto tra cittadini e Stato: diritti e doveri, struttura e funzioni dello Stato. È la base dello Stato di diritto, a cui sono sottoposti anche i governanti; prevede la separazione dei poteri (Locke, Montesquieu) e deve riflettere il bene comune (Rousseau).
